@@ -1,0 +1,2989 @@
+{
+  "source": "https://llcformation.now",
+  "license": "CC BY 4.0",
+  "read_on": "2026-11-30",
+  "states": [
+    {
+      "state": "Alabama",
+      "code": "AL",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/alabama",
+      "llc": {
+        "formation": {
+          "usd": 200,
+          "what": "Certificate of Formation, domestic LLC (filed with the Secretary of State; the LLC page lists the form for download and the fee)",
+          "quote": "Secretary of State: $200.00",
+          "source_url": "https://www.sos.alabama.gov/business-entities/llcs",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Annual report (none for LLCs)",
+          "quote": "HB 230 removes the requirement for businesses to file an annual report",
+          "source_url": "https://www.sos.alabama.gov/newsroom/secretary-state-wes-allen-applauds-final-passage-legislation-cutting-red-tape-alabama",
+          "owed_only_if": null,
+          "frequency": "none"
+        },
+        "minimum_tax": {
+          "usd": 0,
+          "what": "Business privilege tax: no filing for 2026 for an LLC that would owe only the $100 minimum",
+          "quote": "For taxable year 2026, taxpayers who would be subject to the minimum tax of one hundred dollars ($100), do not have a filing require-",
+          "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/26quickrefcptpptinst.pdf",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 200,
+        "yearly_usd": 0,
+        "state_year_one_usd": 200,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 200,
+          "what": "Certificate of Formation, domestic for-profit corporation",
+          "quote": "Secretary of State: $200.00",
+          "source_url": "https://www.sos.alabama.gov/business-entities/domestic-corporations",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Annual report (none required since HB 230; the 2023 fee schedule still lists a $10.00 domestic for-profit annual report collected by ADOR)",
+          "quote": "Corporations authorized to transact business in Alabama are no longer required by law to file an annual report with the Secretary of State.",
+          "source_url": "https://www.sos.alabama.gov/business-entities",
+          "owed_only_if": null,
+          "frequency": "none"
+        },
+        "minimum_tax": {
+          "usd": 0,
+          "what": "Business privilege tax: no filing for 2026 for a corporation that would owe only the $100 minimum",
+          "quote": "For taxable year 2026, taxpayers who would be subject to the minimum tax of one hundred dollars ($100), do not have a filing require-",
+          "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/26quickrefcptpptinst.pdf",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 200,
+        "yearly_usd": 0,
+        "state_year_one_usd": 200,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Alaska",
+      "code": "AK",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/alaska",
+      "llc": {
+        "formation": {
+          "usd": 250,
+          "what": "Articles of Organization, domestic LLC (online or PDF)",
+          "quote": "$250.00",
+          "source_url": "https://www.commerce.alaska.gov/web/cbpl/Corporations/CorporationFormsFees",
+          "owed_only_if": null
+        },
+        "initial_filing": {
+          "usd": 0,
+          "what": "Initial Report, free, filed online within six months of formation to add ownership and officers",
+          "quote": "This is a free filing that can be completed online.",
+          "source_url": "https://www.commerce.alaska.gov/web/cbpl/Corporations/BiennialReportsFAQs",
+          "owed_only_if": null
+        },
+        "report": {
+          "usd": 100,
+          "what": "Biennial Report (online), domestic LLC",
+          "quote": "$100.00",
+          "source_url": "https://www.commerce.alaska.gov/web/cbpl/Corporations/BiennialReportsFAQs",
+          "owed_only_if": null,
+          "frequency": "biennial"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 250,
+        "yearly_usd": 50,
+        "state_year_one_usd": 300,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 250,
+          "what": "Articles of Incorporation, domestic business corporation (online or PDF)",
+          "quote": "$250.00",
+          "source_url": "https://www.commerce.alaska.gov/web/cbpl/Corporations/CorporationFormsFees",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 100,
+          "what": "Biennial Report (online), business corporation",
+          "quote": "$100.00",
+          "source_url": "https://www.commerce.alaska.gov/web/cbpl/Corporations/BiennialReportsFAQs",
+          "owed_only_if": null,
+          "frequency": "biennial"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 250,
+        "yearly_usd": 50,
+        "state_year_one_usd": 300,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Arizona",
+      "code": "AZ",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/arizona",
+      "llc": {
+        "formation": {
+          "usd": 50,
+          "what": "Articles of Organization, LLC, regular processing (the Corporation Commission's FAQ says Articles of Organization can be filed online for $85, the same as the expedited total on the schedule; confirm at checkout)",
+          "quote": "Articles of Organization $50.00 $85.00",
+          "source_url": "https://azcc.gov/docs/default-source/corps-files/fee-schedules/fee-schedule-llcs.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Annual report (none for LLCs)",
+          "quote": "No, LLCs are not required to file annual reports. Only corporations are required to file annual reports.",
+          "source_url": "https://azcc.gov/faqs/BusinessServicesFAQs",
+          "owed_only_if": null,
+          "frequency": "none"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 50,
+        "yearly_usd": 0,
+        "state_year_one_usd": 50,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 60,
+          "what": "Articles of Incorporation, for-profit corporation, regular processing",
+          "quote": "$60.00 $95.00",
+          "source_url": "https://www.azcc.gov/docs/default-source/corps-files/fee-schedules/fee-schedule-corporations6def4cc74b1a47129d16c2b1c3851bda.pdf?sfvrsn=2d6fbddb_5",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 45,
+          "what": "Annual Report, for-profit corporation",
+          "quote": "For-profit corporation $45.00 $80.00",
+          "source_url": "https://www.azcc.gov/docs/default-source/corps-files/fee-schedules/fee-schedule-corporations6def4cc74b1a47129d16c2b1c3851bda.pdf?sfvrsn=2d6fbddb_5",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 60,
+        "yearly_usd": 45,
+        "state_year_one_usd": 105,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Arkansas",
+      "code": "AR",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/arkansas",
+      "llc": {
+        "formation": {
+          "usd": 45,
+          "what": "Certificate of Organization for a domestic LLC (form LL-01), online fee; the paper fee is $50.00",
+          "quote": "Certificate of Organization for a Dom. Limited Liability Co.",
+          "source_url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/llc",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Annual LLC Franchise Tax Report (no separate filing fee)",
+          "quote": "Reports and taxes are due on or before May 1, 2026.",
+          "source_url": "https://www.sos.arkansas.gov/uploads/bcs/LLC1_FT_2026.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 150,
+          "what": "Annual LLC franchise tax, minimum; all limited liability companies pay $150.00 total due",
+          "quote": "ALL LIMITED LIABILITY COMPANIES PAY $150.00 TOTAL DUE",
+          "source_url": "https://www.sos.arkansas.gov/uploads/bcs/LLC1_FT_2026.pdf",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 45,
+        "yearly_usd": 150,
+        "state_year_one_usd": 195,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 45,
+          "what": "Articles of Incorporation, domestic corporation (form DN-01), online fee; the paper fee is $50.00",
+          "quote": "$45.00",
+          "source_url": "https://www.sos.arkansas.gov/business-commercial-services-bcs/forms-fees/corporations",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Annual Corporation Franchise Tax Report (no separate filing fee)",
+          "quote": "Reports and taxes are due on or before May 1, 2026.",
+          "source_url": "https://www.sos.arkansas.gov/uploads/bcs/Corp1_FT_2026.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 150,
+          "what": "Annual franchise tax, minimum for a corporation with authorized stock; a corporation without authorized stock pays $300",
+          "quote": "MINIMUM TAX DUE $150",
+          "source_url": "https://www.sos.arkansas.gov/uploads/bcs/Corp1_FT_2026.pdf",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 45,
+        "yearly_usd": 150,
+        "state_year_one_usd": 195,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "California",
+      "code": "CA",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/california",
+      "llc": {
+        "formation": {
+          "usd": 70,
+          "what": "Formation, Articles of Organization (Form LLC-1), online only",
+          "quote": "$70.00",
+          "source_url": "https://www.sos.ca.gov/business-programs/cannabizfile/cannabis-forms-and-fees/limited-liability-companies-llc-california",
+          "owed_only_if": null
+        },
+        "initial_filing": {
+          "usd": 20,
+          "what": "Initial Statement of Information (LLC-12), due within 90 days of formation",
+          "quote": "Due within 90 days of initial registration and every two years thereafter.",
+          "source_url": "https://www.sos.ca.gov/business-programs/cannabizfile/cannabis-forms-and-fees/limited-liability-companies-llc-california",
+          "owed_only_if": null
+        },
+        "report": {
+          "usd": 20,
+          "what": "Statement of Information (Form LLC-12), online only",
+          "quote": "Due within 90 days of initial registration and every two years thereafter.",
+          "source_url": "https://www.sos.ca.gov/business-programs/cannabizfile/cannabis-forms-and-fees/limited-liability-companies-llc-california",
+          "owed_only_if": null,
+          "frequency": "biennial"
+        },
+        "minimum_tax": {
+          "usd": 800,
+          "what": "Annual LLC tax (Franchise Tax Board), owed by every LLC doing business or organized in California, even with no activity, until cancelled",
+          "quote": "Every LLC that is doing business or organized in California must pay an annual tax of $800.",
+          "source_url": "https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 90,
+        "yearly_usd": 810,
+        "state_year_one_usd": 900,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Incorporation, general stock corporation, online only",
+          "quote": "$100.00",
+          "source_url": "https://www.sos.ca.gov/business-programs/cannabizfile/cannabis-forms-and-fees/corporations-and-cooperatives-california",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 25,
+          "what": "Statement of Information, stock corporation (online only)",
+          "quote": "Due within 90 days of initial registration and every year thereafter.",
+          "source_url": "https://www.sos.ca.gov/business-programs/cannabizfile/cannabis-forms-and-fees/corporations-and-cooperatives-california",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 800,
+          "what": "Minimum franchise tax (Franchise Tax Board), owed by every corporation incorporated, registered or doing business in California",
+          "quote": "Your minimum franchise tax ($800) is due the first quarter of each accounting period",
+          "source_url": "https://www.ftb.ca.gov/file/business/types/corporations/c-corporations.html",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 825,
+        "state_year_one_usd": 925,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Colorado",
+      "code": "CO",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/colorado",
+      "llc": {
+        "formation": {
+          "usd": 50,
+          "what": "Articles of Organization, limited liability company (online only; paper is not accepted)",
+          "quote": "$50.00",
+          "source_url": "https://www.sos.state.co.us/pubs/info_center/fees/business.html",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 25,
+          "what": "Periodic Report (annual business filing fee)",
+          "quote": "Beginning July 1, 2024, the Periodic Report filing fee will increase to $25.",
+          "source_url": "https://www.sos.state.co.us/pubs/newsRoom/pressReleases/2024/PR20240617Fees.html",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 50,
+        "yearly_usd": 25,
+        "state_year_one_usd": 75,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 50,
+          "what": "Articles of Incorporation, profit corporation",
+          "quote": "$50.00",
+          "source_url": "https://www.sos.state.co.us/pubs/info_center/fees/business.html",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 25,
+          "what": "Periodic Report (annual business filing fee)",
+          "quote": "Beginning July 1, 2024, the Periodic Report filing fee will increase to $25.",
+          "source_url": "https://www.sos.state.co.us/pubs/newsRoom/pressReleases/2024/PR20240617Fees.html",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 50,
+        "yearly_usd": 25,
+        "state_year_one_usd": 75,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Connecticut",
+      "code": "CT",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/connecticut",
+      "llc": {
+        "formation": {
+          "usd": 120,
+          "what": "Certificate of Organization, domestic LLC, including appointment of statutory agent (file online)",
+          "quote": "Certificate of Organization - required, including appointment of statutory agent.",
+          "source_url": "https://business.ct.gov/knowledge-base/articles/domestic-limited-liability-companies-forms-and-fees",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 80,
+          "what": "Limited Liability Company (LLC) Annual Report (file online)",
+          "quote": "filed online annually from January 1 to March 31.",
+          "source_url": "https://business.ct.gov/knowledge-base/articles/domestic-limited-liability-companies-forms-and-fees",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 120,
+        "yearly_usd": 80,
+        "state_year_one_usd": 200,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 250,
+          "what": "Certificate of Incorporation, domestic stock corporation (file online); the Secretary of the State's 2020 schedule states the $250 fee for up to 20,000 shares",
+          "quote": "Certificate of Incorporation (file online)",
+          "source_url": "https://business.ct.gov/knowledge-base/articles/domestic-stock-corporations-forms-and-fees",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 150,
+          "what": "Corporation Annual Report (file online)",
+          "quote": "Corporation Annual Report (file online) >",
+          "source_url": "https://business.ct.gov/knowledge-base/articles/domestic-annual-report-forms-and-fees",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 250,
+          "what": "Corporation business tax minimum (Form CT-1120): the tax is the greater of the net-income or capital base tax or $250",
+          "quote": "Tax: Greater of Schedule A, Line 6; Schedule B, Line 6; or $250.",
+          "source_url": "https://portal.ct.gov/-/media/drs/forms/2025/corp/ct-1120_1225.pdf?rev=cfd1bb944c03435cbfb3ac84c818c3a7&hash=246C626B5942C72864564EE82DF3B184",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 250,
+        "yearly_usd": 400,
+        "state_year_one_usd": 650,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Delaware",
+      "code": "DE",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/delaware",
+      "llc": {
+        "formation": {
+          "usd": 110,
+          "what": "Certificate of Formation, domestic LLC (filed with the Division of Corporations; online and expedited service available)",
+          "quote": "The fee to file the Certificate is $110.",
+          "source_url": "https://corpfiles.delaware.gov/LLC_Forms/LLC%20Formation.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Annual report (none for LLCs)",
+          "quote": "There is no requirement to file an Annual Report.",
+          "source_url": "https://corp.delaware.gov/faqs/",
+          "owed_only_if": null,
+          "frequency": "none"
+        },
+        "minimum_tax": {
+          "usd": 400,
+          "what": "Annual LLC tax, owed every year whatever the income, due June 1",
+          "quote": "annual tax of $400.00",
+          "source_url": "https://corp.delaware.gov/alt-entitytaxinstructions/",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 110,
+        "yearly_usd": 400,
+        "state_year_one_usd": 510,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 109,
+          "what": "Certificate of Incorporation, domestic corporation (minimum fee; the filing fee rises with authorized stock); Division fee schedule revised August 1, 2026",
+          "quote": "Incorporation (including Public Benefit Corporations) *$109.00",
+          "source_url": "https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 50,
+          "what": "Annual report fee, non-exempt domestic corporation, due March 1 with the franchise tax",
+          "quote": "Non-Exempt Domestic Corporations – $50.00.",
+          "source_url": "https://corp.delaware.gov/paytaxes/",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 175,
+          "what": "Minimum franchise tax (Authorized Shares Method)",
+          "quote": "The minimum tax is currently $175.00, using the Authorized Shares Method",
+          "source_url": "https://corp.delaware.gov/paytaxes/",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 109,
+        "yearly_usd": 225,
+        "state_year_one_usd": 334,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "District of Columbia",
+      "code": "DC",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/district-of-columbia",
+      "llc": {
+        "formation": {
+          "usd": 99,
+          "what": "Certificate of organization, domestic LLC (DLCP Corporations Division)",
+          "quote": "Certificate of organization",
+          "source_url": "https://dlcp.dc.gov/page/corporations-division-fees-limited-liability-company",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 300,
+          "what": "Biennial report, domestic and foreign LLC",
+          "quote": "$300.00",
+          "source_url": "https://dlcp.dc.gov/page/corporations-division-fees-limited-liability-company",
+          "owed_only_if": null,
+          "frequency": "biennial"
+        },
+        "minimum_tax": {
+          "usd": 250,
+          "what": "Unincorporated business franchise tax minimum, owed only when DC gross receipts are over $12,000",
+          "quote": "$250 minimum tax, if DC gross receipts are $1 million or less",
+          "source_url": "https://otr.cfo.dc.gov/page/dc-business-franchise-tax-rates",
+          "owed_only_if": "Owed only when the business has DC gross receipts over $12,000, so a company with no DC income does not pay it."
+        },
+        "publication_required": false,
+        "formation_total_usd": 99,
+        "yearly_usd": 150,
+        "state_year_one_usd": 249,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 99,
+          "what": "Articles of incorporation, domestic business corporation with authorized capital up to $100,000 (higher capital costs $550 to $1,650)",
+          "quote": "Filing articles of incorporation for a corporation with authorized capital up to one hundred thousand dollars ($100,000)",
+          "source_url": "https://dlcp.dc.gov/page/corporations-division-fees-business-corporation",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 300,
+          "what": "Biennial report, domestic and foreign business corporation",
+          "quote": "$300.00",
+          "source_url": "https://dlcp.dc.gov/page/corporations-division-fees-business-corporation",
+          "owed_only_if": null,
+          "frequency": "biennial"
+        },
+        "minimum_tax": {
+          "usd": 250,
+          "what": "Corporation franchise tax minimum, owed only when DC gross receipts are over $12,000",
+          "quote": "$250 minimum tax, if DC gross receipts are $1 million or less",
+          "source_url": "https://otr.cfo.dc.gov/page/dc-business-franchise-tax-rates",
+          "owed_only_if": "Owed only when the business has DC gross receipts over $12,000, so a company with no DC income does not pay it."
+        },
+        "publication_required": false,
+        "formation_total_usd": 99,
+        "yearly_usd": 150,
+        "state_year_one_usd": 249,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Florida",
+      "code": "FL",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/florida",
+      "llc": {
+        "formation": {
+          "usd": 125,
+          "what": "New Florida LLC filing fee ($100) plus the required registered agent designation fee ($25)",
+          "quote": "Total Fee For New Florida/Foreign LLC $ 125.00",
+          "source_url": "https://dos.fl.gov/sunbiz/forms/fees/llc-fees/",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 138.75,
+          "what": "Annual Report (with supplemental fee), due January 1 to May 1; $538.75 if received after May 1",
+          "quote": "Annual Report (& Supplemental Fee) $ 138.75",
+          "source_url": "https://dos.fl.gov/sunbiz/forms/fees/llc-fees/",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 125,
+        "yearly_usd": 138.75,
+        "state_year_one_usd": 263.75,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 35,
+          "what": "Articles of Incorporation, domestic for-profit corporation (statute fee; the $35 registered agent designation fee is added on the Sunbiz form)",
+          "quote": "Articles of incorporation: $35.",
+          "source_url": "https://www.flsenate.gov/Laws/Statutes/2025/607.0122",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": null,
+          "what": "Annual report fee for a corporation",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null,
+          "frequency": null
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 35,
+        "yearly_usd": null,
+        "state_year_one_usd": null,
+        "every_fee_confirmed": false
+      }
+    },
+    {
+      "state": "Georgia",
+      "code": "GA",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/georgia",
+      "llc": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Organization, domestic LLC, online (online credit card; mail filing is also $100 plus a $10 service charge)",
+          "quote": "($100 filing fee + $10 service charge)",
+          "source_url": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 50,
+          "what": "Annual Registration, domestic LLC, online",
+          "quote": "($50 filing fee + $10 service charge)",
+          "source_url": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 50,
+        "state_year_one_usd": 150,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Incorporation, domestic for-profit corporation, online",
+          "quote": "($100 filing fee + $10 service charge)",
+          "source_url": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 50,
+          "what": "Annual Registration, profit corporation",
+          "quote": "The annual registration fee is $60 ($50 filing fee + $10 service charge) for profit corporations",
+          "source_url": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 50,
+        "state_year_one_usd": 150,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Hawaii",
+      "code": "HI",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/hawaii",
+      "llc": {
+        "formation": {
+          "usd": 50,
+          "what": "Articles of Organization, domestic LLC (Form LLC-1); expedited review costs $25 more",
+          "quote": "Articles of Organization\n | $50.00",
+          "source_url": "https://cca.hawaii.gov/breg/registration/dllc/fees/",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 12.5,
+          "what": "Limited Liability Company Annual Report, filed online",
+          "quote": "Online filing fee for Limited Liability Company Annual Report: $12.50",
+          "source_url": "https://cca.hawaii.gov/wp-content/uploads/2025/12/LLC-INFO_3-2023.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 50,
+        "yearly_usd": 12.5,
+        "state_year_one_usd": 62.5,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 50,
+          "what": "Articles of Incorporation, domestic profit corporation",
+          "quote": "Articles of Incorporation\n | $50.00",
+          "source_url": "https://cca.hawaii.gov/breg/registration/dpc/fees/",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 15,
+          "what": "Annual Report, domestic profit corporation",
+          "quote": "Annual Report\n | $15.00",
+          "source_url": "https://cca.hawaii.gov/breg/registration/dpc/fees/",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 50,
+        "yearly_usd": 15,
+        "state_year_one_usd": 65,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Idaho",
+      "code": "ID",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/idaho",
+      "llc": {
+        "formation": {
+          "usd": 100,
+          "what": "Certificate of Organization, Limited Liability Company, filed online (a $20 manual processing fee applies to paper filings)",
+          "quote": "$100 (base filing fee)",
+          "source_url": "https://sos.idaho.gov/business-forms/",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Annual report, limited liability company: no fee (Idaho Code 30-21-214)",
+          "quote": "(7)  Annual report\n.............................................. No fee",
+          "source_url": "https://legislature.idaho.gov/statutesrules/idstat/title30/t30ch21/sect30-21-214/",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 0,
+        "state_year_one_usd": 100,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Incorporation, General Business, domestic profit corporation, filed online",
+          "quote": "$100 (base filing fee)",
+          "source_url": "https://sos.idaho.gov/business-forms/",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Annual report, business corporation: no fee (Idaho Code 30-21-214)",
+          "quote": "(7)  Annual report\n.............................................. No fee",
+          "source_url": "https://legislature.idaho.gov/statutesrules/idstat/title30/t30ch21/sect30-21-214/",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 0,
+        "state_year_one_usd": 100,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Illinois",
+      "code": "IL",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/illinois",
+      "llc": {
+        "formation": {
+          "usd": 150,
+          "what": "Articles of Organization (form LLC 5.5)",
+          "quote": "| LLC 5.5 | Articles of Organization To form a Limited Worker Cooperative Association, use form LWCA 25. | $150 |",
+          "source_url": "https://www.ilsos.gov/publications/business-services/llc.html",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 75,
+          "what": "Limited Liability Company Annual Report (form LLC 50.1)",
+          "quote": "| LLC 50.1 | Limited Liability Company Annual Report | $75 |",
+          "source_url": "https://www.ilsos.gov/publications/business-services/llc.html",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 150,
+        "yearly_usd": 75,
+        "state_year_one_usd": 225,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 150,
+          "what": "Articles of Incorporation (form BCA 2.10), before any franchise tax on paid-in capital",
+          "quote": "| BCA 2.10 | Articles of Incorporation | $150 |",
+          "source_url": "https://www.ilsos.gov/publications/business-services/dfc.html",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 75,
+          "what": "Domestic Corporation Annual Report (form BCA 14.05 D), before any franchise tax",
+          "quote": "| BCA 14.05 D | Domestic Corporation Annual Report | $75 |",
+          "source_url": "https://www.ilsos.gov/publications/business-services/dfc.html",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 150,
+        "yearly_usd": 75,
+        "state_year_one_usd": 225,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Indiana",
+      "code": "IN",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/indiana",
+      "llc": {
+        "formation": {
+          "usd": 95,
+          "what": "Articles of Organization filed online: the $75 filing fee (IC 23-0.5-9-19) plus the $20 enhanced access fee the Secretary of State collects on an online filing (75 IAC 8-3-4); $100 on paper",
+          "quote": "The secretary of state shall collect the following fees for filing the articles of organization of a domestic limited liability company: (1) Seventy-five dollars ($75) for an electronic filing.",
+          "source_url": "https://iga.in.gov/ic/2026/Title_23/Article_0.5/Chapter_9.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 31,
+          "what": "Business entity report filed online: the $20 fee (IC 23-0.5-9-34) plus the $11 enhanced access fee (75 IAC 8-3-10); $50 on paper",
+          "quote": "The secretary of state shall collect the following fees for filing a biennial report electronically: (1) Twenty dollars ($20), in the case of a for-profit entity.",
+          "source_url": "https://iga.in.gov/ic/2026/Title_23/Article_0.5/Chapter_9.pdf",
+          "owed_only_if": null,
+          "frequency": "biennial"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 95,
+        "yearly_usd": 15.5,
+        "state_year_one_usd": 110.5,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 95,
+          "what": "Articles of Incorporation filed online: the $75 filing fee (IC 23-0.5-9-1) plus the $20 enhanced access fee on an online filing (75 IAC 8-3-1); $100 on paper",
+          "quote": "The secretary of state shall collect the following fees for filing the articles of incorporation of a domestic business corporation: (1) Seventy-five dollars ($75) for an electronic filing.",
+          "source_url": "https://iga.in.gov/ic/2026/Title_23/Article_0.5/Chapter_9.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 31,
+          "what": "Business entity report filed online: the $20 fee (IC 23-0.5-9-34) plus the $11 enhanced access fee (75 IAC 8-3-10); $50 on paper",
+          "quote": "The secretary of state shall collect the following fees for filing a biennial report electronically: (1) Twenty dollars ($20), in the case of a for-profit entity.",
+          "source_url": "https://iga.in.gov/ic/2026/Title_23/Article_0.5/Chapter_9.pdf",
+          "owed_only_if": null,
+          "frequency": "biennial"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 95,
+        "yearly_usd": 15.5,
+        "state_year_one_usd": 110.5,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Iowa",
+      "code": "IA",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/iowa",
+      "llc": {
+        "formation": {
+          "usd": 50,
+          "what": "Certificate of Organization, LLC",
+          "quote": "Certificate of Organization - $50",
+          "source_url": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 30,
+          "what": "Biennial Report, LLC (online; $45 on paper)",
+          "quote": "LLCs, LLPs, and Nonprofit Corporations: Every Odd numbered year beginning January 1st and due by April 1st. The fee is $30* by online filing or $45* by paper.",
+          "source_url": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees",
+          "owed_only_if": null,
+          "frequency": "biennial"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 50,
+        "yearly_usd": 15,
+        "state_year_one_usd": 65,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 50,
+          "what": "Articles of Incorporation, domestic profit corporation",
+          "quote": "Articles of Incorporation - $50",
+          "source_url": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 60,
+          "what": "Biennial Report, profit corporation",
+          "quote": "Profit Corporations: Every Even numbered year beginning January 1st and due by April 1st. The filing fee is $60.",
+          "source_url": "https://sos.iowa.gov/businesses/business-entity-forms-and-fees",
+          "owed_only_if": null,
+          "frequency": "biennial"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 50,
+        "yearly_usd": 30,
+        "state_year_one_usd": 80,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Kansas",
+      "code": "KS",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/kansas",
+      "llc": {
+        "formation": {
+          "usd": 85,
+          "what": "Articles of Organization filed online, domestic LLC ($90 on paper)",
+          "quote": "Online Articles of Organization: ..................... $85",
+          "source_url": "https://www.sos.ks.gov/forms/business_services/dl.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 90,
+          "what": "Information Report, domestic LLC, filed online (paper $110)",
+          "quote": "Online Information Report: ............................ $90",
+          "source_url": "https://sos.ks.gov/forms/business_services/ILC.pdf",
+          "owed_only_if": null,
+          "frequency": "biennial"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 85,
+        "yearly_usd": 45,
+        "state_year_one_usd": 130,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 85,
+          "what": "Articles of Incorporation, domestic for-profit corporation, filed online (paper $90)",
+          "quote": "For-profit Corporation online filing: ................ $85",
+          "source_url": "https://sos.ks.gov/forms/business_services/AI.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 90,
+          "what": "Information Report, domestic for-profit corporation, filed online (paper $110)",
+          "quote": "Online Information Report: ............................ $90",
+          "source_url": "https://sos.ks.gov/forms/business_services/IFP.pdf",
+          "owed_only_if": null,
+          "frequency": "biennial"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 85,
+        "yearly_usd": 45,
+        "state_year_one_usd": 130,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Kentucky",
+      "code": "KY",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/kentucky",
+      "llc": {
+        "formation": {
+          "usd": 40,
+          "what": "Articles of Organization, domestic LLC (profit, non-profit or professional), Secretary of State fee table",
+          "quote": "Articles of Organization: $40.00",
+          "source_url": "https://www.sos.ky.gov/bus/business-filings/Pages/Fees.aspx",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 15,
+          "what": "Annual Report, domestic LLC",
+          "quote": "Your annual report must be signed, dated and accompanied by a $15 filing fee.",
+          "source_url": "https://www.sos.ky.gov/bus/business-filings/Pages/Annual-Reports.aspx",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 175,
+          "what": "Limited Liability Entity Tax (LLET), $175 minimum a year for an LLC with $3 million or less in gross receipts; owed by an LLC doing business in Kentucky (a single member LLC files Form 725)",
+          "quote": "If either total gross receipts or total gross profits amounts to $3 million or less, then the company just pays a $175 minimum LLET.",
+          "source_url": "https://revenue.ky.gov/Business/Corporation-Income-and-Limited-Liability-Entity-Tax/Pages/default.aspx",
+          "owed_only_if": "Owed only by an LLC doing business in Kentucky; the Department of Revenue's single member LLC instructions (revenue.ky.gov/Forms/INSTR_41A725(I) (2025).pdf) say a single member LLC doing business in the state files Form 725 to report and pay any LLET."
+        },
+        "publication_required": false,
+        "formation_total_usd": 40,
+        "yearly_usd": 15,
+        "state_year_one_usd": 55,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 50,
+          "what": "Articles of Incorporation, domestic profit corporation: $40.00 filing fee plus the $10.00 minimum organization tax for 1,000 shares or fewer",
+          "quote": "Total Filing Fee    $50.00",
+          "source_url": "https://web.sos.ky.gov/forms/corp/BAI-Articles%20of%20Incorporation-Profit%20Corporation.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 15,
+          "what": "Annual Report, domestic profit corporation",
+          "quote": "Annual Report: $15.00",
+          "source_url": "https://www.sos.ky.gov/bus/business-filings/Pages/Fees.aspx",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 175,
+          "what": "Limited Liability Entity Tax (LLET), $175 minimum a year, owed by a corporation doing business in Kentucky with $3 million or less in gross receipts",
+          "quote": "If either total gross receipts or total gross profits amounts to $3 million or less, then the company just pays a $175 minimum LLET.",
+          "source_url": "https://revenue.ky.gov/Business/Corporation-Income-and-Limited-Liability-Entity-Tax/Pages/default.aspx",
+          "owed_only_if": "Owed only by a corporation doing business in Kentucky."
+        },
+        "publication_required": false,
+        "formation_total_usd": 50,
+        "yearly_usd": 15,
+        "state_year_one_usd": 65,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Louisiana",
+      "code": "LA",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/louisiana",
+      "llc": {
+        "formation": {
+          "usd": 125,
+          "what": "Articles of Organization, domestic LLC (Form 365; the Initial Report, Form 973, is filed with it at no extra fee; online filing through geauxBIZ, and paper filing with the Commercial Division)",
+          "quote": "Articles of Organization-Louisiana Limited Liability Company  $125",
+          "source_url": "https://static.sos.la.gov/shared/fee_changes_2026.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": {
+          "usd": 0,
+          "what": "Initial Report (Form 973) with agent affidavit, filed together with the Articles of Organization; its fee is inside the $125 formation fee",
+          "quote": "The Articles of Organization cannot be accepted for filing unless an Initial Report",
+          "source_url": "https://www.sos.la.gov/media/az4hakzc/365-articles-of-organization-louisiana-limited-liability-company.pdf",
+          "owed_only_if": null
+        },
+        "report": {
+          "usd": 35,
+          "what": "Annual Reports (domestic LLC)",
+          "quote": "Annual Reports  $35",
+          "source_url": "https://static.sos.la.gov/shared/fee_changes_2026.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 125,
+        "yearly_usd": 35,
+        "state_year_one_usd": 160,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 95,
+          "what": "Articles of Incorporation, domestic for-profit corporation (Louisiana Business form #399; online filing through geauxBIZ)",
+          "quote": "Articles of Incorporation Louisiana Business  $95",
+          "source_url": "https://static.sos.la.gov/shared/fee_changes_2026.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 35,
+          "what": "Annual Report (domestic corporation)",
+          "quote": "Annual Report  $35",
+          "source_url": "https://static.sos.la.gov/shared/fee_changes_2026.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 95,
+        "yearly_usd": 35,
+        "state_year_one_usd": 130,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Maine",
+      "code": "ME",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/maine",
+      "llc": {
+        "formation": {
+          "usd": 175,
+          "what": "Certificate of Formation (form MLLC-6), domestic LLC, filed with the Division of Corporations",
+          "quote": "Filing Fee $175.00",
+          "source_url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc6.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 85,
+          "what": "Annual Report - Domestic (form MLLC-13, filed online at SOSonline.org)",
+          "quote": "The annual report fee is $85 for domestic business entities",
+          "source_url": "https://www.maine.gov/sos/corporations-commissions/incorporating-resources/corporations-commissions/filing-requirement-reminders",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 175,
+        "yearly_usd": 85,
+        "state_year_one_usd": 260,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 145,
+          "what": "Articles of Incorporation (form MBCA-6), domestic business corporation",
+          "quote": "Filing Fee $145.00",
+          "source_url": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mbca6.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 85,
+          "what": "Annual Report - Domestic (form MBCA 13)",
+          "quote": "The annual report fee is $85 for domestic business entities",
+          "source_url": "https://www.maine.gov/sos/corporations-commissions/incorporating-resources/corporations-commissions/filing-requirement-reminders",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 145,
+        "yearly_usd": 85,
+        "state_year_one_usd": 230,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Maryland",
+      "code": "MD",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/maryland",
+      "llc": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Organization, domestic LLC, filed online through Maryland Business Express (base filing fee; the 3% technology fee applies to card or PayPal payments and is not included)",
+          "quote": "Limited Liability Company Articles of Organization\n | $100.00",
+          "source_url": "https://egov.maryland.gov/BusinessExpress/Payment/FeesSchedule",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 300,
+          "what": "Annual Report/Personal Property, domestic LLC (filing fee; there is no fee for the Personal Property Tax Return)",
+          "quote": "Domestic Limited Liability Company\n | $300.00",
+          "source_url": "https://egov.maryland.gov/BusinessExpress/Payment/FeesSchedule",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 300,
+        "state_year_one_usd": 400,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 120,
+          "what": "Articles of Incorporation, domestic stock corporation (Maryland Business Express base filing fee; a nonstock corporation is $170)",
+          "quote": "Maryland Corporation Articles of Incorporation -\nStock Corporation\n | $120.00",
+          "source_url": "https://egov.maryland.gov/BusinessExpress/Payment/FeesSchedule",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 300,
+          "what": "Annual Report/Personal Property, domestic stock corporation (filing fee)",
+          "quote": "Domestic Stock Corporation\n | $300.00",
+          "source_url": "https://egov.maryland.gov/BusinessExpress/Payment/FeesSchedule",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 120,
+        "yearly_usd": 300,
+        "state_year_one_usd": 420,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Massachusetts",
+      "code": "MA",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/massachusetts",
+      "llc": {
+        "formation": {
+          "usd": 500,
+          "what": "Certificate of Organization, domestic LLC",
+          "quote": "Certificate of Organization (Professional) $500.00 $500.00 plus $20.00 expedite fee MAINTAIN Annual Report $500.00",
+          "source_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 500,
+          "what": "Annual Report, domestic LLC",
+          "quote": "Certificate of Organization (Professional) $500.00 $500.00 plus $20.00 expedite fee MAINTAIN Annual Report $500.00",
+          "source_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 500,
+        "yearly_usd": 500,
+        "state_year_one_usd": 1000,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 275,
+          "what": "Articles of Organization, business corporation (M.G.L. c. 156D), filed by mail: minimum for up to 275,000 shares",
+          "quote": "Articles of Organization MGL Ch 156D $275.00 min. for up to 275,000 shares",
+          "source_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 125,
+          "what": "Annual Report for domestic and foreign corporations, filed by mail ($150 if late)",
+          "quote": "Annual Report for Domestic and Foreign Corporations $125.00, $150.00 if late.",
+          "source_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": null,
+          "what": "Minimum corporate excise owed to the Massachusetts Department of Revenue, not read yet",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 275,
+        "yearly_usd": 125,
+        "state_year_one_usd": 400,
+        "every_fee_confirmed": false
+      }
+    },
+    {
+      "state": "Michigan",
+      "code": "MI",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/michigan",
+      "llc": {
+        "formation": {
+          "usd": 50,
+          "what": "Articles of Organization, domestic LLC (LARA filing fee schedule, page 9)",
+          "quote": null,
+          "source_url": "https://www.michigan.gov/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 25,
+          "what": "Annual statement (LARA filing fee schedule, page 16)",
+          "quote": null,
+          "source_url": "https://www.michigan.gov/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 50,
+        "yearly_usd": 25,
+        "state_year_one_usd": 75,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": null,
+          "what": "Articles of Incorporation, domestic profit corporation (fee not verified from the official page)",
+          "quote": null,
+          "source_url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": null,
+          "what": "Annual report, domestic profit corporation (fee not verified from the official page)",
+          "quote": null,
+          "source_url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": null,
+        "yearly_usd": null,
+        "state_year_one_usd": null,
+        "every_fee_confirmed": false
+      }
+    },
+    {
+      "state": "Minnesota",
+      "code": "MN",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/minnesota",
+      "llc": {
+        "formation": {
+          "usd": 155,
+          "what": "Articles of Organization, domestic LLC (Chapter 322C), filed in person or online; $135 if filed by mail",
+          "quote": "Filing Fee: $155 for expedited service in-person and online filings, $135 if by mail",
+          "source_url": "https://www.sos.mn.gov/media/1824/llcarticlesoforganization.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Annual renewal (Chapter 322C)",
+          "quote": "no fee is required to file an annual renewal",
+          "source_url": "https://www.revisor.mn.gov/statutes/cite/322C.0208",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 155,
+        "yearly_usd": 0,
+        "state_year_one_usd": 155,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 155,
+          "what": "Articles of Incorporation, domestic business corporation (Chapter 302A), filed in person or online; $135 if filed by mail",
+          "quote": "Articles of Incorporation – Original Filing $135.00 $155.00",
+          "source_url": "https://www.sos.mn.gov/media/1687/businessentityfees.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Annual Renewal, domestic business corporation",
+          "quote": "Annual Renewal $0 $0",
+          "source_url": "https://www.sos.mn.gov/media/1687/businessentityfees.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 155,
+        "yearly_usd": 0,
+        "state_year_one_usd": 155,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Mississippi",
+      "code": "MS",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/mississippi",
+      "llc": {
+        "formation": {
+          "usd": 50,
+          "what": "MS LLC Certificate of Formation (one fee on the schedule; online filing not separately priced)",
+          "quote": "F0100   MS LLC Certificate of Formation  $50",
+          "source_url": "https://www.sos.ms.gov/content/documents/Business/FeeSchedule.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "MS LLC Annual Report (no fee)",
+          "quote": "F0108    MS LLC Annual Report  $0",
+          "source_url": "https://www.sos.ms.gov/content/documents/Business/FeeSchedule.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 50,
+        "yearly_usd": 0,
+        "state_year_one_usd": 50,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 50,
+          "what": "Articles of Incorporation, domestic for-profit corporation",
+          "quote": "F0001   Articles of Incorporation  $50",
+          "source_url": "https://www.sos.ms.gov/content/documents/Business/FeeSchedule.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 25,
+          "what": "Annual Report, domestic business corporation",
+          "quote": "F0008    Annual Report  $25",
+          "source_url": "https://www.sos.ms.gov/content/documents/Business/FeeSchedule.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 25,
+          "what": "Franchise tax, minimum yearly (2026 rate $0.50 per $1,000 of capital over $100,000; $25 minimum)",
+          "quote": "The minimum franchise tax due is $25.00​.",
+          "source_url": "https://www.dor.ms.gov/business/corporate-income-and-franchise-tax-faqs",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 50,
+        "yearly_usd": 50,
+        "state_year_one_usd": 100,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Missouri",
+      "code": "MO",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/missouri",
+      "llc": {
+        "formation": {
+          "usd": 50,
+          "what": "Certificates of Limited Liability Company (domestic), filed online; $105 on paper",
+          "quote": "The savings for filing articles of organization for a limited liability company online is $55.00 ($50.00 online versus $105.00 by paper).",
+          "source_url": "https://www.sos.mo.gov/business/faqs",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "No LLC annual report (the Secretary of State FAQ)",
+          "quote": "Do limited liability companies have to file an annual report? \nNo.",
+          "source_url": "https://www.sos.mo.gov/business/faqs",
+          "owed_only_if": null,
+          "frequency": "none"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 50,
+        "yearly_usd": 0,
+        "state_year_one_usd": 50,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 58,
+          "what": "Articles of Incorporation, domestic for-profit corporation, at the minimum fee (30,000 authorized shares; fee rises with authorized capital)",
+          "quote": "30,000 shares are the most that may be authorized for the minimum incorporation fee of $58.00",
+          "source_url": "https://www.sos.mo.gov/business/faqs",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 20,
+          "what": "Annual Registration Report filed timely, online ($45 on paper)",
+          "quote": "Annual Registration Report Filed Timely (on-line) ................................................................................................................................................... 20.00",
+          "source_url": "https://www.sos.mo.gov/CMSImages/Business/fees.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 58,
+        "yearly_usd": 20,
+        "state_year_one_usd": 78,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Montana",
+      "code": "MT",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/montana",
+      "llc": {
+        "formation": {
+          "usd": 35,
+          "what": "Articles of Organization, domestic LLC (2022 Business Services Filing Fees, effective 7-1-2022; the schedule's filing fees online and by paper)",
+          "quote": "Articles of Organization  ................................................................................ $35.00",
+          "source_url": "https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 35,
+          "what": "Annual report filed after April 15 (the standard fee; waived before April 15)",
+          "quote": "Annual report after April 15th  ............................................................................. $35.00",
+          "source_url": "https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 35,
+        "yearly_usd": 35,
+        "state_year_one_usd": 70,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 35,
+          "what": "Articles of Incorporation, domestic for-profit corporation",
+          "quote": "Profit ......................................................................................................... $35.00",
+          "source_url": "https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 35,
+          "what": "Annual report filed after April 15 (waived before April 15)",
+          "quote": "Annual report after April 15th ......................................................................................... $35.00",
+          "source_url": "https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 35,
+        "yearly_usd": 35,
+        "state_year_one_usd": 70,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Nebraska",
+      "code": "NE",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/nebraska",
+      "llc": {
+        "formation": {
+          "usd": 100,
+          "what": "Certificate of Organization, domestic LLC, online (in-office $110)",
+          "quote": "FILING FEE: $110.00 (In-Office) / $100.00 (Online)",
+          "source_url": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Forms/CertificateOfOrganization.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 30,
+          "what": "Biennial Report (LLC)",
+          "quote": "The Biennial Filing fee is $30.00",
+          "source_url": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Reinstatement/DLLCReinstatement.pdf",
+          "owed_only_if": null,
+          "frequency": "biennial"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 15,
+        "state_year_one_usd": 115,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Incorporation, domestic for-profit corporation, online (in-office $110)",
+          "quote": "$110 (In-Office) / $100 (Online)",
+          "source_url": "https://sos.nebraska.gov/business-services/forms-and-fee-information",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": null,
+          "what": "Biennial Report (corporation): standard fee not found on an official page read",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null,
+          "frequency": "biennial"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": null,
+        "state_year_one_usd": null,
+        "every_fee_confirmed": false
+      }
+    },
+    {
+      "state": "Nevada",
+      "code": "NV",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/nevada",
+      "llc": {
+        "formation": {
+          "usd": 75,
+          "what": "Articles of Organization, domestic LLC",
+          "quote": "Articles of Organization $75.00",
+          "source_url": "https://bizhub.nv.gov/filing-processing-fees",
+          "owed_only_if": null
+        },
+        "initial_filing": {
+          "usd": 150,
+          "what": "Initial List of Managers or Members, filed with the formation",
+          "quote": "Initial List of Managers or Members $150.00",
+          "source_url": "https://bizhub.nv.gov/filing-processing-fees",
+          "owed_only_if": null
+        },
+        "report": {
+          "usd": 150,
+          "what": "Annual List of Managers or Members",
+          "quote": "Annual or Amended List of Managers or Members $150.00",
+          "source_url": "https://bizhub.nv.gov/filing-processing-fees",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 200,
+          "what": "Nevada state business license, a yearly fee for an LLC, paid with the annual list",
+          "quote": "In addition, you must pay the $200.00 State Business",
+          "source_url": "https://bizhub.nv.gov/cms-webhook-bff/uploads/bizhub/Annual_List_and_State_Business_License_Non_Corps_Final_6904713d13.pdf",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 225,
+        "yearly_usd": 350,
+        "state_year_one_usd": 575,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 75,
+          "what": "Articles of Incorporation, domestic profit corporation (base fee, for authorized shares of $75,000 or less; it rises with share structure)",
+          "quote": "Articles of Incorporation: The base filing fee is $75.00 and varies based on share structure.",
+          "source_url": "https://bizhub.nv.gov/cms-webhook-bff/uploads/bizhub/Profit_Corporation_Formation_V3_edited_0bfa162b6c.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 150,
+          "what": "Annual List of Officers and Directors, list fee for the lowest share tier ($75,000 or less of authorized shares); the fee rises with share structure",
+          "quote": "Annual or Amended List of Officers and Directors See List Fee Schedule",
+          "source_url": "https://bizhub.nv.gov/cms-webhook-bff/uploads/bizhub/Profit_Corporation_Formation_V3_edited_0bfa162b6c.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 500,
+          "what": "Nevada state business license for a profit corporation, a yearly fee paid with the annual list",
+          "quote": "Business License Fee In additional to the annual list fee, there is a State Business License fee of $500.00 for",
+          "source_url": "https://bizhub.nv.gov/cms-webhook-bff/uploads/bizhub/Annual_List_and_State_Business_License_Corps_Final_2aebeed395.pdf",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 75,
+        "yearly_usd": 650,
+        "state_year_one_usd": 725,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "New Hampshire",
+      "code": "NH",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/new-hampshire",
+      "llc": {
+        "formation": {
+          "usd": 100,
+          "what": "Form LLC-1, Certificate of Formation",
+          "quote": "Certificate of Formation $100",
+          "source_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 100,
+          "what": "Annual Report",
+          "quote": "Annual Report: Report Fee $100",
+          "source_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 100,
+        "state_year_one_usd": 200,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": null,
+          "what": "Articles of Incorporation, domestic for-profit corporation",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": null,
+          "what": "Corporation annual or biennial report (not read)",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": null,
+          "what": "New Hampshire minimum corporate tax, if any (not read)",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": null,
+        "yearly_usd": null,
+        "state_year_one_usd": null,
+        "every_fee_confirmed": false
+      }
+    },
+    {
+      "state": "New Jersey",
+      "code": "NJ",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/new-jersey",
+      "llc": {
+        "formation": {
+          "usd": 100,
+          "what": "Certificate of formation, domestic LLC (Division of Revenue and Enterprise Services)",
+          "quote": "Certificate of formation $100.00",
+          "source_url": "https://www.nj.gov/treasury/revenue/fees.shtml",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 75,
+          "what": "Annual Report, limited liability company",
+          "quote": "Annual Report $75.00",
+          "source_url": "https://www.nj.gov/treasury/revenue/fees.shtml",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 75,
+        "state_year_one_usd": 175,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 100,
+          "what": "Certificate of incorporation, domestic for-profit corporation",
+          "quote": "Certificate of incorporation or limited partnership $100.00",
+          "source_url": "https://www.nj.gov/treasury/revenue/fees.shtml",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 75,
+          "what": "Annual Report - corporate and LP",
+          "quote": "Annual Report - corporate and LP (Expediting is not available on this item.) $75.00",
+          "source_url": "https://www.nj.gov/treasury/revenue/fees.shtml",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": null,
+          "what": "New Jersey corporation business tax minimum, not read",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 75,
+        "state_year_one_usd": 175,
+        "every_fee_confirmed": false
+      }
+    },
+    {
+      "state": "New Mexico",
+      "code": "NM",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/new-mexico",
+      "llc": {
+        "formation": {
+          "usd": null,
+          "what": "Articles/Certificate of Organization, domestic LLC",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": null,
+          "what": "Annual or biennial report for LLCs (not read)",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": null,
+          "what": "New Mexico yearly LLC tax or fee, if any (not read)",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": null,
+        "yearly_usd": null,
+        "state_year_one_usd": null,
+        "every_fee_confirmed": false
+      },
+      "c_corp": {
+        "formation": {
+          "usd": null,
+          "what": "Articles of Incorporation, domestic for-profit corporation",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": null,
+          "what": "Corporation annual or biennial report (not read)",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": null,
+          "what": "New Mexico minimum corporate tax, if any (not read)",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": null,
+        "yearly_usd": null,
+        "state_year_one_usd": null,
+        "every_fee_confirmed": false
+      }
+    },
+    {
+      "state": "New York",
+      "code": "NY",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/new-york",
+      "llc": {
+        "formation": {
+          "usd": 200,
+          "what": "Articles of Organization, domestic LLC",
+          "quote": "Filing fee $200",
+          "source_url": "https://dos.ny.gov/articles-organization-domestic-limited-liability-company-0",
+          "owed_only_if": null
+        },
+        "initial_filing": {
+          "usd": 50,
+          "what": "Certificate of Publication, filed after the newspaper notices",
+          "quote": "A Certificate of Publication, with the affidavits of publication of the newspapers annexed thereto, must be submitted to the Department of State, with a $50 filing fee.",
+          "source_url": "https://dos.ny.gov/articles-organization-domestic-limited-liability-company-0",
+          "owed_only_if": null
+        },
+        "report": {
+          "usd": 9,
+          "what": "Biennial Statement",
+          "quote": "Biennial Statement $9",
+          "source_url": "https://dos.ny.gov/articles-organization-domestic-limited-liability-company-0",
+          "owed_only_if": null,
+          "frequency": "biennial"
+        },
+        "minimum_tax": null,
+        "publication_required": true,
+        "formation_total_usd": 250,
+        "yearly_usd": 4.5,
+        "state_year_one_usd": 254.5,
+        "every_fee_confirmed": false
+      },
+      "c_corp": {
+        "formation": {
+          "usd": null,
+          "what": "Articles of Incorporation, domestic for-profit corporation",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": null,
+          "what": "Corporation annual or biennial report (not read)",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": null,
+          "what": "New York minimum corporate tax, if any (not read)",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": null,
+        "yearly_usd": null,
+        "state_year_one_usd": null,
+        "every_fee_confirmed": false
+      }
+    },
+    {
+      "state": "North Carolina",
+      "code": "NC",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/north-carolina",
+      "llc": {
+        "formation": {
+          "usd": 125,
+          "what": "Articles of Organization, domestic LLC (Secretary of State; online filing fee not separately listed on the fee page)",
+          "quote": "Articles of Organization $125.00",
+          "source_url": "https://sosnc.gov/fees",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 200,
+          "what": "Annual Report (LLC), paper $200; online $203 includes a $3 card fee",
+          "quote": "Your report is due on April 15th of each year after the year of creation.",
+          "source_url": "https://b2b.sosnc.gov/frequently_asked_questions/by_title/_BRD_FAQ_Annual_Reports",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 125,
+        "yearly_usd": 200,
+        "state_year_one_usd": 325,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 125,
+          "what": "Articles of Incorporation, domestic business corporation (Secretary of State)",
+          "quote": "Articles of Incorporation $125.00",
+          "source_url": "https://sosnc.gov/fees",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 25,
+          "what": "Annual Report, business corporation (paper $25; online $21 includes a $3 card fee)",
+          "quote": "Business Corporation $25.00",
+          "source_url": "https://b2b.sosnc.gov/frequently_asked_questions/by_title/_BRD_FAQ_Annual_Reports",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": null,
+          "what": "North Carolina corporate franchise tax (Department of Revenue), not read",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 125,
+        "yearly_usd": 25,
+        "state_year_one_usd": 150,
+        "every_fee_confirmed": false
+      }
+    },
+    {
+      "state": "North Dakota",
+      "code": "ND",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/north-dakota",
+      "llc": {
+        "formation": {
+          "usd": 135,
+          "what": "Registration of a business LLC (articles of organization), domestic",
+          "quote": "Registration (domestic and foreign) - $135",
+          "source_url": "https://www.sos.nd.gov/business/business-services/business-structures/limited-liability-company-llc",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 50,
+          "what": "Annual Report, business LLC (domestic and foreign)",
+          "quote": "Annual Report (domestic and foreign) - $50",
+          "source_url": "https://www.sos.nd.gov/business/business-services/business-structures/limited-liability-company-llc",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 135,
+        "yearly_usd": 50,
+        "state_year_one_usd": 185,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Incorporation, domestic business corporation (Registration, domestic)",
+          "quote": "Registration (domestic) - $100",
+          "source_url": "https://www.sos.nd.gov/business/business-services/business-structures/corporation",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 25,
+          "what": "Annual Report, business corporation (domestic and foreign)",
+          "quote": "Annual Report (domestic and foreign) - $25",
+          "source_url": "https://www.sos.nd.gov/business/business-services/business-structures/corporation",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 25,
+        "state_year_one_usd": 125,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Ohio",
+      "code": "OH",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/ohio",
+      "llc": {
+        "formation": {
+          "usd": 99,
+          "what": "Articles of Organization, domestic LLC (Form 610)",
+          "quote": null,
+          "source_url": "https://www.ohiosos.gov/business/business-filing-forms",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Ohio has no annual or biennial report for an LLC: every Secretary of State fee for an LLC in Ohio's official list of the agency's fees is one time or as needed (the only biennial reports are for LLPs and professional associations)",
+          "quote": "Limited liability companies – filing and recording articles of organization 111.16(F) $99.00 No One time",
+          "source_url": "https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/2025-state-agency-fees-sos.pdf",
+          "owed_only_if": null,
+          "frequency": "none"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 99,
+        "yearly_usd": 0,
+        "state_year_one_usd": 99,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 99,
+          "what": "Articles of Incorporation, for-profit corporation",
+          "quote": null,
+          "source_url": "https://www.ohiosos.gov/business/business-filing-forms",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Ohio has no annual or biennial report for a for-profit corporation: every Secretary of State fee for a domestic corporation in Ohio's official list of the agency's fees is one time or as needed",
+          "quote": "Domestic corporations – initial articles of incorporation, including designation of agent, for corporations not authorized to issue shares of capital stock 111.16(A)(1) $99.00 No One time",
+          "source_url": "https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/2025-state-agency-fees-sos.pdf",
+          "owed_only_if": null,
+          "frequency": "none"
+        },
+        "minimum_tax": {
+          "usd": null,
+          "what": "Ohio minimum corporate tax, if any (not read)",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 99,
+        "yearly_usd": 0,
+        "state_year_one_usd": 99,
+        "every_fee_confirmed": false
+      }
+    },
+    {
+      "state": "Oklahoma",
+      "code": "OK",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/oklahoma",
+      "llc": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Organization, Oklahoma LLC, filing fee (paper or online filing; the fee table gives one amount)",
+          "quote": "Articles of Organization - Oklahoma LLC 18 OS 2055\n| $100.00",
+          "source_url": "https://oklahoma.gov/sos/businesses/business-services/fees.html",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 25,
+          "what": "Annual Certificate, Oklahoma/Foreign LLC",
+          "quote": "Annual Certificates - Oklahoma/Foreign LLC 18 OS 2055.2\n| $25.00",
+          "source_url": "https://oklahoma.gov/sos/businesses/business-services/fees.html",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 25,
+        "state_year_one_usd": 125,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 50,
+          "what": "Articles/Certificate of Incorporation, domestic for-profit corporation (minimum fee; the schedule charges 1/10 of 1% of capital above the minimum)",
+          "quote": "Articles of Incorporation - For Profit 18 OS 1142\n| Min. $50.00 (1/10 of 1%)",
+          "source_url": "https://oklahoma.gov/sos/businesses/business-services/fees.html",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 10,
+          "what": "Annual Certificate, Oklahoma For Profit Corporation (minimum fee; 1/10 of 1% of capital)",
+          "quote": "Annual Certificates 18 OS 1142\n| min. $10.00 (1/10 of 1%)",
+          "source_url": "https://oklahoma.gov/sos/businesses/business-services/fees.html",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 50,
+        "yearly_usd": 10,
+        "state_year_one_usd": 60,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Oregon",
+      "code": "OR",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/oregon",
+      "llc": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Organization, domestic LLC (required processing fee; paper filing form, online filing may cost the same)",
+          "quote": "Required Processing Fee $100",
+          "source_url": "https://sos.oregon.gov/business/documents/business-registry-forms/llc-articles.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 100,
+          "what": "Annual report (Renew a Business), Oregon LLC",
+          "quote": "The required state fee for an Oregon corporation or limited liability company (LLC) annual report is only $100.",
+          "source_url": "https://sos.oregon.gov/business/pages/dont-be-misled.aspx",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 100,
+        "state_year_one_usd": 200,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Incorporation, domestic corporation (general; the schedule lists $50 for nonprofit)",
+          "quote": "Articles of Incorporation $100.00",
+          "source_url": "https://sos.oregon.gov/business/Documents/business-registry-forms/br-fee-schedule.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 100,
+          "what": "Annual report, Oregon corporation",
+          "quote": "The required state fee for an Oregon corporation or limited liability company (LLC) annual report is only $100.",
+          "source_url": "https://sos.oregon.gov/business/pages/dont-be-misled.aspx",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 100,
+        "state_year_one_usd": 200,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Pennsylvania",
+      "code": "PA",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/pennsylvania",
+      "llc": {
+        "formation": {
+          "usd": 125,
+          "what": "Certificate of Organization, domestic LLC",
+          "quote": "Certificate of Organization\n | $125",
+          "source_url": "https://www.pa.gov/agencies/dos/programs/business/fees-and-payments",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 7,
+          "what": "Annual Report (for-profit LLC)",
+          "quote": "The fee is $7 for business corporations, limited liability companies (LLCs), limited partnerships (LPs) and limited liability general partnerships (LLPs).",
+          "source_url": "https://www.pa.gov/agencies/dos/programs/business/types-of-filings-and-registrations/annual-reports",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 125,
+        "yearly_usd": 7,
+        "state_year_one_usd": 132,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 125,
+          "what": "Articles of Incorporation, domestic business corporation (profit)",
+          "quote": "Articles of Incorporation or like instrument incorporating a corporation or association\n | $125",
+          "source_url": "https://www.pa.gov/agencies/dos/programs/business/fees-and-payments",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 7,
+          "what": "Annual Report, for-profit corporation",
+          "quote": "The fee is $7 for business corporations, limited liability companies (LLCs), limited partnerships (LPs) and limited liability general partnerships (LLPs).",
+          "source_url": "https://www.pa.gov/agencies/dos/programs/business/types-of-filings-and-registrations/annual-reports",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 125,
+        "yearly_usd": 7,
+        "state_year_one_usd": 132,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Rhode Island",
+      "code": "RI",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/rhode-island",
+      "llc": {
+        "formation": {
+          "usd": 150,
+          "what": "Articles of Organization, domestic LLC (Department of State filing fee)",
+          "quote": "Complete an initial application for Articles of Organization, a filing fee of $150; one year after the initial filing you will need to submit an annual report yearly for $50 per year",
+          "source_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/types-of-structures",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 50,
+          "what": "Department of State Annual Report, LLC",
+          "quote": "Initial RI Dept. of State Filing Fee | $230 | $230 | $230 | $150 | $20 | $20\n | RI Dept. of State Annual Report | $50 | $60 | $50 | $50 | $0 | $0",
+          "source_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/costs-and-fees",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 400,
+          "what": "RI Division of Taxation minimum annual tax, LLC (owed whether or not business is conducted; not prorated)",
+          "quote": "required to pay a minimum annual tax of $400 to the Rhode Island Division of Taxation.",
+          "source_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/costs-and-fees",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 150,
+        "yearly_usd": 450,
+        "state_year_one_usd": 600,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 230,
+          "what": "Articles of Incorporation, domestic business corporation (Department of State filing fee)",
+          "quote": "Complete an initial application for Articles of Incorporation, a filing fee of $230; one year after the initial filing you will need to submit an annual report yearly for $50 per year",
+          "source_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/types-of-structures",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 50,
+          "what": "Department of State Annual Report, business corporation",
+          "quote": "Initial RI Dept. of State Filing Fee | $230 | $230 | $230 | $150 | $20 | $20\n | RI Dept. of State Annual Report | $50 | $60 | $50 | $50 | $0 | $0",
+          "source_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/costs-and-fees",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 400,
+          "what": "RI Division of Taxation minimum annual tax, corporation (owed whether or not business is conducted; not prorated)",
+          "quote": "required to pay a minimum annual tax of $400 to the Rhode Island Division of Taxation.",
+          "source_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/costs-and-fees",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 230,
+        "yearly_usd": 450,
+        "state_year_one_usd": 680,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "South Carolina",
+      "code": "SC",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/south-carolina",
+      "llc": {
+        "formation": {
+          "usd": 110,
+          "what": "Articles of organization of a limited liability company (S.C. Code 33-44-1204; the Secretary of State collects this fee)",
+          "quote": "(1) articles of organization of a limited liability company: one hundred ten dollars.",
+          "source_url": "https://www.scstatehouse.gov/code/t33c044",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "No annual report found for South Carolina LLCs in the Secretary of State's LLC fee list (33-44-1204)",
+          "quote": null,
+          "source_url": "https://www.scstatehouse.gov/code/t33c044",
+          "owed_only_if": null,
+          "frequency": "none"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 110,
+        "yearly_usd": 0,
+        "state_year_one_usd": 110,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of incorporation, domestic corporation: the $100 Secretary of State tax plus the minimum license fee under Title 12, Chapter 19 (not read, so the total is higher)",
+          "quote": "(1) articles of incorporation, one hundred dollars plus the minimum license fee imposed pursuant to Chapter 19 of Title 12;",
+          "source_url": "https://www.scstatehouse.gov/code/t33c001",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": null,
+          "what": "Annual report, corporation (fee paid to the Department of Revenue under Title 12, Chapter 19)",
+          "quote": "Annual report-As provided in Section 12-19-20\n | Fee Paidto theDepartmentof Revenue",
+          "source_url": "https://www.scstatehouse.gov/code/t33c001",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": null,
+        "state_year_one_usd": null,
+        "every_fee_confirmed": false
+      }
+    },
+    {
+      "state": "South Dakota",
+      "code": "SD",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/south-dakota",
+      "llc": {
+        "formation": {
+          "usd": 150,
+          "what": "Domestic Articles of Organization, filed electronically online (paper filing $165)",
+          "quote": "Domestic Articles of Organization |  Filed Electronically online | $150",
+          "source_url": "https://sdsos.gov/general-information/filing-fees.aspx",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 55,
+          "what": "Annual Report, domestic LLC, filed electronically online (paper $70)",
+          "quote": "Annual Report |  Filed Electronically online | $55",
+          "source_url": "https://sdsos.gov/general-information/filing-fees.aspx",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 150,
+        "yearly_usd": 55,
+        "state_year_one_usd": 205,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 150,
+          "what": "Domestic Articles of Incorporation, filed electronically online (paper $165)",
+          "quote": "Domestic Articles of Incorporation |  |       Filed Electronically online | $150",
+          "source_url": "https://sdsos.gov/general-information/filing-fees.aspx",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 55,
+          "what": "Annual Report, business corporation, filed electronically online (paper $70)",
+          "quote": "Annual Report |  |       Filed Electronically online | $55",
+          "source_url": "https://sdsos.gov/general-information/filing-fees.aspx",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 150,
+        "yearly_usd": 55,
+        "state_year_one_usd": 205,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Tennessee",
+      "code": "TN",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/tennessee",
+      "llc": {
+        "formation": {
+          "usd": 300,
+          "what": "Articles of Organization, Limited Liability Company (form SS-4270; additional fees may apply per the form page)",
+          "quote": "Articles of Organization Limited Liability Company\n (PDF,\n 294.3KB)\n | \n SS-4270\n | \n $300*",
+          "source_url": "https://sos.tn.gov/businesses/services/business-forms-fees",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 300,
+          "what": "Annual report, LLC: $300 minimum, up to $3,000 maximum; +$50 per member above 6 members",
+          "quote": "The annual report fee for LLCs is $300 minimum up to a maximum of $3000.",
+          "source_url": "https://sos.tn.gov/businesses/faqs",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 300,
+        "yearly_usd": 300,
+        "state_year_one_usd": 600,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 100,
+          "what": "Charter For-Profit Corporation (form SS-4417)",
+          "quote": "Charter For-Profit Corporation\n (PDF,\n 285.2KB)\n | \n SS-4417\n | \n $100",
+          "source_url": "https://sos.tn.gov/businesses/services/business-forms-fees",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 20,
+          "what": "Annual report, corporation (plus $20 if the registered agent or office changes)",
+          "quote": "The annual report fee for a corporation is $20",
+          "source_url": "https://sos.tn.gov/businesses/faqs",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 20,
+        "state_year_one_usd": 120,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Texas",
+      "code": "TX",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/texas",
+      "llc": {
+        "formation": {
+          "usd": 300,
+          "what": "Certificate of Formation, limited liability company (Form 205, Secretary of State filing fee)",
+          "quote": "Filing Fee: $300",
+          "source_url": "https://www.sos.state.tx.us/corp/forms/205_boc.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "No annual fee to the Secretary of State",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null,
+          "frequency": "none"
+        },
+        "minimum_tax": {
+          "usd": 0,
+          "what": "Franchise tax: no tax due below the No Tax Due Threshold ($2,650,000 for 2026 and 2027 report years); the franchise tax report is still filed",
+          "quote": "No Tax Due Threshold\n | $2,650,000",
+          "source_url": "https://comptroller.texas.gov/taxes/franchise/",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 300,
+        "yearly_usd": 0,
+        "state_year_one_usd": 300,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 300,
+          "what": "Certificate of Formation, for-profit corporation (Form 201, Secretary of State filing fee)",
+          "quote": "Filing Fee: $300",
+          "source_url": "https://www.sos.state.tx.us/corp/forms/201_boc.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Public Information Report with the franchise tax report (no fee when no tax is due)",
+          "quote": null,
+          "source_url": null,
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 0,
+          "what": "Franchise tax: no tax due below the No Tax Due Threshold ($2,650,000 for 2026 and 2027 report years)",
+          "quote": "No Tax Due Threshold\n | $2,650,000",
+          "source_url": "https://comptroller.texas.gov/taxes/franchise/",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 300,
+        "yearly_usd": 0,
+        "state_year_one_usd": 300,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Utah",
+      "code": "UT",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/utah",
+      "llc": {
+        "formation": {
+          "usd": 59,
+          "what": "Certificate of organization, domestic LLC (Fiscal Year 2026 fee schedule, effective 1 July 2025; the 2026 fee bill keeps it at $54 plus the $5 portal surcharge)",
+          "quote": "Limited liability company (LLC)  - certificate of organization $59",
+          "source_url": "https://commerce.utah.gov/wp-content/uploads/2023/04/currentfees.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 18,
+          "what": "Annual renewal, domestic LLC, including the $5 single sign-on portal surcharge",
+          "quote": "*Domestic/foreign limited liability company (LLC) $18",
+          "source_url": "https://commerce.utah.gov/wp-content/uploads/2023/04/currentfees.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 59,
+        "yearly_usd": 18,
+        "state_year_one_usd": 77,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 59,
+          "what": "Articles of incorporation, business corporation (Fiscal Year 2026 fee schedule)",
+          "quote": "Business corporation  - articles of incorporation $59",
+          "source_url": "https://commerce.utah.gov/wp-content/uploads/2023/04/currentfees.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 18,
+          "what": "Annual renewal, domestic corporation, including the $5 portal surcharge",
+          "quote": "*Domestic/foreign corporation $18",
+          "source_url": "https://commerce.utah.gov/wp-content/uploads/2023/04/currentfees.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 59,
+        "yearly_usd": 18,
+        "state_year_one_usd": 77,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Vermont",
+      "code": "VT",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/vermont",
+      "llc": {
+        "formation": {
+          "usd": 155,
+          "what": "Articles of Organization, domestic LLC (online filing has no extra fee)",
+          "quote": "Articles of Organization\n | 11 V.S.A. § 4023\n | $155.00",
+          "source_url": "https://sos.vermont.gov/business-services/fees-statutes",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 45,
+          "what": "Annual Report (domestic LLC)",
+          "quote": "Annual Report\n | 11 V.S.A. § 4033\n | $45.00",
+          "source_url": "https://sos.vermont.gov/business-services/fees-statutes",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 155,
+        "yearly_usd": 45,
+        "state_year_one_usd": 200,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 155,
+          "what": "Articles of Incorporation, domestic profit corporation (11A V.S.A. § 2.02)",
+          "quote": "Articles of Incorporation\n | 11A V.S.A. § 2.02\n | $155.00",
+          "source_url": "https://sos.vermont.gov/business-services/fees-statutes",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 60,
+          "what": "Annual Report, domestic profit corporation (11A V.S.A. § 16.22)",
+          "quote": "Annual Report\n | 11A V.S.A. § 16.22\n | $60.00",
+          "source_url": "https://sos.vermont.gov/business-services/fees-statutes",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 155,
+        "yearly_usd": 60,
+        "state_year_one_usd": 215,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Virginia",
+      "code": "VA",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/virginia",
+      "llc": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of organization, domestic LLC (Code § 13.1-1005; the SCC's online filing is not separately priced on the statute)",
+          "quote": "For filing any one of the following, the fee shall be $100:",
+          "source_url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter12/",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "No annual report filed; the yearly fee is the annual registration fee below",
+          "quote": null,
+          "source_url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter12/article11/",
+          "owed_only_if": null,
+          "frequency": "none"
+        },
+        "minimum_tax": {
+          "usd": 50,
+          "what": "Annual registration fee, every domestic LLC (Code § 13.1-1062)",
+          "quote": "an annual registration fee of $50,",
+          "source_url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter12/article11/",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 50,
+        "state_year_one_usd": 150,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 75,
+          "what": "Articles of incorporation: $25 filing fee (§ 13.1-616, quoted in notes) plus the charter fee, minimum $50 for up to 25,000 authorized shares (§ 13.1-615.1)",
+          "quote": "$50 for each 25,000 shares or fraction thereof",
+          "source_url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter9/article2/",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Annual report (Code § 13.1-775; no fee stated in that section)",
+          "quote": "the annual report of a domestic or foreign corporation shall be filed with the Commission on or before the last day of the twelfth month next succeeding the month in which it was incorporated or authorized to transact business in the Commonwealth",
+          "source_url": "https://law.lis.virginia.gov/vacode/title13.1/chapter9/section13.1-775/",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 50,
+          "what": "Annual registration fee, corporations with 5,000 or fewer authorized shares (Code § 13.1-775.1)",
+          "quote": "Any such corporation whose number of authorized shares is 5,000 or less shall pay an annual registration fee of $50.",
+          "source_url": "https://law.lis.virginia.gov/vacode/title13.1/chapter9/section13.1-775.1/",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 75,
+        "yearly_usd": 50,
+        "state_year_one_usd": 125,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Washington",
+      "code": "WA",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/washington",
+      "llc": {
+        "formation": {
+          "usd": 180,
+          "what": "Original filing, domestic LLC (online; standard processing)",
+          "quote": "Original Filings\n | $180",
+          "source_url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services",
+          "owed_only_if": null
+        },
+        "initial_filing": {
+          "usd": 0,
+          "what": "Initial Report (principal office and governors), free when filed with the formation document; $10 for an Initial Report filed later within 120 days",
+          "quote": "The initial report can be filed with the origination document for free or it can be submitted at any point within the first 120 days of existence for an additional fee.",
+          "source_url": "https://www.sos.wa.gov/corporations-charities/business-entities/limited-liability-company-llc-professional-llc-pllc-filing-resource-page",
+          "owed_only_if": null
+        },
+        "report": {
+          "usd": 70,
+          "what": "Annual Report, LLC",
+          "quote": "Annual Report\n | $70",
+          "source_url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 180,
+        "yearly_usd": 70,
+        "state_year_one_usd": 250,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 180,
+          "what": "Original filing, domestic profit corporation",
+          "quote": "Original Filings\n | $180",
+          "source_url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 70,
+          "what": "Annual Report, profit corporation",
+          "quote": "Annual Report\n | $70",
+          "source_url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 180,
+        "yearly_usd": 70,
+        "state_year_one_usd": 250,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "West Virginia",
+      "code": "WV",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/west-virginia",
+      "llc": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Organization, domestic LLC (Form LLD-1, rev. 08/2026; veteran-owned organizations are waived)",
+          "quote": "FILING FEE: $100",
+          "source_url": "https://sos.wv.gov/sites/default/files/2026-08/lld-1.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 25,
+          "what": "LLC Annual Report, filed for the current calendar year",
+          "quote": "FILING FEE: If paid by JUNE 30 deadline . . . $25",
+          "source_url": "https://sos.wv.gov/sites/default/files/2026-07/annualreportllc.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 25,
+        "state_year_one_usd": 125,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Incorporation, domestic for-profit corporation (2019 fee schedule; no current corporate articles form read)",
+          "quote": "Domestic For-Profit Corporation  $100.00",
+          "source_url": "https://sos.wv.gov/media/335/download",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 25,
+          "what": "Corporation Annual Report",
+          "quote": "FILING FEE: If paid by JULY 1 deadline . . . . .  $25",
+          "source_url": "https://sos.wv.gov/sites/default/files/2026-04/AR-CORP-COR.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 25,
+        "state_year_one_usd": 125,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Wisconsin",
+      "code": "WI",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/wisconsin",
+      "llc": {
+        "formation": {
+          "usd": 130,
+          "what": "Articles of Organization, domestic LLC, filed online (the paper filing is $170)",
+          "quote": "| ​$130.00",
+          "source_url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Fees.aspx",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 25,
+          "what": "Annual report, domestic LLC (online; $40 on paper)",
+          "quote": "Domestic (WI) Limited Liability Company 183 $25.00 per year",
+          "source_url": "https://dfi.wi.gov/Documents/BusinessServices/BusinessEntities/Forms/CORP5i.pdf",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 130,
+        "yearly_usd": 25,
+        "state_year_one_usd": 155,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Incorporation, domestic business corporation, online (paper is also $100 on this table)",
+          "quote": "| ​$100.00",
+          "source_url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Fees.aspx",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 25,
+          "what": "Annual report, domestic business corporation (online; $40 on paper)",
+          "quote": "Annual Report via Online Filing\n | ​$25.00",
+          "source_url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Fees.aspx",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": null,
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 25,
+        "state_year_one_usd": 125,
+        "every_fee_confirmed": true
+      }
+    },
+    {
+      "state": "Wyoming",
+      "code": "WY",
+      "read_on": "2026-11-30",
+      "page": "https://llcformation.now/states/wyoming",
+      "llc": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Organization, domestic LLC, online (the schedule marks it electronically fileable)",
+          "quote": "Articles of Organization*/Continuance/Domestication ....................................... $100.00",
+          "source_url": "https://sos.wyo.gov/Business/docs/BusinessFees.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Annual report (no separate filing fee; the license tax below is paid with it)",
+          "quote": "The annual report due date for all registered business entities (with the exception of Statutory Trusts) is based on the anniversary month of formation. For example, if your business registers or qualifies on January 15th, your annual report due date will be January 1st of each year.",
+          "source_url": "https://sos.wyo.gov/faqs.aspx?root=BUS",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 60,
+          "what": "Annual report license tax: the greater of $60 or 0.0002 of the assets located and employed in Wyoming, paid with the annual report",
+          "quote": "*Annual Report License tax is $60 or two-tenths of one mill on the dollar ($.0002) whichever is greater based",
+          "source_url": "https://sos.wyo.gov/Business/docs/BusinessFees.pdf",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 60,
+        "state_year_one_usd": 160,
+        "every_fee_confirmed": true
+      },
+      "c_corp": {
+        "formation": {
+          "usd": 100,
+          "what": "Articles of Incorporation, domestic for-profit corporation, online",
+          "quote": "Articles of Incorporation*/Continuance/Domestication ....................................... $100.00",
+          "source_url": "https://sos.wyo.gov/Business/docs/BusinessFees.pdf",
+          "owed_only_if": null
+        },
+        "initial_filing": null,
+        "report": {
+          "usd": 0,
+          "what": "Annual report (no separate filing fee; the license tax below is paid with it)",
+          "quote": "The annual report due date for all registered business entities (with the exception of Statutory Trusts) is based on the anniversary month of formation. For example, if your business registers or qualifies on January 15th, your annual report due date will be January 1st of each year.",
+          "source_url": "https://sos.wyo.gov/faqs.aspx?root=BUS",
+          "owed_only_if": null,
+          "frequency": "annual"
+        },
+        "minimum_tax": {
+          "usd": 60,
+          "what": "Annual report license tax: the greater of $60 or 0.0002 of the assets located and employed in Wyoming",
+          "quote": "*Annual Report License tax is $60 or two-tenths of one mill on the dollar ($.0002) whichever is greater based",
+          "source_url": "https://sos.wyo.gov/Business/docs/BusinessFees.pdf",
+          "owed_only_if": null
+        },
+        "publication_required": false,
+        "formation_total_usd": 100,
+        "yearly_usd": 60,
+        "state_year_one_usd": 160,
+        "every_fee_confirmed": true
+      }
+    }
+  ]
+}

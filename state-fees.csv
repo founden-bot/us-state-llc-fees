@@ -1,0 +1,52 @@
+state,code,llc_filing_fee_usd,llc_yearly_usd,llc_state_year_one_usd,llc_every_fee_confirmed,llc_report_frequency,corp_filing_fee_usd,corp_yearly_usd,corp_state_year_one_usd,corp_every_fee_confirmed,read_on,page
+Alabama,AL,200,0,200,true,none,200,0,200,true,2026-11-30,https://llcformation.now/states/alabama
+Alaska,AK,250,50,300,true,biennial,250,50,300,true,2026-11-30,https://llcformation.now/states/alaska
+Arizona,AZ,50,0,50,true,none,60,45,105,true,2026-11-30,https://llcformation.now/states/arizona
+Arkansas,AR,45,150,195,true,annual,45,150,195,true,2026-11-30,https://llcformation.now/states/arkansas
+California,CA,90,810,900,true,biennial,100,825,925,true,2026-11-30,https://llcformation.now/states/california
+Colorado,CO,50,25,75,true,annual,50,25,75,true,2026-11-30,https://llcformation.now/states/colorado
+Connecticut,CT,120,80,200,true,annual,250,400,650,true,2026-11-30,https://llcformation.now/states/connecticut
+Delaware,DE,110,400,510,true,none,109,225,334,true,2026-11-30,https://llcformation.now/states/delaware
+District of Columbia,DC,99,150,249,true,biennial,99,150,249,true,2026-11-30,https://llcformation.now/states/district-of-columbia
+Florida,FL,125,138.75,263.75,true,annual,35,,,false,2026-11-30,https://llcformation.now/states/florida
+Georgia,GA,100,50,150,true,annual,100,50,150,true,2026-11-30,https://llcformation.now/states/georgia
+Hawaii,HI,50,12.5,62.5,true,annual,50,15,65,true,2026-11-30,https://llcformation.now/states/hawaii
+Idaho,ID,100,0,100,true,annual,100,0,100,true,2026-11-30,https://llcformation.now/states/idaho
+Illinois,IL,150,75,225,true,annual,150,75,225,true,2026-11-30,https://llcformation.now/states/illinois
+Indiana,IN,95,15.5,110.5,true,biennial,95,15.5,110.5,true,2026-11-30,https://llcformation.now/states/indiana
+Iowa,IA,50,15,65,true,biennial,50,30,80,true,2026-11-30,https://llcformation.now/states/iowa
+Kansas,KS,85,45,130,true,biennial,85,45,130,true,2026-11-30,https://llcformation.now/states/kansas
+Kentucky,KY,40,15,55,true,annual,50,15,65,true,2026-11-30,https://llcformation.now/states/kentucky
+Louisiana,LA,125,35,160,true,annual,95,35,130,true,2026-11-30,https://llcformation.now/states/louisiana
+Maine,ME,175,85,260,true,annual,145,85,230,true,2026-11-30,https://llcformation.now/states/maine
+Maryland,MD,100,300,400,true,annual,120,300,420,true,2026-11-30,https://llcformation.now/states/maryland
+Massachusetts,MA,500,500,1000,true,annual,275,125,400,false,2026-11-30,https://llcformation.now/states/massachusetts
+Michigan,MI,50,25,75,true,annual,,,,false,2026-11-30,https://llcformation.now/states/michigan
+Minnesota,MN,155,0,155,true,annual,155,0,155,true,2026-11-30,https://llcformation.now/states/minnesota
+Mississippi,MS,50,0,50,true,annual,50,50,100,true,2026-11-30,https://llcformation.now/states/mississippi
+Missouri,MO,50,0,50,true,none,58,20,78,true,2026-11-30,https://llcformation.now/states/missouri
+Montana,MT,35,35,70,true,annual,35,35,70,true,2026-11-30,https://llcformation.now/states/montana
+Nebraska,NE,100,15,115,true,biennial,100,,,false,2026-11-30,https://llcformation.now/states/nebraska
+Nevada,NV,225,350,575,true,annual,75,650,725,true,2026-11-30,https://llcformation.now/states/nevada
+New Hampshire,NH,100,100,200,true,annual,,,,false,2026-11-30,https://llcformation.now/states/new-hampshire
+New Jersey,NJ,100,75,175,true,annual,100,75,175,false,2026-11-30,https://llcformation.now/states/new-jersey
+New Mexico,NM,,,,false,annual,,,,false,2026-11-30,https://llcformation.now/states/new-mexico
+New York,NY,250,4.5,254.5,false,biennial,,,,false,2026-11-30,https://llcformation.now/states/new-york
+North Carolina,NC,125,200,325,true,annual,125,25,150,false,2026-11-30,https://llcformation.now/states/north-carolina
+North Dakota,ND,135,50,185,true,annual,100,25,125,true,2026-11-30,https://llcformation.now/states/north-dakota
+Ohio,OH,99,0,99,true,none,99,0,99,false,2026-11-30,https://llcformation.now/states/ohio
+Oklahoma,OK,100,25,125,true,annual,50,10,60,true,2026-11-30,https://llcformation.now/states/oklahoma
+Oregon,OR,100,100,200,true,annual,100,100,200,true,2026-11-30,https://llcformation.now/states/oregon
+Pennsylvania,PA,125,7,132,true,annual,125,7,132,true,2026-11-30,https://llcformation.now/states/pennsylvania
+Rhode Island,RI,150,450,600,true,annual,230,450,680,true,2026-11-30,https://llcformation.now/states/rhode-island
+South Carolina,SC,110,0,110,true,none,100,,,false,2026-11-30,https://llcformation.now/states/south-carolina
+South Dakota,SD,150,55,205,true,annual,150,55,205,true,2026-11-30,https://llcformation.now/states/south-dakota
+Tennessee,TN,300,300,600,true,annual,100,20,120,true,2026-11-30,https://llcformation.now/states/tennessee
+Texas,TX,300,0,300,true,none,300,0,300,true,2026-11-30,https://llcformation.now/states/texas
+Utah,UT,59,18,77,true,annual,59,18,77,true,2026-11-30,https://llcformation.now/states/utah
+Vermont,VT,155,45,200,true,annual,155,60,215,true,2026-11-30,https://llcformation.now/states/vermont
+Virginia,VA,100,50,150,true,none,75,50,125,true,2026-11-30,https://llcformation.now/states/virginia
+Washington,WA,180,70,250,true,annual,180,70,250,true,2026-11-30,https://llcformation.now/states/washington
+West Virginia,WV,100,25,125,true,annual,100,25,125,true,2026-11-30,https://llcformation.now/states/west-virginia
+Wisconsin,WI,130,25,155,true,annual,100,25,125,true,2026-11-30,https://llcformation.now/states/wisconsin
+Wyoming,WY,100,60,160,true,annual,100,60,160,true,2026-11-30,https://llcformation.now/states/wyoming

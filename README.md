@@ -41,6 +41,20 @@ The state's year one is its filing fee, any filing due right after it, and one y
 
 These are the state's own fees only. A founder abroad also pays a registered agent in the state every year, and a single-member LLC owned by a non-US person files Form 5472 with a pro forma Form 1120 every year. [The calculator](https://llcformation.now/?utm_source=github&utm_medium=dataset) adds them up for any state.
 
+## Which state, and LLC or C-corp
+
+- [Which state costs least to keep](https://llcformation.now/best-state-for-llc-non-resident?utm_source=github&utm_medium=dataset): every state whose fees are all confirmed, ranked by what an LLC pays it over five years, for a founder who lives outside the US. Arizona's $0 a year comes with a newspaper notice when the registered agent's street address is outside Maricopa or Pima County (its Corporation Commission's own filing instructions).
+- [LLC or C-corp from abroad](https://llcformation.now/llc-vs-c-corp?utm_source=github&utm_medium=dataset): what each costs the state, and what each files with the IRS, in the IRS's own words.
+
+## In other languages
+
+Every state's page and the same ranking, in the reader's language:
+
+- Español: [mejor estado para abrir una LLC](https://llcformation.now/es/mejor-estado-para-abrir-llc?utm_source=github&utm_medium=dataset), [una LLC en Nuevo México](https://llcformation.now/es/estados/new-mexico?utm_source=github&utm_medium=dataset), [en Wyoming](https://llcformation.now/es/estados/wyoming?utm_source=github&utm_medium=dataset), [en Florida](https://llcformation.now/es/estados/florida?utm_source=github&utm_medium=dataset)
+- Português: [melhor estado para abrir LLC](https://llcformation.now/pt/melhor-estado-para-abrir-llc?utm_source=github&utm_medium=dataset), [uma LLC na Flórida](https://llcformation.now/pt/estados/florida?utm_source=github&utm_medium=dataset), [em Wyoming](https://llcformation.now/pt/estados/wyoming?utm_source=github&utm_medium=dataset)
+- Deutsch: [bester Bundesstaat für eine US-LLC](https://llcformation.now/de/bester-bundesstaat-fuer-us-llc?utm_source=github&utm_medium=dataset), [LLC in Wyoming](https://llcformation.now/de/bundesstaaten/wyoming?utm_source=github&utm_medium=dataset), [in Delaware](https://llcformation.now/de/bundesstaaten/delaware?utm_source=github&utm_medium=dataset)
+- Français : [meilleur État pour créer une LLC](https://llcformation.now/fr/meilleur-etat-pour-creer-une-llc?utm_source=github&utm_medium=dataset), [une LLC dans le Wyoming](https://llcformation.now/fr/etats/wyoming?utm_source=github&utm_medium=dataset), [en Floride](https://llcformation.now/fr/etats/florida?utm_source=github&utm_medium=dataset)
+
 ## Updates
 
 State fees change (Wyoming's schedule took effect 1 July 2026, Delaware's LLC tax rose to $400). Each state is read again at least monthly, and this repository follows.

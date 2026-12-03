@@ -39,7 +39,7 @@ The state's year one is its filing fee, any filing due right after it, and one y
 | [Nevada](https://llcformation.cc/states/nevada?utm_source=github&utm_medium=dataset) | $225 | $350 | $575 | $725 |
 | [California](https://llcformation.cc/states/california?utm_source=github&utm_medium=dataset) | $90 | $810 | $900 | $925 |
 
-These are the state's own fees only. A founder abroad also pays a registered agent in the state every year, and a single-member LLC owned by a non-US person files Form 5472 with a pro forma Form 1120 every year. [The calculator](https://llcformation.cc/?utm_source=github&utm_medium=dataset) adds them up for any state.
+These are the state's own fees only. A founder abroad also pays a registered agent in the state every year, and a foreign-owned single-member LLC generally files Form 5472 with a pro forma Form 1120 for any tax year with a reportable related-party transaction (including formation payments, contributions or distributions). [The calculator](https://llcformation.cc/?utm_source=github&utm_medium=dataset) adds them up for any state.
 
 ## What the formation services charge
 

@@ -80,7 +80,7 @@ State fees change (Wyoming's schedule took effect 1 July 2026, Delaware's LLC ta
 
 ## License
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "LLCformation.cc (llcformation.now)".
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "LLCformation.cc (llcformation.cc)".
 
 LLCformation.cc compares published fees and prices. It is not a law firm, an accountant or a registered agent, and nothing here is legal or tax advice. It earns referral fees from some formation services; this data holds no service prices.
 

@@ -95,6 +95,7 @@ Query verified 2027 US LLC & C-corp state fees and formation service totals dire
 
 - **Endpoint:** `https://llcformation.cc/api/mcp`
 - **Official MCP Registry:** `cc.llcformation/us-llc-fees`
+- **Public REST API & OpenAPI 3.1 Spec:** `https://llcformation.cc/api/v1/openapi.json` (`GET /api/v1/states`, `GET /api/v1/states/{state}`)
 - **A2A Agent Card:** `https://llcformation.cc/.well-known/agent-card.json`
 - **Tools:** `get_state_llc_cost`, `compare_formation_services`, `get_cheapest_llc_states`
 

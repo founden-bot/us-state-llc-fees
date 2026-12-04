@@ -85,6 +85,8 @@ State fees change (Wyoming's schedule took effect 1 July 2026, Delaware's LLC ta
 LLCformation.cc compares published fees and prices. It is not a law firm, an accountant or a registered agent, and nothing here is legal or tax advice. It earns referral fees from some formation services; this data holds no service prices.
 
 ## Guides for founders outside the US
+- [Best LLC formation service for non-US residents (year-one and 5-year totals)](https://llcformation.cc/non-us-founders/best-llc-service?utm_source=github&utm_medium=dataset&utm_campaign=best-non-us)
+- [US business accounts for non-resident owners](https://llcformation.cc/non-us-founders/business-bank-account?utm_source=github&utm_medium=dataset)
 
 - [Using Stripe from an unsupported country (25 countries)](https://llcformation.cc/non-us-founders/stripe?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global)
 - [Wyoming vs Delaware from Mexico (Spanish)](https://llcformation.cc/es/comparar/wyoming-vs-delaware?utm_source=github&utm_medium=dataset&utm_campaign=mx-llc#desde-mexico)

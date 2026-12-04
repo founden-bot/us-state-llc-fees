@@ -89,6 +89,21 @@ State fees change (Wyoming's schedule took effect 1 July 2026, Delaware's LLC ta
 - [Best LLC service for non-US residents](https://llcformation.cc/non-us-founders/best-llc-service)
 - [LLC guides by business model (Amazon FBA, Shopify, SaaS, freelancers, real estate)](https://llcformation.cc/llc-for)
 
+## Remote MCP Server (for AI assistants)
+
+Query verified 2027 US LLC & C-corp state fees and formation service totals directly from Claude, Cursor, or any MCP-compatible client using our public, zero-auth Streamable HTTP remote MCP server:
+
+- **Endpoint:** `https://llcformation.cc/api/mcp`
+- **Official MCP Registry:** `cc.llcformation/us-llc-fees`
+- **A2A Agent Card:** `https://llcformation.cc/.well-known/agent-card.json`
+- **Tools:** `get_state_llc_cost`, `compare_formation_services`, `get_cheapest_llc_states`
+
+More 2027 buyer guides built on this dataset:
+- [2026-2027 US LLC fee & compliance update tracker](https://llcformation.cc/llc-fee-changes-2027)
+- [DIY vs LLC formation service cost breakdown](https://llcformation.cc/diy-vs-llc-formation-service)
+- [How to start an LLC in 2027 (6-step guide)](https://llcformation.cc/how-to-start-an-llc)
+- [EIN number cost: $0 IRS vs formation service add-ons](https://llcformation.cc/ein-number-cost)
+
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "LLCformation.cc (llcformation.cc)".

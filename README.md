@@ -7,6 +7,7 @@ Maintained by [LLCformation.cc](https://llcformation.cc/?utm_source=github&utm_m
 ## Files
 
 - `state-fees.csv`: one row per state with the LLC and C-corp filing fee, the yearly state fees, the state's year one, whether every fee is confirmed, the day it was read and the state's page on LLCformation.cc.
+- `state-5yr-ranking.csv`: all 49 fully confirmed US jurisdictions ranked by 5-year LLC state fees and 5-year total with a registered agent, with links to each state's fee breakdown and 2027 service ranking.
 - `state-fees.json`: the same, with each fee's own words (`quote`), the official page it was read on (`source_url`), what it is for, and when it is owed only in some cases (`owed_only_if`).
 
 ## What "year one" means here

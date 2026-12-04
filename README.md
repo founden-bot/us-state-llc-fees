@@ -78,6 +78,16 @@ Every state's page and the same ranking, in the reader's language:
 
 State fees change (Wyoming's schedule took effect 1 July 2026, Delaware's LLC tax rose to $400). Each state is read again at least monthly, and this repository follows.
 
+
+## 2027 guides built on this dataset
+
+- [How much does an LLC cost in 2027](https://llcformation.cc/how-much-does-an-llc-cost)
+- [Cheapest state to form an LLC in 2027](https://llcformation.cc/cheapest-state-to-form-an-llc)
+- [Starting a US LLC in 2027 (December vs January rules)](https://llcformation.cc/start-an-llc-in-2027)
+- [Best LLC service by state (all 50 states and DC)](https://llcformation.cc/best-llc-service)
+- [Best LLC service for non-US residents](https://llcformation.cc/non-us-founders/best-llc-service)
+- [LLC guides by business model (Amazon FBA, Shopify, SaaS, freelancers, real estate)](https://llcformation.cc/llc-for)
+
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "LLCformation.cc (llcformation.cc)".

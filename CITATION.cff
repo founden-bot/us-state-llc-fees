@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "US State LLC and C-Corp Filing and Annual Fees (All 50 States and DC)"
+message: "If you use this dataset, please cite LLCformation.cc as below."
+type: dataset
+authors:
+  - name: "LLCformation.cc"
+    website: "https://llcformation.cc"
+url: "https://llcformation.cc/states"
+repository-code: "https://github.com/founden-bot/us-state-llc-fees"
+license: CC-BY-4.0
+version: "2026.12"
+date-released: "2026-12-04"
+keywords:
+  - us-llc
+  - state-filing-fees
+  - business-formation
+  - delaware-llc
+  - wyoming-llc
+  - open-data

@@ -118,3 +118,6 @@ LLCformation.cc compares published fees and prices. It is not a law firm, an acc
 - [Using Stripe from an unsupported country (25 countries)](https://llcformation.cc/non-us-founders/stripe?utm_source=github&utm_medium=dataset&utm_campaign=stripe-global)
 - [Wyoming vs Delaware from Mexico (Spanish)](https://llcformation.cc/es/comparar/wyoming-vs-delaware?utm_source=github&utm_medium=dataset&utm_campaign=mx-llc#desde-mexico)
 - [Opening a US LLC or C-corp from Brazil (Portuguese)](https://llcformation.cc/pt/abrir-llc-nos-eua?utm_source=github&utm_medium=dataset&utm_campaign=br-llc#formacao-brasil)
+- [Starting a US LLC in 2027: December vs January & delayed effective dates](https://llcformation.cc/start-an-llc-in-2027?utm_source=github&utm_medium=dataset&utm_campaign=start-2027)
+- [Wyoming vs New Mexico LLC: $400 vs $50 over 5 years](https://llcformation.cc/compare/wyoming-vs-new-mexico?utm_source=github&utm_medium=dataset&utm_campaign=wy-vs-nm-2027)
+- [US business address & virtual mailboxes for non-US LLCs (7 verified providers)](https://llcformation.cc/non-us-founders/us-business-address?utm_source=github&utm_medium=dataset&utm_campaign=us-address-2027)

@@ -146,6 +146,9 @@ For founders forming a US LLC from outside the United States (including Stripe-u
 
 Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC BY 4.0):
 - **CERN Zenodo DOI:** https://doi.org/10.5281/zenodo.24851629
+- **Harvard Dataverse DOI:** https://doi.org/10.7910/DVN/Q4HDG8
+- **Elsevier Mendeley Data DOI:** https://doi.org/10.17632/bbvkjy3zdx.1
+- **Elsevier SSRN Working Paper:** https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786878
 - **Internet Archive (PDF Report):** https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report
 
 ## Interactive Web Explorers (GitHub Pages, CC BY 4.0)

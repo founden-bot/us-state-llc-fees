@@ -1,19 +1,19 @@
 cff-version: 1.2.0
-title: "US State LLC and C-Corp Filing and Annual Fees (All 50 States and DC)"
-message: "If you use this dataset, please cite LLCformation.cc as below."
-type: dataset
+message: "If you use this dataset of US state LLC & C-Corp statutory fees or 2027 formation service prices, please cite it as below."
+title: "2027 US State LLC & C-Corp Statutory Fees, 21 Formation Services, and US Virtual Mailboxes Benchmark Dataset"
 authors:
-  - name: "LLCformation.cc"
+  - name: "LLCformation.cc Research Team"
     website: "https://llcformation.cc"
-url: "https://llcformation.cc/states"
+version: "2027.2"
+doi: "10.5281/zenodo.24851629"
+date-released: "2026-12-05"
+license: "CC-BY-4.0"
+url: "https://llcformation.cc/llc-cost-calculator"
 repository-code: "https://github.com/founden-bot/us-state-llc-fees"
-license: CC-BY-4.0
-version: "2026.12"
-date-released: "2026-12-04"
 keywords:
-  - us-llc
-  - state-filing-fees
-  - business-formation
-  - delaware-llc
-  - wyoming-llc
-  - open-data
+  - "US LLC fees"
+  - "Delaware franchise tax"
+  - "Wyoming LLC"
+  - "business formation"
+  - "non-US founders"
+  - "open data"

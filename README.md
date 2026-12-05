@@ -157,7 +157,7 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 ## Localized 2027 US LLC Cost Calculators (7 Languages, CC BY 4.0)
 
 - **日本語 (Japanese):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/ja.html) | [Hugging Face Space](https://huggingface.co/spaces/llcformation/us-llc-cost-calculator-jp-2027) | [Full Guide](https://llcformation.cc/ja/america-llc-setsuritsu-hiyou)
-- **Español (Spanish):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/es.html) | [Full Guide](https://llcformation.cc/es/mejor-servicio-llc-usa)
+- **Español (Spanish):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/es.html) | [Hugging Face Space](https://huggingface.co/spaces/llcformation/calculadora-llc-usa-2027-es) | [Full Guide](https://llcformation.cc/es/mejor-servicio-llc-usa)
 - **Português (Portuguese):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/pt.html) | [Full Guide](https://llcformation.cc/pt/melhor-servico-llc-eua)
 - **Deutsch (German):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/de.html) | [Full Guide](https://llcformation.cc/de/bester-llc-service-usa)
 - **한국어 (Korean):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/ko.html) | [Full Guide](https://llcformation.cc/ko/miguk-llc-seollip-daehaeng-bigyo)

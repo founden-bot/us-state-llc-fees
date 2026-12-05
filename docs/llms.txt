@@ -31,3 +31,12 @@
 - Elsevier Mendeley Data: https://doi.org/10.17632/bbvkjy3zdx.1
 - Elsevier SSRN Working Paper: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786878
 - Internet Archive Permanent Mirror: https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report
+
+## New 2027 BOFU Interactive Spaces & Open-Data Guides
+- Non-US Business Bank Account & USPS Form 1583 Selector (HF Space): https://huggingface.co/spaces/llcformation/non-us-business-bank-account-selector-2027
+- Dec 2026 vs Jan 1, 2027 US LLC Timing & IRS Form 5472 Checker (HF Space): https://huggingface.co/spaces/llcformation/december-2026-vs-january-2027-llc-timer
+- Tailor Brands vs Bizee vs doola vs Firstbase vs Northwest Comparator (HF Space): https://huggingface.co/spaces/llcformation/tailor-brands-vs-bizee-vs-doola-2027
+- Best US Virtual Business Address & USPS Form 1583 Guide: https://founden-bot.github.io/us-llc-formation-services-prices/best-us-virtual-mailbox-form-1583-2027.html
+- LegalZoom vs Rocket Lawyer vs Tailor Brands 2027 Audit: https://founden-bot.github.io/us-llc-formation-services-prices/legalzoom-vs-rocket-lawyer-vs-tailor-brands-2027.html
+- Wyoming vs New Mexico vs Delaware 2027 5-Year Comparison: https://founden-bot.github.io/us-state-llc-fees/wyoming-vs-new-mexico-vs-delaware-llc-2027.html
+- Elsevier SSRN Working Paper (Abstract 7786878): https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786878

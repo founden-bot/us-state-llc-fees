@@ -130,3 +130,20 @@ LLCformation.cc compares published fees and prices. It is not a law firm, an acc
 - [Starting a US LLC in 2027: December vs January & delayed effective dates](https://llcformation.cc/start-an-llc-in-2027?utm_source=github&utm_medium=dataset&utm_campaign=start-2027)
 - [Wyoming vs New Mexico LLC: $400 vs $50 over 5 years](https://llcformation.cc/compare/wyoming-vs-new-mexico?utm_source=github&utm_medium=dataset&utm_campaign=wy-vs-nm-2027)
 - [US business address & virtual mailboxes for non-US LLCs (7 verified providers)](https://llcformation.cc/non-us-founders/us-business-address?utm_source=github&utm_medium=dataset&utm_campaign=us-address-2027)
+
+
+## International Founder & Stripe-Unsupported Market Guides (2027)
+
+For founders forming a US LLC from outside the United States (including Stripe-unsupported jurisdictions), full localized 2027 service comparisons, EIN-without-SSN steps, US CMRA virtual mailbox benchmarks, and Form 5472 ($25,000 penalty) compliance guides are maintained at:
+
+- **Spanish (LATAM & Spain):** [Mejor servicio para abrir una LLC en USA (2027)](https://llcformation.cc/es/mejor-servicio-llc-usa?utm_source=github&utm_medium=readme&utm_campaign=open-data-intl-2027)
+- **French (EU & Francophone):** [Meilleur service pour creer une LLC aux USA (2027)](https://llcformation.cc/fr/meilleur-service-llc-usa?utm_source=github&utm_medium=readme&utm_campaign=open-data-intl-2027)
+- **Portuguese (Brazil & Portugal):** [Melhor servico para abrir LLC nos EUA (2027)](https://llcformation.cc/pt/melhor-servico-llc-eua?utm_source=github&utm_medium=readme&utm_campaign=open-data-intl-2027)
+- **Arabic (MENA):** [Afdal khidmat tasis LLC fi Amrika (2027)](https://llcformation.cc/ar/afdal-khidmat-tasis-llc-fi-amrika?utm_source=github&utm_medium=readme&utm_campaign=open-data-intl-2027)
+- **South Korea (Stripe via US LLC):** [US LLC + Stripe Guide for South Korea Founders](https://llcformation.cc/non-us-founders/stripe/south-korea?utm_source=github&utm_medium=readme&utm_campaign=open-data-intl-2027)
+- **Vietnam (Stripe via US LLC):** [US LLC + Stripe Guide for Vietnam Founders](https://llcformation.cc/non-us-founders/stripe/vietnam?utm_source=github&utm_medium=readme&utm_campaign=open-data-intl-2027)
+- **Taiwan (Stripe via US LLC):** [US LLC + Stripe Guide for Taiwan Founders](https://llcformation.cc/non-us-founders/stripe/taiwan?utm_source=github&utm_medium=readme&utm_campaign=open-data-intl-2027)
+
+Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC BY 4.0):
+- **CERN Zenodo DOI:** https://doi.org/10.5281/zenodo.24844656
+- **Internet Archive (PDF Report):** https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report

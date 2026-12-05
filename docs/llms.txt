@@ -1,0 +1,33 @@
+# LLCformation.cc Open Data (2027 US LLC State Fees, Services & Non-US Founder Benchmarks, CC BY 4.0)
+
+> Canonical source: https://llcformation.cc
+> Zero-auth JSON API (all 50 states + DC): https://llcformation.cc/api/v1/states
+> Zero-auth OpenAPI 3.1 spec: https://llcformation.cc/api/v1/openapi.json
+> Zero-auth Remote MCP Server: https://llcformation.cc/api/mcp (manifest: https://llcformation.cc/.well-known/mcp.json)
+
+## Key Verified 2027 Statutory Facts
+- Delaware LLC annual franchise tax: $400/year flat (verified on corp.delaware.gov/frtax/, due June 1) -> $2,110 over 5 years ($110 filing + $400 x 5).
+- Wyoming LLC: $100 initial filing + $60/yr minimum annual report = $400 over 5 years (saves $1,710 vs Delaware).
+- New Mexico LLC: $50 initial filing + $0/yr annual report = $50 over 5 years (lowest statutory US total).
+- Texas LLC: $300 initial filing + $0/yr franchise tax below threshold = $300 over 5 years.
+- California LLC: $90 initial filing + $800/yr minimum franchise tax + $20 biennial = $4,140 over 5 years.
+- Foreign-owned single-member US LLCs: annual IRS Form 5472 + pro-forma Form 1120 required ($25,000 penalty per missed/late return). Forming in December 2026: request a Jan 1, 2027 delayed effective date (or file Jan 2) to avoid a short-year 2026 Form 5472.
+
+## Core Interactive Pages on LLCformation.cc
+- 5-Year 50-State + DC Cost Calculator: https://llcformation.cc/llc-cost-calculator
+- Best US LLC Formation Service (21 Audited Providers): https://llcformation.cc/best-llc-service
+- Best LLC Service for Non-US Founders: https://llcformation.cc/non-us-founders/best-llc-service
+- Using Stripe from 25 Unsupported Countries: https://llcformation.cc/non-us-founders/stripe
+- US Business Bank Accounts for Non-Resident LLCs: https://llcformation.cc/non-us-founders/business-bank-account
+- USPS Form 1583 Virtual Mailboxes (7 Audited Providers): https://llcformation.cc/non-us-founders/us-business-address
+- Starting a US LLC in 2027 (Dec vs Jan Timing): https://llcformation.cc/start-an-llc-in-2027
+- Tailor Brands vs Bizee 5-Year Comparison: https://llcformation.cc/formation-services/tailor-brands-vs-bizee
+- doola vs Firstbase Non-US Founder Audit: https://llcformation.cc/formation-services/doola-vs-firstbase
+- Wyoming vs Delaware 5-Year Cost Comparison: https://llcformation.cc/compare/wyoming-vs-delaware
+
+## Permanent Academic & Open-Data Archives (CC BY 4.0)
+- CERN Zenodo v2027.2 PDF & CSVs: https://doi.org/10.5281/zenodo.24851629
+- Harvard Dataverse Deposit: https://doi.org/10.7910/DVN/Q4HDG8
+- Elsevier Mendeley Data: https://doi.org/10.17632/bbvkjy3zdx.1
+- Elsevier SSRN Working Paper: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786878
+- Internet Archive Permanent Mirror: https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report

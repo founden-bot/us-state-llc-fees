@@ -147,3 +147,9 @@ For founders forming a US LLC from outside the United States (including Stripe-u
 Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC BY 4.0):
 - **CERN Zenodo DOI:** https://doi.org/10.5281/zenodo.24851629
 - **Internet Archive (PDF Report):** https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report
+
+## Interactive Web Explorers (GitHub Pages, CC BY 4.0)
+
+- **50-State + DC 5-Year LLC Fee Explorer:** https://founden-bot.github.io/us-state-llc-fees/
+- **21 Formation Services & 7 USPS Form 1583 Mailboxes Explorer:** https://founden-bot.github.io/us-llc-formation-services-prices/
+- **Non-US Founder US LLC & 25 Stripe-Unsupported Countries Directory:** https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/

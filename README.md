@@ -1,6 +1,6 @@
 # US state LLC and C-corp fees, all 50 states and DC
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24844656.svg)](https://doi.org/10.5281/zenodo.24844656)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24851629.svg)](https://doi.org/10.5281/zenodo.24851629)
 
 What every US state charges to form an LLC or a C-corporation and to keep it each year, with each fee quoted word for word from the state's own page (its Secretary of State, Division of Corporations or tax department) and the day it was read. Last read: 2026-11-30.
 
@@ -10,7 +10,7 @@ Maintained by [LLCformation.cc](https://llcformation.cc/?utm_source=github&utm_m
 
 Download the 4-page 2027 benchmark report combining all 50 states + DC statutory fees, 21 formation services, 7 US virtual mailbox (CMRA) providers, and 25 Stripe-unsupported countries:
 - **PDF Report:** [LLCformation-2027-US-LLC-Cost-Benchmark-Report.pdf](./LLCformation-2027-US-LLC-Cost-Benchmark-Report.pdf)
-- **Permanent Archives:** [CERN Zenodo DOI 10.5281/zenodo.24844656](https://doi.org/10.5281/zenodo.24844656) | [Internet Archive PDF Mirror](https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report)
+- **Permanent Archives:** [CERN Zenodo DOI 10.5281/zenodo.24851629](https://doi.org/10.5281/zenodo.24851629) | [Internet Archive PDF Mirror](https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report)
 - **Interactive Tools & 2027 Guides:** [5-Year LLC Cost Calculator](https://llcformation.cc/llc-cost-calculator?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Starting an LLC in 2027 (Dec vs Jan Delayed Effective Date)](https://llcformation.cc/start-an-llc-in-2027?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Best LLC Formation Services (2027)](https://llcformation.cc/best-llc-service?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Using Stripe from 25 Unsupported Countries](https://llcformation.cc/non-us-founders/stripe?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Stripe Atlas Alternatives](https://llcformation.cc/services/stripe-atlas/alternatives?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [StartFleet 2027 Cost Breakdown](https://llcformation.cc/services/startfleet?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027)
 
 ## Files
@@ -145,5 +145,5 @@ For founders forming a US LLC from outside the United States (including Stripe-u
 - **Taiwan (Stripe via US LLC):** [US LLC + Stripe Guide for Taiwan Founders](https://llcformation.cc/non-us-founders/stripe/taiwan?utm_source=github&utm_medium=readme&utm_campaign=open-data-intl-2027)
 
 Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC BY 4.0):
-- **CERN Zenodo DOI:** https://doi.org/10.5281/zenodo.24844656
+- **CERN Zenodo DOI:** https://doi.org/10.5281/zenodo.24851629
 - **Internet Archive (PDF Report):** https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report

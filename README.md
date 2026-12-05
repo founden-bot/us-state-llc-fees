@@ -197,3 +197,8 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **Wyoming vs New Mexico vs Delaware 2027 5-Year Comparison:** https://founden-bot.github.io/us-state-llc-fees/wyoming-vs-new-mexico-vs-delaware-llc-2027.html
 - **Wyoming vs Delaware vs New Mexico 5-Year LLC Cost Calculator (HF Space):** https://huggingface.co/spaces/llcformation/wyoming-vs-delaware-vs-new-mexico-llc-2027
 - **US Virtual Business Address & USPS Form 1583 Comparator (HF Space):** https://huggingface.co/spaces/llcformation/us-virtual-mailbox-form-1583-comparator-2027
+## Direct 2026-2027 Peak-Season LLC Cutoffs & Service Audits (LLCformation.cc)
+
+- **2026-2027 Year-End LLC Filing Deadlines & January 1 Delayed Effective Date Cutoffs:** https://llcformation.cc/llc-year-end-deadlines-2026-2027
+- **Forming a US LLC in December 2026 vs. January 2027 (Non-US Form 5472 Stub-Year Math):** https://llcformation.cc/non-us-founders/llc-december-or-january
+- **Firstbase LLC 2027 Year-1 ($558) & 5-Year Cost Audit vs. Alternatives:** https://llcformation.cc/services/firstbase

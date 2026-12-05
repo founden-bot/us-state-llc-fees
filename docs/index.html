@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 US State LLC Filing &amp; 5-Year Statutory Fees Dataset (50 States + DC) | LLCformation.cc</title>
+<meta name="description" content="Open CC BY 4.0 benchmark dataset and interactive 5-year US LLC cost calculator across all 50 US states and Washington, DC. Verified 2027 Secretary of State schedules including Delaware $400/yr franchise tax and Wyoming $60/yr.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2027 US State LLC Filing and 5-Year Statutory Fees Dataset (50 States + DC)",
+  "description": "Verified 2027 Secretary of State LLC initial filing fees, annual report and franchise taxes, and 5-year statutory totals across all 50 US states and Washington, DC.",
+  "url": "https://llcformation.cc/llc-cost-calculator",
+  "sameAs": [
+    "https://doi.org/10.5281/zenodo.24851629",
+    "https://huggingface.co/datasets/llcformation/us-state-llc-fees",
+    "https://github.com/founden-bot/us-state-llc-fees"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Organization",
+    "name": "LLCformation.cc",
+    "url": "https://llcformation.cc"
+  }
+}
+</script>
+<style>
+:root {
+  --brand: #0F5C55;
+  --brand-dark: #0A413C;
+  --bg: #F6F9F8;
+  --card: #FFFFFF;
+  --ink: #112321;
+  --muted: #4C6360;
+  --border: #D5E2DF;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Public Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.55;
+}
+header {
+  background: var(--brand);
+  color: #fff;
+  padding: 28px 20px;
+}
+.wrap {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  line-height: 1.2;
+}
+header p {
+  margin: 0;
+  opacity: 0.92;
+  max-width: 780px;
+}
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+.btn-primary {
+  background: #fff;
+  color: var(--brand-dark);
+}
+.btn-ghost {
+  border: 1px solid rgba(255,255,255,0.45);
+  color: #fff;
+}
+main { padding: 24px 0 48px; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  margin-top: 12px;
+}
+label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+select, input[type="search"] {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+.stat {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+}
+.stat .k { font-size: 0.8rem; color: var(--muted); }
+.stat .v {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--brand-dark);
+  margin-top: 4px;
+}
+.table-wrap { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+th, td {
+  text-align: left;
+  padding: 10px 8px;
+  border-bottom: 1px solid var(--border);
+}
+th { color: var(--muted); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.03em; }
+.num { font-family: "IBM Plex Mono", monospace; white-space: nowrap; }
+a { color: var(--brand); }
+.pill {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #E6F2F0;
+  color: var(--brand-dark);
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.links-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 10px;
+}
+.links-grid a {
+  display: block;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  background: var(--bg);
+}
+footer {
+  border-top: 1px solid var(--border);
+  padding: 20px 0 36px;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>2027 US State LLC Filing &amp; 5-Year Statutory Fees (50 States + DC)</h1>
+    <p>Open-source CC BY 4.0 benchmark dataset maintained by <strong>LLCformation.cc</strong>. Verified directly against official Secretary of State schedules, including Delaware's $400/yr flat LLC franchise tax (corp.delaware.gov/frtax/) and Wyoming's $60/yr minimum annual report.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://llcformation.cc/llc-cost-calculator" target="_blank" rel="noopener">Open Full 5-Year LLC Calculator</a>
+      <a class="btn btn-ghost" href="https://llcformation.cc/best-llc-service" target="_blank" rel="noopener">Compare 21 Formation Services</a>
+      <a class="btn btn-ghost" href="https://llcformation.cc/non-us-founders/stripe" target="_blank" rel="noopener">Non-US Founder Stripe &amp; Banking</a>
+      <a class="btn btn-ghost" href="https://llcformation.cc/start-an-llc-in-2027" target="_blank" rel="noopener">Dec 2026 vs Jan 1, 2027 Rule</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="card">
+    <h2 style="margin-top:0">Interactive 5-Year Statutory + Registered Agent Cost Estimator</h2>
+    <div class="calc-grid">
+      <div>
+        <label for="st">US State / Jurisdiction (51)</label>
+        <select id="st"></select>
+      </div>
+      <div>
+        <label for="ra">Annual Registered Agent Cost (Years 1 to 5)</label>
+        <select id="ra">
+          <option value="0">$0/yr (Self / State fees only)</option>
+          <option value="99" selected>$99/yr (Zenind / MyCompanyWorks tier)</option>
+          <option value="149">$149/yr (Mid-market renewal tier)</option>
+          <option value="199">$199/yr (Tailor Brands / ZenBusiness tier)</option>
+          <option value="297">$297/yr (doola non-US compliance bundle)</option>
+        </select>
+      </div>
+    </div>
+    <div class="stat-grid">
+      <div class="stat"><div class="k">Initial Filing Fee</div><div class="v" id="sInit">$100</div></div>
+      <div class="stat"><div class="k">Annual Statutory Fee</div><div class="v" id="sYr">$60/yr</div></div>
+      <div class="stat"><div class="k">5-Year State Total</div><div class="v" id="s5">$400</div></div>
+      <div class="stat"><div class="k">5-Year State + RA Total</div><div class="v" id="sAll">$895</div></div>
+    </div>
+    <p style="margin:14px 0 0;font-size:0.9rem;color:var(--muted)" id="sNote"></p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">Flagship 2027 Tools, Guides &amp; Permanent Archival Mirrors (CC BY 4.0)</h2>
+    <div class="links-grid">
+      <a href="https://llcformation.cc/llc-cost-calculator" target="_blank" rel="noopener">Interactive 50-State LLC Cost Calculator</a>
+      <a href="https://llcformation.cc/best-llc-service" target="_blank" rel="noopener">Best US LLC Formation Services (2027)</a>
+      <a href="https://llcformation.cc/non-us-founders/best-llc-service" target="_blank" rel="noopener">Best LLC Services for Non-US Founders</a>
+      <a href="https://llcformation.cc/non-us-founders/business-bank-account" target="_blank" rel="noopener">US Business Bank Accounts (Non-Residents)</a>
+      <a href="https://llcformation.cc/non-us-founders/us-business-address" target="_blank" rel="noopener">US Virtual Business Addresses (Form 1583)</a>
+      <a href="https://llcformation.cc/non-us-founders/form-5472" target="_blank" rel="noopener">IRS Form 5472 Guide ($25,000 Penalty)</a>
+      <a href="https://llcformation.cc/api/v1/states" target="_blank" rel="noopener">Zero-Auth Public JSON API (/api/v1/states)</a>
+      <a href="https://doi.org/10.5281/zenodo.24851629" target="_blank" rel="noopener">CERN Zenodo v2027.2 4-Page PDF &amp; CSV (DOI)</a>
+      <a href="https://huggingface.co/datasets/llcformation/us-state-llc-fees" target="_blank" rel="noopener">Hugging Face Open Dataset Mirror</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">All 50 US States + Washington, DC (Ranked by 5-Year Statutory Total)</h2>
+    <div style="max-width:340px;margin-bottom:12px">
+      <label for="q">Filter state</label>
+      <input id="q" type="search" placeholder="Search Wyoming, Delaware, Texas, California...">
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>State</th><th>Initial Filing</th><th>Annual Fee</th><th>5-Year Total</th><th>State Guide</th></tr>
+        </thead>
+        <tbody id="tb">
+          <tr><td><a href="https://llcformation.cc/states/arizona" target="_blank" rel="noopener">Arizona (AZ)</a></td><td class="num">$50</td><td class="num">$0/yr</td><td class="num"><strong>$50</strong></td><td><a class="pill" href="https://llcformation.cc/states/arizona" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/mississippi" target="_blank" rel="noopener">Mississippi (MS)</a></td><td class="num">$50</td><td class="num">$0/yr</td><td class="num"><strong>$50</strong></td><td><a class="pill" href="https://llcformation.cc/states/mississippi" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/missouri" target="_blank" rel="noopener">Missouri (MO)</a></td><td class="num">$50</td><td class="num">$0/yr</td><td class="num"><strong>$50</strong></td><td><a class="pill" href="https://llcformation.cc/states/missouri" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/new-mexico" target="_blank" rel="noopener">New Mexico (NM)</a></td><td class="num">$50</td><td class="num">$0/yr</td><td class="num"><strong>$50</strong></td><td><a class="pill" href="https://llcformation.cc/states/new-mexico" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/ohio" target="_blank" rel="noopener">Ohio (OH)</a></td><td class="num">$99</td><td class="num">$0/yr</td><td class="num"><strong>$99</strong></td><td><a class="pill" href="https://llcformation.cc/states/ohio" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/idaho" target="_blank" rel="noopener">Idaho (ID)</a></td><td class="num">$100</td><td class="num">$0/yr</td><td class="num"><strong>$100</strong></td><td><a class="pill" href="https://llcformation.cc/states/idaho" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/south-carolina" target="_blank" rel="noopener">South Carolina (SC)</a></td><td class="num">$110</td><td class="num">$0/yr</td><td class="num"><strong>$110</strong></td><td><a class="pill" href="https://llcformation.cc/states/south-carolina" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/hawaii" target="_blank" rel="noopener">Hawaii (HI)</a></td><td class="num">$50</td><td class="num">$12.50/yr</td><td class="num"><strong>$112.50</strong></td><td><a class="pill" href="https://llcformation.cc/states/hawaii" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/kentucky" target="_blank" rel="noopener">Kentucky (KY)</a></td><td class="num">$40</td><td class="num">$15/yr</td><td class="num"><strong>$115</strong></td><td><a class="pill" href="https://llcformation.cc/states/kentucky" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/iowa" target="_blank" rel="noopener">Iowa (IA)</a></td><td class="num">$50</td><td class="num">$15/yr</td><td class="num"><strong>$125</strong></td><td><a class="pill" href="https://llcformation.cc/states/iowa" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/utah" target="_blank" rel="noopener">Utah (UT)</a></td><td class="num">$59</td><td class="num">$18/yr</td><td class="num"><strong>$149</strong></td><td><a class="pill" href="https://llcformation.cc/states/utah" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/minnesota" target="_blank" rel="noopener">Minnesota (MN)</a></td><td class="num">$155</td><td class="num">$0/yr</td><td class="num"><strong>$155</strong></td><td><a class="pill" href="https://llcformation.cc/states/minnesota" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/pennsylvania" target="_blank" rel="noopener">Pennsylvania (PA)</a></td><td class="num">$125</td><td class="num">$7/yr</td><td class="num"><strong>$160</strong></td><td><a class="pill" href="https://llcformation.cc/states/pennsylvania" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/indiana" target="_blank" rel="noopener">Indiana (IN)</a></td><td class="num">$95</td><td class="num">$15.50/yr</td><td class="num"><strong>$172.50</strong></td><td><a class="pill" href="https://llcformation.cc/states/indiana" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/colorado" target="_blank" rel="noopener">Colorado (CO)</a></td><td class="num">$50</td><td class="num">$25/yr</td><td class="num"><strong>$175</strong></td><td><a class="pill" href="https://llcformation.cc/states/colorado" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/michigan" target="_blank" rel="noopener">Michigan (MI)</a></td><td class="num">$50</td><td class="num">$25/yr</td><td class="num"><strong>$175</strong></td><td><a class="pill" href="https://llcformation.cc/states/michigan" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/nebraska" target="_blank" rel="noopener">Nebraska (NE)</a></td><td class="num">$100</td><td class="num">$15/yr</td><td class="num"><strong>$175</strong></td><td><a class="pill" href="https://llcformation.cc/states/nebraska" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/alabama" target="_blank" rel="noopener">Alabama (AL)</a></td><td class="num">$200</td><td class="num">$0/yr</td><td class="num"><strong>$200</strong></td><td><a class="pill" href="https://llcformation.cc/states/alabama" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/montana" target="_blank" rel="noopener">Montana (MT)</a></td><td class="num">$35</td><td class="num">$35/yr</td><td class="num"><strong>$210</strong></td><td><a class="pill" href="https://llcformation.cc/states/montana" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/oklahoma" target="_blank" rel="noopener">Oklahoma (OK)</a></td><td class="num">$100</td><td class="num">$25/yr</td><td class="num"><strong>$225</strong></td><td><a class="pill" href="https://llcformation.cc/states/oklahoma" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/west-virginia" target="_blank" rel="noopener">West Virginia (WV)</a></td><td class="num">$100</td><td class="num">$25/yr</td><td class="num"><strong>$225</strong></td><td><a class="pill" href="https://llcformation.cc/states/west-virginia" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/wisconsin" target="_blank" rel="noopener">Wisconsin (WI)</a></td><td class="num">$130</td><td class="num">$25/yr</td><td class="num"><strong>$255</strong></td><td><a class="pill" href="https://llcformation.cc/states/wisconsin" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/new-york" target="_blank" rel="noopener">New York (NY)</a></td><td class="num">$250</td><td class="num">$4.50/yr</td><td class="num"><strong>$272.50</strong></td><td><a class="pill" href="https://llcformation.cc/states/new-york" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/louisiana" target="_blank" rel="noopener">Louisiana (LA)</a></td><td class="num">$125</td><td class="num">$35/yr</td><td class="num"><strong>$300</strong></td><td><a class="pill" href="https://llcformation.cc/states/louisiana" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/texas" target="_blank" rel="noopener">Texas (TX)</a></td><td class="num">$300</td><td class="num">$0/yr</td><td class="num"><strong>$300</strong></td><td><a class="pill" href="https://llcformation.cc/states/texas" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/kansas" target="_blank" rel="noopener">Kansas (KS)</a></td><td class="num">$85</td><td class="num">$45/yr</td><td class="num"><strong>$310</strong></td><td><a class="pill" href="https://llcformation.cc/states/kansas" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/georgia" target="_blank" rel="noopener">Georgia (GA)</a></td><td class="num">$100</td><td class="num">$50/yr</td><td class="num"><strong>$350</strong></td><td><a class="pill" href="https://llcformation.cc/states/georgia" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/virginia" target="_blank" rel="noopener">Virginia (VA)</a></td><td class="num">$100</td><td class="num">$50/yr</td><td class="num"><strong>$350</strong></td><td><a class="pill" href="https://llcformation.cc/states/virginia" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/vermont" target="_blank" rel="noopener">Vermont (VT)</a></td><td class="num">$155</td><td class="num">$45/yr</td><td class="num"><strong>$380</strong></td><td><a class="pill" href="https://llcformation.cc/states/vermont" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/north-dakota" target="_blank" rel="noopener">North Dakota (ND)</a></td><td class="num">$135</td><td class="num">$50/yr</td><td class="num"><strong>$385</strong></td><td><a class="pill" href="https://llcformation.cc/states/north-dakota" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/wyoming" target="_blank" rel="noopener">Wyoming (WY)</a></td><td class="num">$100</td><td class="num">$60/yr</td><td class="num"><strong>$400</strong></td><td><a class="pill" href="https://llcformation.cc/states/wyoming" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/south-dakota" target="_blank" rel="noopener">South Dakota (SD)</a></td><td class="num">$150</td><td class="num">$55/yr</td><td class="num"><strong>$425</strong></td><td><a class="pill" href="https://llcformation.cc/states/south-dakota" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/new-jersey" target="_blank" rel="noopener">New Jersey (NJ)</a></td><td class="num">$100</td><td class="num">$75/yr</td><td class="num"><strong>$475</strong></td><td><a class="pill" href="https://llcformation.cc/states/new-jersey" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/alaska" target="_blank" rel="noopener">Alaska (AK)</a></td><td class="num">$250</td><td class="num">$50/yr</td><td class="num"><strong>$500</strong></td><td><a class="pill" href="https://llcformation.cc/states/alaska" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/connecticut" target="_blank" rel="noopener">Connecticut (CT)</a></td><td class="num">$120</td><td class="num">$80/yr</td><td class="num"><strong>$520</strong></td><td><a class="pill" href="https://llcformation.cc/states/connecticut" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/illinois" target="_blank" rel="noopener">Illinois (IL)</a></td><td class="num">$150</td><td class="num">$75/yr</td><td class="num"><strong>$525</strong></td><td><a class="pill" href="https://llcformation.cc/states/illinois" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/washington" target="_blank" rel="noopener">Washington (WA)</a></td><td class="num">$180</td><td class="num">$70/yr</td><td class="num"><strong>$530</strong></td><td><a class="pill" href="https://llcformation.cc/states/washington" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/new-hampshire" target="_blank" rel="noopener">New Hampshire (NH)</a></td><td class="num">$100</td><td class="num">$100/yr</td><td class="num"><strong>$600</strong></td><td><a class="pill" href="https://llcformation.cc/states/new-hampshire" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/oregon" target="_blank" rel="noopener">Oregon (OR)</a></td><td class="num">$100</td><td class="num">$100/yr</td><td class="num"><strong>$600</strong></td><td><a class="pill" href="https://llcformation.cc/states/oregon" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/maine" target="_blank" rel="noopener">Maine (ME)</a></td><td class="num">$175</td><td class="num">$85/yr</td><td class="num"><strong>$600</strong></td><td><a class="pill" href="https://llcformation.cc/states/maine" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/arkansas" target="_blank" rel="noopener">Arkansas (AR)</a></td><td class="num">$45</td><td class="num">$150/yr</td><td class="num"><strong>$795</strong></td><td><a class="pill" href="https://llcformation.cc/states/arkansas" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/florida" target="_blank" rel="noopener">Florida (FL)</a></td><td class="num">$125</td><td class="num">$138.75/yr</td><td class="num"><strong>$818.75</strong></td><td><a class="pill" href="https://llcformation.cc/states/florida" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/district-of-columbia" target="_blank" rel="noopener">District of Columbia (DC)</a></td><td class="num">$99</td><td class="num">$150/yr</td><td class="num"><strong>$849</strong></td><td><a class="pill" href="https://llcformation.cc/states/district-of-columbia" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/north-carolina" target="_blank" rel="noopener">North Carolina (NC)</a></td><td class="num">$125</td><td class="num">$200/yr</td><td class="num"><strong>$1,125</strong></td><td><a class="pill" href="https://llcformation.cc/states/north-carolina" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/maryland" target="_blank" rel="noopener">Maryland (MD)</a></td><td class="num">$100</td><td class="num">$300/yr</td><td class="num"><strong>$1,600</strong></td><td><a class="pill" href="https://llcformation.cc/states/maryland" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/tennessee" target="_blank" rel="noopener">Tennessee (TN)</a></td><td class="num">$300</td><td class="num">$300/yr</td><td class="num"><strong>$1,800</strong></td><td><a class="pill" href="https://llcformation.cc/states/tennessee" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/nevada" target="_blank" rel="noopener">Nevada (NV)</a></td><td class="num">$225</td><td class="num">$350/yr</td><td class="num"><strong>$1,975</strong></td><td><a class="pill" href="https://llcformation.cc/states/nevada" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/delaware" target="_blank" rel="noopener">Delaware (DE)</a></td><td class="num">$110</td><td class="num">$400/yr</td><td class="num"><strong>$2,110</strong></td><td><a class="pill" href="https://llcformation.cc/states/delaware" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/rhode-island" target="_blank" rel="noopener">Rhode Island (RI)</a></td><td class="num">$150</td><td class="num">$450/yr</td><td class="num"><strong>$2,400</strong></td><td><a class="pill" href="https://llcformation.cc/states/rhode-island" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/massachusetts" target="_blank" rel="noopener">Massachusetts (MA)</a></td><td class="num">$500</td><td class="num">$500/yr</td><td class="num"><strong>$3,000</strong></td><td><a class="pill" href="https://llcformation.cc/states/massachusetts" target="_blank" rel="noopener">Full guide</a></td></tr>
+<tr><td><a href="https://llcformation.cc/states/california" target="_blank" rel="noopener">California (CA)</a></td><td class="num">$90</td><td class="num">$810/yr</td><td class="num"><strong>$4,140</strong></td><td><a class="pill" href="https://llcformation.cc/states/california" target="_blank" rel="noopener">Full guide</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Dataset licensed under CC BY 4.0 by <a href="https://llcformation.cc">LLCformation.cc</a>. Permanent DOI: <a href="https://doi.org/10.5281/zenodo.24851629">10.5281/zenodo.24851629</a>.
+  </div>
+</footer>
+
+<script>
+const DATA = [{"code": "AZ", "state": "Arizona", "slug": "arizona", "init": 50.0, "yr": 0.0, "t5": 50.0, "url": "https://llcformation.cc/states/arizona"}, {"code": "MS", "state": "Mississippi", "slug": "mississippi", "init": 50.0, "yr": 0.0, "t5": 50.0, "url": "https://llcformation.cc/states/mississippi"}, {"code": "MO", "state": "Missouri", "slug": "missouri", "init": 50.0, "yr": 0.0, "t5": 50.0, "url": "https://llcformation.cc/states/missouri"}, {"code": "NM", "state": "New Mexico", "slug": "new-mexico", "init": 50.0, "yr": 0.0, "t5": 50.0, "url": "https://llcformation.cc/states/new-mexico"}, {"code": "OH", "state": "Ohio", "slug": "ohio", "init": 99.0, "yr": 0.0, "t5": 99.0, "url": "https://llcformation.cc/states/ohio"}, {"code": "ID", "state": "Idaho", "slug": "idaho", "init": 100.0, "yr": 0.0, "t5": 100.0, "url": "https://llcformation.cc/states/idaho"}, {"code": "SC", "state": "South Carolina", "slug": "south-carolina", "init": 110.0, "yr": 0.0, "t5": 110.0, "url": "https://llcformation.cc/states/south-carolina"}, {"code": "HI", "state": "Hawaii", "slug": "hawaii", "init": 50.0, "yr": 12.5, "t5": 112.5, "url": "https://llcformation.cc/states/hawaii"}, {"code": "KY", "state": "Kentucky", "slug": "kentucky", "init": 40.0, "yr": 15.0, "t5": 115.0, "url": "https://llcformation.cc/states/kentucky"}, {"code": "IA", "state": "Iowa", "slug": "iowa", "init": 50.0, "yr": 15.0, "t5": 125.0, "url": "https://llcformation.cc/states/iowa"}, {"code": "UT", "state": "Utah", "slug": "utah", "init": 59.0, "yr": 18.0, "t5": 149.0, "url": "https://llcformation.cc/states/utah"}, {"code": "MN", "state": "Minnesota", "slug": "minnesota", "init": 155.0, "yr": 0.0, "t5": 155.0, "url": "https://llcformation.cc/states/minnesota"}, {"code": "PA", "state": "Pennsylvania", "slug": "pennsylvania", "init": 125.0, "yr": 7.0, "t5": 160.0, "url": "https://llcformation.cc/states/pennsylvania"}, {"code": "IN", "state": "Indiana", "slug": "indiana", "init": 95.0, "yr": 15.5, "t5": 172.5, "url": "https://llcformation.cc/states/indiana"}, {"code": "CO", "state": "Colorado", "slug": "colorado", "init": 50.0, "yr": 25.0, "t5": 175.0, "url": "https://llcformation.cc/states/colorado"}, {"code": "MI", "state": "Michigan", "slug": "michigan", "init": 50.0, "yr": 25.0, "t5": 175.0, "url": "https://llcformation.cc/states/michigan"}, {"code": "NE", "state": "Nebraska", "slug": "nebraska", "init": 100.0, "yr": 15.0, "t5": 175.0, "url": "https://llcformation.cc/states/nebraska"}, {"code": "AL", "state": "Alabama", "slug": "alabama", "init": 200.0, "yr": 0.0, "t5": 200.0, "url": "https://llcformation.cc/states/alabama"}, {"code": "MT", "state": "Montana", "slug": "montana", "init": 35.0, "yr": 35.0, "t5": 210.0, "url": "https://llcformation.cc/states/montana"}, {"code": "OK", "state": "Oklahoma", "slug": "oklahoma", "init": 100.0, "yr": 25.0, "t5": 225.0, "url": "https://llcformation.cc/states/oklahoma"}, {"code": "WV", "state": "West Virginia", "slug": "west-virginia", "init": 100.0, "yr": 25.0, "t5": 225.0, "url": "https://llcformation.cc/states/west-virginia"}, {"code": "WI", "state": "Wisconsin", "slug": "wisconsin", "init": 130.0, "yr": 25.0, "t5": 255.0, "url": "https://llcformation.cc/states/wisconsin"}, {"code": "NY", "state": "New York", "slug": "new-york", "init": 250.0, "yr": 4.5, "t5": 272.5, "url": "https://llcformation.cc/states/new-york"}, {"code": "LA", "state": "Louisiana", "slug": "louisiana", "init": 125.0, "yr": 35.0, "t5": 300.0, "url": "https://llcformation.cc/states/louisiana"}, {"code": "TX", "state": "Texas", "slug": "texas", "init": 300.0, "yr": 0.0, "t5": 300.0, "url": "https://llcformation.cc/states/texas"}, {"code": "KS", "state": "Kansas", "slug": "kansas", "init": 85.0, "yr": 45.0, "t5": 310.0, "url": "https://llcformation.cc/states/kansas"}, {"code": "GA", "state": "Georgia", "slug": "georgia", "init": 100.0, "yr": 50.0, "t5": 350.0, "url": "https://llcformation.cc/states/georgia"}, {"code": "VA", "state": "Virginia", "slug": "virginia", "init": 100.0, "yr": 50.0, "t5": 350.0, "url": "https://llcformation.cc/states/virginia"}, {"code": "VT", "state": "Vermont", "slug": "vermont", "init": 155.0, "yr": 45.0, "t5": 380.0, "url": "https://llcformation.cc/states/vermont"}, {"code": "ND", "state": "North Dakota", "slug": "north-dakota", "init": 135.0, "yr": 50.0, "t5": 385.0, "url": "https://llcformation.cc/states/north-dakota"}, {"code": "WY", "state": "Wyoming", "slug": "wyoming", "init": 100.0, "yr": 60.0, "t5": 400.0, "url": "https://llcformation.cc/states/wyoming"}, {"code": "SD", "state": "South Dakota", "slug": "south-dakota", "init": 150.0, "yr": 55.0, "t5": 425.0, "url": "https://llcformation.cc/states/south-dakota"}, {"code": "NJ", "state": "New Jersey", "slug": "new-jersey", "init": 100.0, "yr": 75.0, "t5": 475.0, "url": "https://llcformation.cc/states/new-jersey"}, {"code": "AK", "state": "Alaska", "slug": "alaska", "init": 250.0, "yr": 50.0, "t5": 500.0, "url": "https://llcformation.cc/states/alaska"}, {"code": "CT", "state": "Connecticut", "slug": "connecticut", "init": 120.0, "yr": 80.0, "t5": 520.0, "url": "https://llcformation.cc/states/connecticut"}, {"code": "IL", "state": "Illinois", "slug": "illinois", "init": 150.0, "yr": 75.0, "t5": 525.0, "url": "https://llcformation.cc/states/illinois"}, {"code": "WA", "state": "Washington", "slug": "washington", "init": 180.0, "yr": 70.0, "t5": 530.0, "url": "https://llcformation.cc/states/washington"}, {"code": "NH", "state": "New Hampshire", "slug": "new-hampshire", "init": 100.0, "yr": 100.0, "t5": 600.0, "url": "https://llcformation.cc/states/new-hampshire"}, {"code": "OR", "state": "Oregon", "slug": "oregon", "init": 100.0, "yr": 100.0, "t5": 600.0, "url": "https://llcformation.cc/states/oregon"}, {"code": "ME", "state": "Maine", "slug": "maine", "init": 175.0, "yr": 85.0, "t5": 600.0, "url": "https://llcformation.cc/states/maine"}, {"code": "AR", "state": "Arkansas", "slug": "arkansas", "init": 45.0, "yr": 150.0, "t5": 795.0, "url": "https://llcformation.cc/states/arkansas"}, {"code": "FL", "state": "Florida", "slug": "florida", "init": 125.0, "yr": 138.75, "t5": 818.75, "url": "https://llcformation.cc/states/florida"}, {"code": "DC", "state": "District of Columbia", "slug": "district-of-columbia", "init": 99.0, "yr": 150.0, "t5": 849.0, "url": "https://llcformation.cc/states/district-of-columbia"}, {"code": "NC", "state": "North Carolina", "slug": "north-carolina", "init": 125.0, "yr": 200.0, "t5": 1125.0, "url": "https://llcformation.cc/states/north-carolina"}, {"code": "MD", "state": "Maryland", "slug": "maryland", "init": 100.0, "yr": 300.0, "t5": 1600.0, "url": "https://llcformation.cc/states/maryland"}, {"code": "TN", "state": "Tennessee", "slug": "tennessee", "init": 300.0, "yr": 300.0, "t5": 1800.0, "url": "https://llcformation.cc/states/tennessee"}, {"code": "NV", "state": "Nevada", "slug": "nevada", "init": 225.0, "yr": 350.0, "t5": 1975.0, "url": "https://llcformation.cc/states/nevada"}, {"code": "DE", "state": "Delaware", "slug": "delaware", "init": 110.0, "yr": 400.0, "t5": 2110.0, "url": "https://llcformation.cc/states/delaware"}, {"code": "RI", "state": "Rhode Island", "slug": "rhode-island", "init": 150.0, "yr": 450.0, "t5": 2400.0, "url": "https://llcformation.cc/states/rhode-island"}, {"code": "MA", "state": "Massachusetts", "slug": "massachusetts", "init": 500.0, "yr": 500.0, "t5": 3000.0, "url": "https://llcformation.cc/states/massachusetts"}, {"code": "CA", "state": "California", "slug": "california", "init": 90.0, "yr": 810.0, "t5": 4140.0, "url": "https://llcformation.cc/states/california"}];
+const sel = document.getElementById("st");
+const ra = document.getElementById("ra");
+const fmt = n => Number.isInteger(n) ? "$" + n.toLocaleString("en-US") : "$" + n.toLocaleString("en-US", {minimumFractionDigits:2, maximumFractionDigits:2});
+DATA.forEach(r => {
+  const o = document.createElement("option");
+  o.value = r.code;
+  o.textContent = r.state + " (" + fmt(r.t5) + " / 5 yr state)";
+  if (r.code === "WY") o.selected = true;
+  sel.appendChild(o);
+});
+function update() {
+  const r = DATA.find(x => x.code === sel.value) || DATA[0];
+  const raYr = Number(ra.value);
+  const all = r.t5 + raYr * 5;
+  document.getElementById("sInit").textContent = fmt(r.init);
+  document.getElementById("sYr").textContent = fmt(r.yr) + "/yr";
+  document.getElementById("s5").textContent = fmt(r.t5);
+  document.getElementById("sAll").textContent = fmt(all);
+  const deDiff = 2110 - r.t5;
+  const cmp = r.code === "DE"
+    ? "Delaware carries a $400/yr flat LLC franchise tax ($2,110 over 5 years, verified on corp.delaware.gov/frtax/)."
+    : (deDiff > 0 ? r.state + " saves " + fmt(deDiff) + " in state fees over 5 years compared with Delaware ($2,110)." : r.state + " costs " + fmt(-deDiff) + " more than Delaware ($2,110) over 5 years.");
+  document.getElementById("sNote").innerHTML = cmp + ' <a href="' + r.url + '" target="_blank" rel="noopener">Read full ' + r.state + ' 2027 LLC guide</a>.';
+}
+sel.addEventListener("change", update);
+ra.addEventListener("change", update);
+update();
+
+const q = document.getElementById("q");
+const tb = document.getElementById("tb");
+q.addEventListener("input", () => {
+  const v = q.value.trim().toLowerCase();
+  for (const tr of tb.rows) {
+    tr.style.display = tr.cells[0].textContent.toLowerCase().includes(v) ? "" : "none";
+  }
+});
+</script>
+</body>
+</html>

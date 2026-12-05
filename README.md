@@ -166,7 +166,7 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **한국어 (Korean):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/ko.html) | [Hugging Face Space](https://huggingface.co/spaces/llcformation/us-llc-cost-calculator-kr-2027) | [Full Guide](https://llcformation.cc/ko/miguk-llc-seollip-daehaeng-bigyo)
 - **Français (French):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/fr.html) | [Full Guide](https://llcformation.cc/fr/meilleur-service-llc-usa)
 - **Italiano (Italian):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/it.html) | [Full Guide](https://llcformation.cc/it/miglior-servizio-aprire-llc-america)
-- **中文 (Chinese):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/zh.html) | [Full Guide](https://llcformation.cc/zh/meiguo-llc-zhuce-feiyong) | [China Stripe Guide](https://llcformation.cc/non-us-founders/stripe/china)
+- **中文 (Chinese):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/zh.html) | [Hugging Face Space](https://huggingface.co/spaces/llcformation/us-llc-cost-calculator-zh-2027) | [Full Guide](https://llcformation.cc/zh/meiguo-llc-zhuce-feiyong) | [China Stripe Guide](https://llcformation.cc/non-us-founders/stripe/china)
 - **Türkçe (Turkish):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/tr.html) | [Full Guide](https://llcformation.cc/tr/en-iyi-abd-llc-kurma-hizmeti) | [Turkey Stripe Guide](https://llcformation.cc/non-us-founders/stripe/turkey)
 - **Tiếng Việt (Vietnamese):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/vi.html) | [Full Guide](https://llcformation.cc/vi/dich-vu-thanh-lap-llc-tot-nhat) | [Vietnam Stripe Guide](https://llcformation.cc/non-us-founders/stripe/vietnam)
 - **العربية (Arabic):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/ar.html) | [Full Guide](https://llcformation.cc/ar/afdal-khidmat-tasis-llc-fi-amrika)
@@ -174,3 +174,10 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **Nederlands (Dutch):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/nl.html) | [Full Guide](https://llcformation.cc/nl/beste-service-us-llc-oprichten)
 - **Polski (Polish):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/pl.html) | [Full Guide](https://llcformation.cc/pl/najlepszy-serwis-do-zalozenia-llc-w-usa)
 - **Українська (Ukrainian):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/uk.html) | [Ukraine Stripe Guide](https://llcformation.cc/non-us-founders/stripe/ukraine)
+
+## Peak-Season December 2026 vs January 2027 Open-Data Reference Guides (GitHub Pages)
+
+- **December 2026 vs January 1, 2027 Delayed Effective Dates:** https://founden-bot.github.io/us-state-llc-fees/start-llc-december-2026-vs-january-2027.html
+- **Top 12 Cheapest US States Over 5 Years (CSV Ranking):** https://founden-bot.github.io/us-state-llc-fees/cheapest-states-to-form-llc-2027.html
+- **IRS Form 5472 ($25,000 Penalty) Compliance Checklist:** https://founden-bot.github.io/us-state-llc-fees/irs-form-5472-foreign-owned-llc-2027.html
+- **Wyoming LLC vs Delaware C-Corp for SaaS, E-Commerce & Agencies:** https://founden-bot.github.io/us-state-llc-fees/llc-for-saas-ecommerce-agencies-2027.html

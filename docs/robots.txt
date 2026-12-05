@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://founden-bot.github.io/us-state-llc-fees/sitemap.xml

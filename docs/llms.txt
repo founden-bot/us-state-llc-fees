@@ -40,3 +40,11 @@
 - LegalZoom vs Rocket Lawyer vs Tailor Brands 2027 Audit: https://founden-bot.github.io/us-llc-formation-services-prices/legalzoom-vs-rocket-lawyer-vs-tailor-brands-2027.html
 - Wyoming vs New Mexico vs Delaware 2027 5-Year Comparison: https://founden-bot.github.io/us-state-llc-fees/wyoming-vs-new-mexico-vs-delaware-llc-2027.html
 - Elsevier SSRN Working Paper (Abstract 7786878): https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786878
+
+## Complete Open-Data Deep-Link Indexes (251 Verified Pages)
+- All 50 US States LLC Fees & Best-Service Index: https://founden-bot.github.io/us-state-llc-fees/all-50-states-llc-fees-2027.html
+- All 21 Formation Services & 69 Head-to-Head Audits Index: https://founden-bot.github.io/us-llc-formation-services-prices/all-services-and-comparisons-directory-2027.html
+- All 61 International Founder & 25 Stripe-Unsupported Countries Index: https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/all-countries-us-llc-stripe-directory-2027.html
+- US Virtual Mailbox & Form 1583 Comparator (HF Space): https://huggingface.co/spaces/llcformation/us-virtual-mailbox-form-1583-comparator-2027
+- Wyoming vs Delaware vs New Mexico 5-Year Calculator (HF Space): https://huggingface.co/spaces/llcformation/wyoming-vs-delaware-vs-new-mexico-llc-2027
+- Non-US Founder Stripe 25-Country Checker (HF Space): https://huggingface.co/spaces/llcformation/non-us-founder-stripe-us-llc-checker-2027

@@ -10,7 +10,7 @@ Maintained by [LLCformation.cc](https://llcformation.cc/?utm_source=github&utm_m
 
 Download the 4-page 2027 benchmark report combining all 50 states + DC statutory fees, 21 formation services, 7 US virtual mailbox (CMRA) providers, and 25 Stripe-unsupported countries:
 - **PDF Report:** [LLCformation-2027-US-LLC-Cost-Benchmark-Report.pdf](./LLCformation-2027-US-LLC-Cost-Benchmark-Report.pdf)
-- **Permanent Archive (CERN Zenodo):** [DOI 10.5281/zenodo.24844656](https://doi.org/10.5281/zenodo.24844656)
+- **Permanent Archives:** [CERN Zenodo DOI 10.5281/zenodo.24844656](https://doi.org/10.5281/zenodo.24844656) | [Internet Archive PDF Mirror](https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report)
 - **Interactive Tools & 2027 Guides:** [5-Year LLC Cost Calculator](https://llcformation.cc/llc-cost-calculator?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Starting an LLC in 2027 (Dec vs Jan Delayed Effective Date)](https://llcformation.cc/start-an-llc-in-2027?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Best LLC Formation Services (2027)](https://llcformation.cc/best-llc-service?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Using Stripe from 25 Unsupported Countries](https://llcformation.cc/non-us-founders/stripe?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Stripe Atlas Alternatives](https://llcformation.cc/services/stripe-atlas/alternatives?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [StartFleet 2027 Cost Breakdown](https://llcformation.cc/services/startfleet?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027)
 
 ## Files

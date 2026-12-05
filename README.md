@@ -174,6 +174,7 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **Nederlands (Dutch):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/nl.html) | [Full Guide](https://llcformation.cc/nl/beste-service-us-llc-oprichten)
 - **Polski (Polish):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/pl.html) | [Full Guide](https://llcformation.cc/pl/najlepszy-serwis-do-zalozenia-llc-w-usa)
 - **Українська (Ukrainian):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/uk.html) | [Ukraine Stripe Guide](https://llcformation.cc/non-us-founders/stripe/ukraine)
+- **Русский (Russian):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/ru.html) | [Full Guide](https://llcformation.cc/ru/luchshiy-servis-dlya-otkrytiya-llc-v-ssha)
 
 ## Peak-Season December 2026 vs January 2027 Open-Data Reference Guides (GitHub Pages)
 

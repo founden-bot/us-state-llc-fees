@@ -181,3 +181,10 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **Top 12 Cheapest US States Over 5 Years (CSV Ranking):** https://founden-bot.github.io/us-state-llc-fees/cheapest-states-to-form-llc-2027.html
 - **IRS Form 5472 ($25,000 Penalty) Compliance Checklist:** https://founden-bot.github.io/us-state-llc-fees/irs-form-5472-foreign-owned-llc-2027.html
 - **Wyoming LLC vs Delaware C-Corp for SaaS, E-Commerce & Agencies:** https://founden-bot.github.io/us-state-llc-fees/llc-for-saas-ecommerce-agencies-2027.html
+
+## 2027 High-Volume US State Statutory Deep-Dives (GitHub Pages)
+
+- **Delaware $400/yr LLC Franchise Tax vs Wyoming & New Mexico:** https://founden-bot.github.io/us-state-llc-fees/delaware-400-llc-franchise-tax-2027.html
+- **California $800/yr Minimum LLC Franchise Tax ($4,140/5yr):** https://founden-bot.github.io/us-state-llc-fees/california-llc-800-franchise-tax-2027.html
+- **Florida ($818.75) vs Wyoming ($400) vs Texas ($300):** https://founden-bot.github.io/us-state-llc-fees/florida-vs-texas-vs-wyoming-llc-2027.html
+- **New York LLC Publication Cost vs Wyoming & New Mexico:** https://founden-bot.github.io/us-state-llc-fees/new-york-vs-wyoming-llc-2027.html

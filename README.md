@@ -154,7 +154,7 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **21 Formation Services & 7 USPS Form 1583 Mailboxes Explorer:** https://founden-bot.github.io/us-llc-formation-services-prices/
 - **Non-US Founder US LLC & 25 Stripe-Unsupported Countries Directory:** https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/
 
-## Localized 2027 US LLC Cost Calculators (7 Languages, CC BY 4.0)
+## Localized 2027 US LLC Cost Calculators (15 Languages + English, CC BY 4.0)
 
 - **日本語 (Japanese):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/ja.html) | [Hugging Face Space](https://huggingface.co/spaces/llcformation/us-llc-cost-calculator-jp-2027) | [Full Guide](https://llcformation.cc/ja/america-llc-setsuritsu-hiyou)
 - **Español (Spanish):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/es.html) | [Hugging Face Space](https://huggingface.co/spaces/llcformation/calculadora-llc-usa-2027-es) | [Full Guide](https://llcformation.cc/es/mejor-servicio-llc-usa)
@@ -163,3 +163,11 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **한국어 (Korean):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/ko.html) | [Full Guide](https://llcformation.cc/ko/miguk-llc-seollip-daehaeng-bigyo)
 - **Français (French):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/fr.html) | [Full Guide](https://llcformation.cc/fr/meilleur-service-llc-usa)
 - **Italiano (Italian):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/it.html) | [Full Guide](https://llcformation.cc/it/miglior-servizio-aprire-llc-america)
+- **中文 (Chinese):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/zh.html) | [Full Guide](https://llcformation.cc/zh/meiguo-llc-zhuce-feiyong) | [China Stripe Guide](https://llcformation.cc/non-us-founders/stripe/china)
+- **Türkçe (Turkish):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/tr.html) | [Full Guide](https://llcformation.cc/tr/en-iyi-abd-llc-kurma-hizmeti) | [Turkey Stripe Guide](https://llcformation.cc/non-us-founders/stripe/turkey)
+- **Tiếng Việt (Vietnamese):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/vi.html) | [Full Guide](https://llcformation.cc/vi/dich-vu-thanh-lap-llc-tot-nhat) | [Vietnam Stripe Guide](https://llcformation.cc/non-us-founders/stripe/vietnam)
+- **العربية (Arabic):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/ar.html) | [Full Guide](https://llcformation.cc/ar/afdal-khidmat-tasis-llc-fi-amrika)
+- **Bahasa Indonesia (Indonesian):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/id.html) | [Full Guide](https://llcformation.cc/id/jasa-pendirian-llc-amerika-terbaik)
+- **Nederlands (Dutch):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/nl.html) | [Full Guide](https://llcformation.cc/nl/beste-service-us-llc-oprichten)
+- **Polski (Polish):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/pl.html) | [Full Guide](https://llcformation.cc/pl/najlepszy-serwis-do-zalozenia-llc-w-usa)
+- **Українська (Ukrainian):** [GitHub Pages](https://founden-bot.github.io/us-state-llc-fees/uk.html) | [Ukraine Stripe Guide](https://llcformation.cc/non-us-founders/stripe/ukraine)

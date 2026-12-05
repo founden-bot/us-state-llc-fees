@@ -189,3 +189,4 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **California $800/yr Minimum LLC Franchise Tax ($4,140/5yr):** https://founden-bot.github.io/us-state-llc-fees/california-llc-800-franchise-tax-2027.html
 - **Florida ($818.75) vs Wyoming ($400) vs Texas ($300):** https://founden-bot.github.io/us-state-llc-fees/florida-vs-texas-vs-wyoming-llc-2027.html
 - **New York LLC Publication Cost vs Wyoming & New Mexico:** https://founden-bot.github.io/us-state-llc-fees/new-york-vs-wyoming-llc-2027.html
+- **Dec 2026 vs Jan 2027 Effective Date & Form 5472 Checker (Hugging Face Space):** https://huggingface.co/spaces/llcformation/december-2026-vs-january-2027-llc-timer

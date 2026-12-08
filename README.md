@@ -9,7 +9,9 @@ Maintained by [LLCformation.cc](https://llcformation.cc/?utm_source=github&utm_m
 ## 2027 Executive Benchmark Report (PDF, CC BY 4.0)
 
 Download the 4-page 2027 benchmark report combining all 50 states + DC statutory fees, 21 formation services, 7 US virtual mailbox (CMRA) providers, and 25 Stripe-unsupported countries:
-- **PDF Report:** [LLCformation-2027-US-LLC-Cost-Benchmark-Report.pdf](./LLCformation-2027-US-LLC-Cost-Benchmark-Report.pdf)
+- **50-State Benchmark Report (PDF):** [LLCformation-2027-US-LLC-Cost-Benchmark-Report.pdf](./LLCformation-2027-US-LLC-Cost-Benchmark-Report.pdf)
+- **Non-US Founder US LLC & Stripe Playbook (PDF + HTML):** [Read online](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/non-us-founder-playbook-2027.html) | [Download 3-page PDF](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/LLCformation-2027-Non-US-Founder-LLC-Stripe-Playbook.pdf)
+- **18-Provider Hidden-Fee & Year-2 Renewal Audit (PDF + HTML):** [Read online](https://founden-bot.github.io/us-llc-formation-services-prices/service-renewal-audit-2027.html) | [Download PDF](https://founden-bot.github.io/us-llc-formation-services-prices/LLCformation-2027-LLC-Service-Hidden-Fee-Audit.pdf)
 - **Permanent Archives:** [CERN Zenodo DOI 10.5281/zenodo.24851629](https://doi.org/10.5281/zenodo.24851629) | [Internet Archive PDF Mirror](https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report)
 - **Interactive Tools & 2027 Guides:** [5-Year LLC Cost Calculator](https://llcformation.cc/llc-cost-calculator?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Starting an LLC in 2027 (Dec vs Jan Delayed Effective Date)](https://llcformation.cc/start-an-llc-in-2027?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Best LLC Formation Services (2027)](https://llcformation.cc/best-llc-service?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Using Stripe from 25 Unsupported Countries](https://llcformation.cc/non-us-founders/stripe?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Stripe Atlas Alternatives](https://llcformation.cc/services/stripe-atlas/alternatives?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [StartFleet 2027 Cost Breakdown](https://llcformation.cc/services/startfleet?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027)
 
@@ -105,8 +107,21 @@ Query verified 2027 US LLC & C-corp state fees and formation service totals dire
 - **Endpoint:** `https://llcformation.cc/api/mcp`
 - **Official MCP Registry:** `cc.llcformation/us-llc-fees`
 - **Public REST API & OpenAPI 3.1 Spec:** `https://llcformation.cc/api/v1/openapi.json` (`GET /api/v1/states`, `GET /api/v1/states/{state}`)
+- **MCP Server Card:** `https://llcformation.cc/.well-known/mcp/server-card.json`
 - **A2A Agent Card:** `https://llcformation.cc/.well-known/agent-card.json`
-- **Tools:** `get_state_llc_cost`, `compare_formation_services`, `get_cheapest_llc_states`
+- **Auth:** None (public, zero-auth Streamable HTTP)
+- **Tools (5 read-only):** `get_state_llc_cost`, `compare_formation_services`, `get_cheapest_llc_states`, `compare_two_states`, `get_formation_deals`
+
+```json
+{
+  "mcpServers": {
+    "llcformation": {
+      "type": "http",
+      "url": "https://llcformation.cc/api/mcp"
+    }
+  }
+}
+```
 
 More 2027 buyer guides built on this dataset:
 - [2026-2027 US LLC fee & compliance update tracker](https://llcformation.cc/llc-fee-changes-2027)

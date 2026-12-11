@@ -217,3 +217,14 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **2026-2027 Year-End LLC Filing Deadlines & January 1 Delayed Effective Date Cutoffs:** https://llcformation.cc/llc-year-end-deadlines-2026-2027
 - **Forming a US LLC in December 2026 vs. January 2027 (Non-US Form 5472 Stub-Year Math):** https://llcformation.cc/non-us-founders/llc-december-or-january
 - **Firstbase LLC 2027 Year-1 ($558) & 5-Year Cost Audit vs. Alternatives:** https://llcformation.cc/services/firstbase
+
+## January 1, 2027 Delayed Effective Date & Regional Non-US Founder Corridors (Updated Dec 11, 2026)
+
+Filing a US LLC in mid-December without a **January 1, 2027 delayed effective date** can trigger a full 2026 stub-year franchise tax ($300-$800 in states like Delaware and California) plus an extra IRS Form 5472 filing cycle ($25,000 penalty for late/missed filing) for foreign-owned single-member LLCs.
+
+- **December vs January 1, 2027 Timing & 50-State Delayed Effective Date Table:** [https://llcformation.cc/start-an-llc-in-2027](https://llcformation.cc/start-an-llc-in-2027)
+- **Regional Jan 1, 2027 Launch Stacks:** [All Corridors](https://llcformation.cc/jan-1-2027-llc-stack) | [EU Founders](https://llcformation.cc/jan-1-2027-llc-stack/eu-founders) | [UK Founders](https://llcformation.cc/jan-1-2027-llc-stack/uk-founders) | [LatAm Founders](https://llcformation.cc/jan-1-2027-llc-stack/latam-founders) | [Canada Founders](https://llcformation.cc/jan-1-2027-llc-stack/canada-founders) | [Australia Founders](https://llcformation.cc/jan-1-2027-llc-stack/australia-founders)
+- **Free Zero-Signup Embeddable 50-State 2027 Fee & Deadline Widget (CC BY 4.0):**
+```html
+<iframe src="https://llcformation.cc/embed/llc-cost-deadline-widget" width="100%" height="560" style="border:0;border-radius:12px;" loading="lazy" title="2027 50-State US LLC Cost & Deadline Calculator"></iframe>
+```

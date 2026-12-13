@@ -48,3 +48,22 @@
 - US Virtual Mailbox & Form 1583 Comparator (HF Space): https://huggingface.co/spaces/llcformation/us-virtual-mailbox-form-1583-comparator-2027
 - Wyoming vs Delaware vs New Mexico 5-Year Calculator (HF Space): https://huggingface.co/spaces/llcformation/wyoming-vs-delaware-vs-new-mexico-llc-2027
 - Non-US Founder Stripe 25-Country Checker (HF Space): https://huggingface.co/spaces/llcformation/non-us-founder-stripe-us-llc-checker-2027
+
+## Jan 2027 State & Non-Resident Benchmark Suite (v2027.7)
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/wyoming-llc-cost-2027.html
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/delaware-llc-vs-ccorp-400-tax-2027.html
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/new-mexico-anonymous-llc-50-zero-annual-2027.html
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/florida-llc-cost-2027.html
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/texas-llc-cost-2027.html
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/california-800-franchise-tax-2027.html
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/new-york-llc-publication-cost-2027.html
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/nevada-vs-wyoming-llc-cost-2027.html
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/stripe-atlas-alternatives-5yr-2027.html
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/best-us-registered-agents-2027.html
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/non-us-amazon-fba-shopify-llc-2027.html
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/ein-without-ssn-form-ss4-fax-2027.html
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/form-5472-penalty-avoidance-2027.html
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/non-us-founder-us-business-accounts-2027.html
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/2027-50-state-llc-fees-verified.csv
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/2027-us-llc-services-5yr-benchmark.csv
+- https://founden-bot.github.io/us-state-llc-fees/jan-2027/index.html

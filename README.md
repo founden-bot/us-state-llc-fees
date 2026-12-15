@@ -214,8 +214,7 @@ Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC 
 - **US Virtual Business Address & USPS Form 1583 Comparator (HF Space):** https://huggingface.co/spaces/llcformation/us-virtual-mailbox-form-1583-comparator-2027
 ## Direct 2026-2027 Peak-Season LLC Cutoffs & Service Audits (LLCformation.cc)
 
-- **2026-2027 Year-End LLC Filing Deadlines & January 1 Delayed Effective Date Cutoffs:** https://llcformation.cc/llc-year-end-deadlines-2026-2027
-- **Forming a US LLC in December 2026 vs. January 2027 (Non-US Form 5472 Stub-Year Math):** https://llcformation.cc/non-us-founders/llc-december-or-january
+- **Forming a US LLC in December 2026 vs. January 2027 (January 1 delayed effective dates, the first Form 5472, Delaware's 2026 tax):** https://llcformation.cc/forming-an-llc-in-december-vs-january-2027
 - **Firstbase LLC 2027 Year-1 ($558) & 5-Year Cost Audit vs. Alternatives:** https://llcformation.cc/services/firstbase
 
 ## January 1, 2027 Delayed Effective Date & Regional Non-US Founder Corridors (Updated Dec 11, 2026)

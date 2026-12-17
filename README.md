@@ -1,5 +1,12 @@
 # US state LLC and C-corp fees, all 50 states and DC
 
+## January 1, 2027 Peak & Form 5472 Verified Update (17 Dec 2026)
+
+- **December vs. January 1, 2027 Delayed Effective Date:** File in December 2026 with a January 1, 2027 effective date to skip a 2026 stub tax year, Delaware's $400 annual LLC tax, and a 2026 Form 5472 filing (California requires filing on or after Jan 1 to skip its $800 tax). [Full 2027 Guide](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
+- **2027 Form 5472 Specialists (Foreign-Owned Single-Member US LLCs, Due April 15):** **5472Direct** from $149 (10% off code `LLCFORMATION10`), **US LLC Filings** from $299, **Form5472.online** from $399 (CPA signed). [Compare Form 5472 Filers](https://llcformation.cc/non-us-founders/form-5472?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
+- **Cheapest 5-Year Wyoming LLC Formation Services (2027):** DIY $845, Zenind $904.20, IncParadise $934, MyCompanyWorks $974, Bizee $996. [Live 50-State Calculator](https://llcformation.cc/cheapest-llc-formation-service?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
+
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24851629.svg)](https://doi.org/10.5281/zenodo.24851629)
 
 What every US state charges to form an LLC or a C-corporation and to keep it each year, with each fee quoted word for word from the state's own page (its Secretary of State, Division of Corporations or tax department) and the day it was read. Last read: 2026-11-30.

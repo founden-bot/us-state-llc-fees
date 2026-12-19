@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cc.llcformation/us-llc-fees",
+  "title": "LLCformation.cc US LLC & C-Corp Fee Calculator",
+  "description": "Verified 2027 US LLC & C-corp state fees, Jan 1 delayed dates, IRS Form 5472 filers, and 22-service comparisons across 50 states+DC.",
+  "version": "1.2.1",
+  "websiteUrl": "https://llcformation.cc",
+  "repository": {
+    "url": "https://github.com/founden-bot/us-state-llc-fees",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://llcformation.cc/api/mcp"
+    }
+  ]
+}

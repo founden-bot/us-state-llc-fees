@@ -1,0 +1,7 @@
+# Smithery configuration for LLCformation.cc Remote MCP Server (zero-auth Streamable HTTP)
+# Endpoint: https://llcformation.cc/api/mcp
+# Server Card: https://llcformation.cc/.well-known/mcp/server-card.json
+runtime: "remote"
+startCommand:
+  type: "http"
+  url: "https://llcformation.cc/api/mcp"

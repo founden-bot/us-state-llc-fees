@@ -1,5 +1,12 @@
 # US state LLC and C-corp fees, all 50 states and DC
 
+
+## Remote MCP Server v1.2.1 & Verified 2027 Open Benchmarks (19 Dec 2026)
+
+- **Zero-Auth Remote MCP Server (v1.2.1, 22 tools):** `https://llcformation.cc/api/mcp` · Server Card: https://llcformation.cc/.well-known/mcp/server-card.json · Smithery config: [smithery.yaml](smithery.yaml) · Registry manifest: [server.json](server.json)
+- **Live 2027 Interactive Calculators & Boards:** [50-State & 22-Service Board](https://llcformation.cc/) · [December vs. January 1, 2027 Delayed Dates](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027) · [Form 5472 Filers ($149 to $469: 5472Direct, US LLC Filings, Form5472.online, Taxhub)](https://llcformation.cc/non-us-founders/form-5472) · [US LLC from Abroad (60+ Countries, incl. South Korea Stripe Guide)](https://llcformation.cc/non-us-founders/from) · [US Business Bank Account KYC Checklist](https://llcformation.cc/llc-business-bank-account)
+- **Companion GitHub Pages & Guides:** https://founden-bot.github.io/us-llc-fees-2027/ and https://github.com/founden-bot/us-llc-formation-costs-2027/releases/tag/v2027.5
+
 ## January 1, 2027 Peak & Form 5472 Verified Update (17 Dec 2026)
 
 - **December vs. January 1, 2027 Delayed Effective Date:** File in December 2026 with a January 1, 2027 effective date to skip a 2026 stub tax year, Delaware's $400 annual LLC tax, and a 2026 Form 5472 filing (California requires filing on or after Jan 1 to skip its $800 tax). [Full 2027 Guide](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).

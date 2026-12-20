@@ -1,7 +1,8 @@
 {
   "source": "https://llcformation.cc",
   "license": "CC BY 4.0",
-  "read_on": "2026-11-30",
+  "read_on": "2026-12-04",
+  "updated_on": "2026-12-20",
   "states": [
     {
       "state": "Alabama",
@@ -9,6 +10,15 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/alabama",
       "llc": {
+        "before_filing": {
+          "usd": 25,
+          "what": "Certificate of Name Reservation, which Alabama requires before the Certificate of Formation is filed",
+          "quote": "Name Reservations (New/Duplicate/Correction/Renewal/Transfer) $25.00",
+          "source_url": "https://www.sos.alabama.gov/sites/default/files/form-files/FeeSchedule.pdf",
+          "rule_quote": "You must obtain a Certificate of Name Reservation [10A-1-4.02(f)] prior to filing your formation documents.",
+          "rule_url": "https://www.sos.alabama.gov/business-entities/llcs",
+          "owed_only_if": null
+        },
         "formation": {
           "usd": 200,
           "what": "Certificate of Formation, domestic LLC (filed with the Secretary of State; the LLC page lists the form for download and the fee)",
@@ -33,12 +43,21 @@
           "owed_only_if": null
         },
         "publication_required": false,
-        "formation_total_usd": 200,
+        "formation_total_usd": 225,
         "yearly_usd": 0,
-        "state_year_one_usd": 200,
+        "state_year_one_usd": 225,
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": {
+          "usd": 25,
+          "what": "Certificate of Name Reservation, which Alabama requires before the Certificate of Formation is filed",
+          "quote": "Name Reservations (New/Duplicate/Correction/Renewal/Transfer) $25.00",
+          "source_url": "https://www.sos.alabama.gov/sites/default/files/form-files/FeeSchedule.pdf",
+          "rule_quote": "You are required to obtain a Certificate of Name Reservation prior to filing your formation documents.",
+          "rule_url": "https://www.sos.alabama.gov/business-entities/domestic-corporations",
+          "owed_only_if": null
+        },
         "formation": {
           "usd": 200,
           "what": "Certificate of Formation, domestic for-profit corporation",
@@ -63,9 +82,9 @@
           "owed_only_if": null
         },
         "publication_required": false,
-        "formation_total_usd": 200,
+        "formation_total_usd": 225,
         "yearly_usd": 0,
-        "state_year_one_usd": 200,
+        "state_year_one_usd": 225,
         "every_fee_confirmed": true
       }
     },
@@ -75,11 +94,12 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/alaska",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 250,
           "what": "Articles of Organization, domestic LLC (online or PDF)",
-          "quote": "$250.00",
-          "source_url": "https://www.commerce.alaska.gov/web/cbpl/Corporations/CorporationFormsFees",
+          "quote": "Required Fees: Nonrefundable Filing Fee $250.00",
+          "source_url": "https://www.commerce.alaska.gov/web/Portals/5/pub/corp0484.pdf",
           "owed_only_if": null
         },
         "initial_filing": {
@@ -105,6 +125,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 250,
           "what": "Articles of Incorporation, domestic business corporation (online or PDF)",
@@ -135,6 +156,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/arizona",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 50,
           "what": "Articles of Organization, LLC, regular processing (the Corporation Commission's FAQ says Articles of Organization can be filed online for $85, the same as the expedited total on the schedule; confirm at checkout)",
@@ -159,6 +181,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 60,
           "what": "Articles of Incorporation, for-profit corporation, regular processing",
@@ -189,6 +212,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/arkansas",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 45,
           "what": "Certificate of Organization for a domestic LLC (form LL-01), online fee; the paper fee is $50.00",
@@ -219,6 +243,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 45,
           "what": "Articles of Incorporation, domestic corporation (form DN-01), online fee; the paper fee is $50.00",
@@ -255,6 +280,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/california",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 70,
           "what": "Formation, Articles of Organization (Form LLC-1), online only",
@@ -291,6 +317,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Articles of Incorporation, general stock corporation, online only",
@@ -327,6 +354,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/colorado",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 50,
           "what": "Articles of Organization, limited liability company (online only; paper is not accepted)",
@@ -351,6 +379,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 50,
           "what": "Articles of Incorporation, profit corporation",
@@ -381,6 +410,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/connecticut",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 120,
           "what": "Certificate of Organization, domestic LLC, including appointment of statutory agent (file online)",
@@ -405,6 +435,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 250,
           "what": "Certificate of Incorporation, domestic stock corporation (file online); the Secretary of the State's 2020 schedule states the $250 fee for up to 20,000 shares",
@@ -441,6 +472,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/delaware",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 110,
           "what": "Certificate of Formation, domestic LLC (filed with the Division of Corporations; online and expedited service available)",
@@ -471,6 +503,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 109,
           "what": "Certificate of Incorporation, domestic corporation (minimum fee; the filing fee rises with authorized stock); Division fee schedule revised August 1, 2026",
@@ -507,6 +540,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/district-of-columbia",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 99,
           "what": "Certificate of organization, domestic LLC (DLCP Corporations Division)",
@@ -537,6 +571,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 99,
           "what": "Articles of incorporation, domestic business corporation with authorized capital up to $100,000 (higher capital costs $550 to $1,650)",
@@ -573,6 +608,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/florida",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 125,
           "what": "New Florida LLC filing fee ($100) plus the required registered agent designation fee ($25)",
@@ -597,6 +633,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 35,
           "what": "Articles of Incorporation, domestic for-profit corporation (statute fee; the $35 registered agent designation fee is added on the Sunbiz form)",
@@ -610,8 +647,7 @@
           "what": "Annual report fee for a corporation",
           "quote": null,
           "source_url": null,
-          "owed_only_if": null,
-          "frequency": null
+          "owed_only_if": null
         },
         "minimum_tax": null,
         "publication_required": false,
@@ -627,52 +663,57 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/georgia",
       "llc": {
+        "before_filing": null,
         "formation": {
-          "usd": 100,
-          "what": "Articles of Organization, domestic LLC, online (online credit card; mail filing is also $100 plus a $10 service charge)",
-          "quote": "($100 filing fee + $10 service charge)",
+          "usd": 110,
+          "what": "Articles of Organization, domestic LLC, online or by mail ($100 filing fee plus the $10 service charge Georgia adds to every filing)",
+          "quote": "Pay the $110 fee ($100 filing fee + $10 service charge) by approved credit card",
           "source_url": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity",
           "owed_only_if": null
         },
         "initial_filing": null,
         "report": {
-          "usd": 50,
-          "what": "Annual Registration, domestic LLC, online",
-          "quote": "($50 filing fee + $10 service charge)",
+          "usd": 60,
+          "what": "Annual Registration, domestic LLC ($50 filing fee plus the $10 service charge)",
+          "quote": "The fee is $60.00 ($50 filing fee + $10 service charge).",
           "source_url": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity",
           "owed_only_if": null,
           "frequency": "annual"
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 100,
-        "yearly_usd": 50,
-        "state_year_one_usd": 150,
+        "formation_total_usd": 110,
+        "yearly_usd": 60,
+        "state_year_one_usd": 170,
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
-          "usd": 100,
-          "what": "Articles of Incorporation, domestic for-profit corporation, online",
-          "quote": "($100 filing fee + $10 service charge)",
+          "usd": 110,
+          "what": "Articles of Incorporation, domestic for-profit corporation, online or by mail ($100 filing fee plus the $10 service charge)",
+          "quote": "Pay the $110 fee ($100 filing fee + $10 service charge) by approved credit card",
           "source_url": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity",
           "owed_only_if": null
         },
         "initial_filing": null,
         "report": {
-          "usd": 50,
-          "what": "Annual Registration, profit corporation",
+          "usd": 60,
+          "what": "Annual Registration, profit corporation ($50 filing fee plus the $10 service charge)",
           "quote": "The annual registration fee is $60 ($50 filing fee + $10 service charge) for profit corporations",
           "source_url": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity",
           "owed_only_if": null,
           "frequency": "annual"
         },
         "minimum_tax": null,
-        "publication_required": false,
-        "formation_total_usd": 100,
-        "yearly_usd": 50,
-        "state_year_one_usd": 150,
-        "every_fee_confirmed": true
+        "publication_required": true,
+        "publication_what": "Georgia requires every new corporation to publish a notice of intent to incorporate in the county's legal newspaper, once a week for two consecutive weeks, sent to the paper no later than the next business day after filing. The newspaper charges for it, which is not in our totals.",
+        "publication_quote": "All corporations must publish a notice of intent to incorporate in the newspaper which is the official legal organ of the county where the initial registered office of the corporation is to be located",
+        "publication_source_url": "https://sos.ga.gov/sites/default/files/2025-07/corp-filing_procedure-corporation.pdf",
+        "formation_total_usd": 110,
+        "yearly_usd": 60,
+        "state_year_one_usd": 170,
+        "every_fee_confirmed": false
       }
     },
     {
@@ -681,6 +722,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/hawaii",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 50,
           "what": "Articles of Organization, domestic LLC (Form LLC-1); expedited review costs $25 more",
@@ -705,6 +747,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 50,
           "what": "Articles of Incorporation, domestic profit corporation",
@@ -735,6 +778,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/idaho",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Certificate of Organization, Limited Liability Company, filed online (a $20 manual processing fee applies to paper filings)",
@@ -759,6 +803,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Articles of Incorporation, General Business, domestic profit corporation, filed online",
@@ -789,6 +834,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/illinois",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 150,
           "what": "Articles of Organization (form LLC 5.5)",
@@ -813,6 +859,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 150,
           "what": "Articles of Incorporation (form BCA 2.10), before any franchise tax on paid-in capital",
@@ -843,6 +890,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/indiana",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 95,
           "what": "Articles of Organization filed online: the $75 filing fee (IC 23-0.5-9-19) plus the $20 enhanced access fee the Secretary of State collects on an online filing (75 IAC 8-3-4); $100 on paper",
@@ -867,6 +915,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 95,
           "what": "Articles of Incorporation filed online: the $75 filing fee (IC 23-0.5-9-1) plus the $20 enhanced access fee on an online filing (75 IAC 8-3-1); $100 on paper",
@@ -897,6 +946,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/iowa",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 50,
           "what": "Certificate of Organization, LLC",
@@ -921,6 +971,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 50,
           "what": "Articles of Incorporation, domestic profit corporation",
@@ -951,6 +1002,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/kansas",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 85,
           "what": "Articles of Organization filed online, domestic LLC ($90 on paper)",
@@ -975,6 +1027,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 85,
           "what": "Articles of Incorporation, domestic for-profit corporation, filed online (paper $90)",
@@ -1005,6 +1058,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/kentucky",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 40,
           "what": "Articles of Organization, domestic LLC (profit, non-profit or professional), Secretary of State fee table",
@@ -1035,6 +1089,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 50,
           "what": "Articles of Incorporation, domestic profit corporation: $40.00 filing fee plus the $10.00 minimum organization tax for 1,000 shares or fewer",
@@ -1071,6 +1126,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/louisiana",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 125,
           "what": "Articles of Organization, domestic LLC (Form 365; the Initial Report, Form 973, is filed with it at no extra fee; online filing through geauxBIZ, and paper filing with the Commercial Division)",
@@ -1101,6 +1157,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 95,
           "what": "Articles of Incorporation, domestic for-profit corporation (Louisiana Business form #399; online filing through geauxBIZ)",
@@ -1131,6 +1188,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/maine",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 175,
           "what": "Certificate of Formation (form MLLC-6), domestic LLC, filed with the Division of Corporations",
@@ -1155,6 +1213,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 145,
           "what": "Articles of Incorporation (form MBCA-6), domestic business corporation",
@@ -1185,6 +1244,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/maryland",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Articles of Organization, domestic LLC, filed online through Maryland Business Express (base filing fee; the 3% technology fee applies to card or PayPal payments and is not included)",
@@ -1209,6 +1269,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 120,
           "what": "Articles of Incorporation, domestic stock corporation (Maryland Business Express base filing fee; a nonstock corporation is $170)",
@@ -1239,6 +1300,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/massachusetts",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 500,
           "what": "Certificate of Organization, domestic LLC",
@@ -1263,6 +1325,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 275,
           "what": "Articles of Organization, business corporation (M.G.L. c. 156D), filed by mail: minimum for up to 275,000 shares",
@@ -1299,6 +1362,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/michigan",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 50,
           "what": "Articles of Organization, domestic LLC (LARA filing fee schedule, page 9)",
@@ -1323,6 +1387,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": null,
           "what": "Articles of Incorporation, domestic profit corporation (fee not verified from the official page)",
@@ -1353,6 +1418,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/minnesota",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 155,
           "what": "Articles of Organization, domestic LLC (Chapter 322C), filed in person or online; $135 if filed by mail",
@@ -1377,6 +1443,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 155,
           "what": "Articles of Incorporation, domestic business corporation (Chapter 302A), filed in person or online; $135 if filed by mail",
@@ -1407,6 +1474,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/mississippi",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 50,
           "what": "MS LLC Certificate of Formation (one fee on the schedule; online filing not separately priced)",
@@ -1431,6 +1499,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 50,
           "what": "Articles of Incorporation, domestic for-profit corporation",
@@ -1467,6 +1536,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/missouri",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 50,
           "what": "Certificates of Limited Liability Company (domestic), filed online; $105 on paper",
@@ -1491,6 +1561,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 58,
           "what": "Articles of Incorporation, domestic for-profit corporation, at the minimum fee (30,000 authorized shares; fee rises with authorized capital)",
@@ -1521,6 +1592,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/montana",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 35,
           "what": "Articles of Organization, domestic LLC (2022 Business Services Filing Fees, effective 7-1-2022; the schedule's filing fees online and by paper)",
@@ -1545,6 +1617,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 35,
           "what": "Articles of Incorporation, domestic for-profit corporation",
@@ -1575,6 +1648,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/nebraska",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Certificate of Organization, domestic LLC, online (in-office $110)",
@@ -1582,7 +1656,13 @@
           "source_url": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Forms/CertificateOfOrganization.pdf",
           "owed_only_if": null
         },
-        "initial_filing": null,
+        "initial_filing": {
+          "usd": 25,
+          "what": "Affidavit/Proof of Publication, filed online with the Secretary of State once the notice of organization has run in the newspaper (in-office $30)",
+          "quote": "Affidavit/Proof of Publication | $30 (In-Office) / $25 (Online)",
+          "source_url": "https://sos.nebraska.gov/business-services/forms-and-fee-information",
+          "owed_only_if": null
+        },
         "report": {
           "usd": 30,
           "what": "Biennial Report (LLC)",
@@ -1592,13 +1672,17 @@
           "frequency": "biennial"
         },
         "minimum_tax": null,
-        "publication_required": false,
-        "formation_total_usd": 100,
+        "publication_required": true,
+        "publication_what": "Nebraska requires a new LLC to publish a notice of its organization for three successive weeks in a legal newspaper near its designated office, then file the proof of publication with the Secretary of State. The newspaper charges its own rate, which is not in our totals.",
+        "publication_quote": "Notice of organization, amendment of the certificate of organization, merger, conversion, or domestication must be published three successive weeks in some legal newspaper of general circulation near the designated office of the limited liability company.",
+        "publication_source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-193",
+        "formation_total_usd": 125,
         "yearly_usd": 15,
-        "state_year_one_usd": 115,
-        "every_fee_confirmed": true
+        "state_year_one_usd": 140,
+        "every_fee_confirmed": false
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Articles of Incorporation, domestic for-profit corporation, online (in-office $110)",
@@ -1606,7 +1690,13 @@
           "source_url": "https://sos.nebraska.gov/business-services/forms-and-fee-information",
           "owed_only_if": null
         },
-        "initial_filing": null,
+        "initial_filing": {
+          "usd": 25,
+          "what": "Affidavit/Proof of Publication, filed online with the Secretary of State once the notice of incorporation has run in the newspaper (in-office $30)",
+          "quote": "Affidavit/Proof of Publication | $30 (In-Office) / $25 (Online)",
+          "source_url": "https://sos.nebraska.gov/business-services/forms-and-fee-information",
+          "owed_only_if": null
+        },
         "report": {
           "usd": null,
           "what": "Biennial Report (corporation): standard fee not found on an official page read",
@@ -1616,8 +1706,11 @@
           "frequency": "biennial"
         },
         "minimum_tax": null,
-        "publication_required": false,
-        "formation_total_usd": 100,
+        "publication_required": true,
+        "publication_what": "Nebraska requires a new corporation to publish a notice of its incorporation for three successive weeks in a legal newspaper in the county of its principal or registered office, then file the proof of publication with the Secretary of State. The newspaper charges its own rate, which is not in our totals.",
+        "publication_quote": "Notice of incorporation, amendment, merger, or share exchange of a domestic corporation shall be published for three successive weeks in some legal newspaper of general circulation in the county where the corporation's principal office, or, if none in this state, its registered office, is located.",
+        "publication_source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-2,229",
+        "formation_total_usd": 125,
         "yearly_usd": null,
         "state_year_one_usd": null,
         "every_fee_confirmed": false
@@ -1629,6 +1722,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/nevada",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 75,
           "what": "Articles of Organization, domestic LLC",
@@ -1665,6 +1759,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 75,
           "what": "Articles of Incorporation, domestic profit corporation (base fee, for authorized shares of $75,000 or less; it rises with share structure)",
@@ -1672,7 +1767,13 @@
           "source_url": "https://bizhub.nv.gov/cms-webhook-bff/uploads/bizhub/Profit_Corporation_Formation_V3_edited_0bfa162b6c.pdf",
           "owed_only_if": null
         },
-        "initial_filing": null,
+        "initial_filing": {
+          "usd": 150,
+          "what": "Initial List of Officers and Directors, filed with the Articles of Incorporation",
+          "quote": "Initial list of officers is $150.00",
+          "source_url": "https://bizhub.nv.gov/cms-webhook-bff/uploads/bizhub/Profit_Corporation_Formation_V3_edited_0bfa162b6c.pdf",
+          "owed_only_if": null
+        },
         "report": {
           "usd": 150,
           "what": "Annual List of Officers and Directors, list fee for the lowest share tier ($75,000 or less of authorized shares); the fee rises with share structure",
@@ -1689,9 +1790,9 @@
           "owed_only_if": null
         },
         "publication_required": false,
-        "formation_total_usd": 75,
+        "formation_total_usd": 225,
         "yearly_usd": 650,
-        "state_year_one_usd": 725,
+        "state_year_one_usd": 875,
         "every_fee_confirmed": true
       }
     },
@@ -1701,6 +1802,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/new-hampshire",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Form LLC-1, Certificate of Formation",
@@ -1725,6 +1827,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": null,
           "what": "Articles of Incorporation, domestic for-profit corporation",
@@ -1761,6 +1864,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/new-jersey",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Certificate of formation, domestic LLC (Division of Revenue and Enterprise Services)",
@@ -1785,6 +1889,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Certificate of incorporation, domestic for-profit corporation",
@@ -1818,42 +1923,38 @@
     {
       "state": "New Mexico",
       "code": "NM",
-      "read_on": "2026-11-30",
+      "read_on": "2026-12-04",
       "page": "https://llcformation.cc/states/new-mexico",
       "llc": {
+        "before_filing": null,
         "formation": {
-          "usd": null,
-          "what": "Articles/Certificate of Organization, domestic LLC",
-          "quote": null,
-          "source_url": null,
+          "usd": 50,
+          "what": "Articles of Organization, domestic LLC (NMSA 1978 § 53-19-63(A))",
+          "quote": "A.  for filing the original articles of organization and issuing a certificate of organization, fifty dollars ($50.00);",
+          "source_url": "https://nmonesource.com/nmos/nmsa/en/item/4400/index.do#!b/53-19-63",
           "owed_only_if": null
         },
         "initial_filing": null,
         "report": {
-          "usd": null,
-          "what": "Annual or biennial report for LLCs (not read)",
-          "quote": null,
-          "source_url": null,
+          "usd": 0,
+          "what": "New Mexico has no annual or biennial report for an LLC: NMSA 1978 § 53-19-63 lists every statutory filing fee under the Limited Liability Company Act and imposes no periodic report",
+          "quote": "The secretary of state shall charge and collect: A.  for filing the original articles of organization and issuing a certificate of organization, fifty dollars ($50.00);",
+          "source_url": "https://nmonesource.com/nmos/nmsa/en/item/4400/index.do#!b/53-19-63",
           "owed_only_if": null,
-          "frequency": "annual"
+          "frequency": "none"
         },
-        "minimum_tax": {
-          "usd": null,
-          "what": "New Mexico yearly LLC tax or fee, if any (not read)",
-          "quote": null,
-          "source_url": null,
-          "owed_only_if": null
-        },
+        "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": null,
-        "yearly_usd": null,
-        "state_year_one_usd": null,
-        "every_fee_confirmed": false
+        "formation_total_usd": 50,
+        "yearly_usd": 0,
+        "state_year_one_usd": 50,
+        "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": null,
-          "what": "Articles of Incorporation, domestic for-profit corporation",
+          "what": "Articles of Incorporation, domestic for-profit corporation (not read)",
           "quote": null,
           "source_url": null,
           "owed_only_if": null
@@ -1861,17 +1962,17 @@
         "initial_filing": null,
         "report": {
           "usd": null,
-          "what": "Corporation annual or biennial report (not read)",
+          "what": "Corporation biennial report (not read)",
           "quote": null,
           "source_url": null,
           "owed_only_if": null,
-          "frequency": "annual"
+          "frequency": "biennial"
         },
         "minimum_tax": {
-          "usd": null,
-          "what": "New Mexico minimum corporate tax, if any (not read)",
-          "quote": null,
-          "source_url": null,
+          "usd": 50,
+          "what": "New Mexico Corporate Franchise Tax ($50/yr for corporations and LLCs taxed as corporations)",
+          "quote": "Franchise Tax Return to report the $50 annual Franchise Tax",
+          "source_url": "https://www.tax.newmexico.gov/businesses/corporate-income-and-franchise-tax/",
           "owed_only_if": null
         },
         "publication_required": false,
@@ -1887,6 +1988,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/new-york",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 200,
           "what": "Articles of Organization, domestic LLC",
@@ -1911,12 +2013,16 @@
         },
         "minimum_tax": null,
         "publication_required": true,
+        "publication_what": "New York requires a new LLC to publish a notice of its formation in two newspapers chosen by the county clerk, then file the Certificate of Publication. The newspapers charge their own rates, which vary by county and are not in our totals.",
+        "publication_quote": "A Certificate of Publication, with the affidavits of publication of the newspapers annexed thereto, must be submitted to the Department of State, with a $50 filing fee.",
+        "publication_source_url": "https://dos.ny.gov/articles-organization-domestic-limited-liability-company-0",
         "formation_total_usd": 250,
         "yearly_usd": 4.5,
         "state_year_one_usd": 254.5,
         "every_fee_confirmed": false
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": null,
           "what": "Articles of Incorporation, domestic for-profit corporation",
@@ -1953,6 +2059,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/north-carolina",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 125,
           "what": "Articles of Organization, domestic LLC (Secretary of State; online filing fee not separately listed on the fee page)",
@@ -1977,6 +2084,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 125,
           "what": "Articles of Incorporation, domestic business corporation (Secretary of State)",
@@ -2013,6 +2121,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/north-dakota",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 135,
           "what": "Registration of a business LLC (articles of organization), domestic",
@@ -2037,6 +2146,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Articles of Incorporation, domestic business corporation (Registration, domestic)",
@@ -2067,6 +2177,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/ohio",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 99,
           "what": "Articles of Organization, domestic LLC (Form 610)",
@@ -2091,6 +2202,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 99,
           "what": "Articles of Incorporation, for-profit corporation",
@@ -2127,6 +2239,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/oklahoma",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Articles of Organization, Oklahoma LLC, filing fee (paper or online filing; the fee table gives one amount)",
@@ -2151,6 +2264,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 50,
           "what": "Articles/Certificate of Incorporation, domestic for-profit corporation (minimum fee; the schedule charges 1/10 of 1% of capital above the minimum)",
@@ -2181,6 +2295,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/oregon",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Articles of Organization, domestic LLC (required processing fee; paper filing form, online filing may cost the same)",
@@ -2205,6 +2320,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Articles of Incorporation, domestic corporation (general; the schedule lists $50 for nonprofit)",
@@ -2235,6 +2351,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/pennsylvania",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 125,
           "what": "Certificate of Organization, domestic LLC",
@@ -2259,6 +2376,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 125,
           "what": "Articles of Incorporation, domestic business corporation (profit)",
@@ -2276,11 +2394,14 @@
           "frequency": "annual"
         },
         "minimum_tax": null,
-        "publication_required": false,
+        "publication_required": true,
+        "publication_what": "Pennsylvania requires a new business corporation to officially publish a notice of its intention to file, or of the filing of, its articles of incorporation. The newspapers charge their own rates, which are not in our totals.",
+        "publication_quote": "The incorporators or the corporation shall officially publish a notice of intention to file or of the filing of articles of incorporation.",
+        "publication_source_url": "https://www.palegis.us/statutes/consolidated/view-statute?txtType=HTM&ttl=15&div=0&chapter=13&section=7&subsctn=0",
         "formation_total_usd": 125,
         "yearly_usd": 7,
         "state_year_one_usd": 132,
-        "every_fee_confirmed": true
+        "every_fee_confirmed": false
       }
     },
     {
@@ -2289,6 +2410,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/rhode-island",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 150,
           "what": "Articles of Organization, domestic LLC (Department of State filing fee)",
@@ -2319,6 +2441,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 230,
           "what": "Articles of Incorporation, domestic business corporation (Department of State filing fee)",
@@ -2355,6 +2478,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/south-carolina",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 110,
           "what": "Articles of organization of a limited liability company (S.C. Code 33-44-1204; the Secretary of State collects this fee)",
@@ -2379,14 +2503,21 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
-          "what": "Articles of incorporation, domestic corporation: the $100 Secretary of State tax plus the minimum license fee under Title 12, Chapter 19 (not read, so the total is higher)",
+          "what": "Articles of incorporation, domestic corporation: the $100 Secretary of State fee (the minimum license fee due with the articles is its own line)",
           "quote": "(1) articles of incorporation, one hundred dollars plus the minimum license fee imposed pursuant to Chapter 19 of Title 12;",
           "source_url": "https://www.scstatehouse.gov/code/t33c001",
           "owed_only_if": null
         },
-        "initial_filing": null,
+        "initial_filing": {
+          "usd": 25,
+          "what": "Corporate license fee, minimum, paid with the articles of incorporation ($15 plus $1 for each $1,000 of capital stock and paid-in surplus, so more above $10,000)",
+          "quote": "In no case may the license fee provided by this section be less than twenty-five dollars.",
+          "source_url": "https://www.scstatehouse.gov/code/t12c020",
+          "owed_only_if": null
+        },
         "report": {
           "usd": null,
           "what": "Annual report, corporation (fee paid to the Department of Revenue under Title 12, Chapter 19)",
@@ -2397,7 +2528,7 @@
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 100,
+        "formation_total_usd": 125,
         "yearly_usd": null,
         "state_year_one_usd": null,
         "every_fee_confirmed": false
@@ -2409,6 +2540,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/south-dakota",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 150,
           "what": "Domestic Articles of Organization, filed electronically online (paper filing $165)",
@@ -2433,6 +2565,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 150,
           "what": "Domestic Articles of Incorporation, filed electronically online (paper $165)",
@@ -2463,6 +2596,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/tennessee",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 300,
           "what": "Articles of Organization, Limited Liability Company (form SS-4270; additional fees may apply per the form page)",
@@ -2487,6 +2621,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Charter For-Profit Corporation (form SS-4417)",
@@ -2517,6 +2652,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/texas",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 300,
           "what": "Certificate of Formation, limited liability company (Form 205, Secretary of State filing fee)",
@@ -2547,6 +2683,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 300,
           "what": "Certificate of Formation, for-profit corporation (Form 201, Secretary of State filing fee)",
@@ -2583,6 +2720,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/utah",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 59,
           "what": "Certificate of organization, domestic LLC (Fiscal Year 2026 fee schedule, effective 1 July 2025; the 2026 fee bill keeps it at $54 plus the $5 portal surcharge)",
@@ -2607,6 +2745,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 59,
           "what": "Articles of incorporation, business corporation (Fiscal Year 2026 fee schedule)",
@@ -2637,6 +2776,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/vermont",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 155,
           "what": "Articles of Organization, domestic LLC (online filing has no extra fee)",
@@ -2661,6 +2801,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 155,
           "what": "Articles of Incorporation, domestic profit corporation (11A V.S.A. § 2.02)",
@@ -2691,6 +2832,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/virginia",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Articles of organization, domestic LLC (Code § 13.1-1005; the SCC's online filing is not separately priced on the statute)",
@@ -2721,6 +2863,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 75,
           "what": "Articles of incorporation: $25 filing fee (§ 13.1-616, quoted in notes) plus the charter fee, minimum $50 for up to 25,000 authorized shares (§ 13.1-615.1)",
@@ -2757,6 +2900,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/washington",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 180,
           "what": "Original filing, domestic LLC (online; standard processing)",
@@ -2787,6 +2931,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 180,
           "what": "Original filing, domestic profit corporation",
@@ -2817,6 +2962,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/west-virginia",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Articles of Organization, domestic LLC (Form LLD-1, rev. 08/2026; veteran-owned organizations are waived)",
@@ -2841,6 +2987,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Articles of Incorporation, domestic for-profit corporation (2019 fee schedule; no current corporate articles form read)",
@@ -2871,6 +3018,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/wisconsin",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 130,
           "what": "Articles of Organization, domestic LLC, filed online (the paper filing is $170)",
@@ -2895,6 +3043,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Articles of Incorporation, domestic business corporation, online (paper is also $100 on this table)",
@@ -2925,6 +3074,7 @@
       "read_on": "2026-11-30",
       "page": "https://llcformation.cc/states/wyoming",
       "llc": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Articles of Organization, domestic LLC, online (the schedule marks it electronically fileable)",
@@ -2955,6 +3105,7 @@
         "every_fee_confirmed": true
       },
       "c_corp": {
+        "before_filing": null,
         "formation": {
           "usd": 100,
           "what": "Articles of Incorporation, domestic for-profit corporation, online",

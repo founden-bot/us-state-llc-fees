@@ -1,5 +1,5 @@
 code,state,llc_initial_usd,llc_annual_usd,llc_5yr_state_total_usd,corp_initial_usd,corp_annual_usd,verified_on,source_url
-AL,"Alabama",200,0,200,200,0,2026-11-30,https://llcformation.cc/states/alabama
+AL,"Alabama",225,0,225,225,0,2026-11-30,https://llcformation.cc/states/alabama
 AK,"Alaska",250,50,500,250,50,2026-11-30,https://llcformation.cc/states/alaska
 AZ,"Arizona",50,0,50,60,45,2026-11-30,https://llcformation.cc/states/arizona
 AR,"Arkansas",45,150,795,45,150,2026-11-30,https://llcformation.cc/states/arkansas
@@ -9,7 +9,7 @@ CT,"Connecticut",120,80,520,250,400,2026-11-30,https://llcformation.cc/states/co
 DE,"Delaware",110,400,2110,109,225,2026-11-30,https://llcformation.cc/states/delaware
 DC,"District of Columbia",99,150,849,99,150,2026-11-30,https://llcformation.cc/states/district-of-columbia
 FL,"Florida",125,138.75,818.75,35,,2026-11-30,https://llcformation.cc/states/florida
-GA,"Georgia",100,50,350,100,50,2026-11-30,https://llcformation.cc/states/georgia
+GA,"Georgia",110,60,410,110,60,2026-11-30,https://llcformation.cc/states/georgia
 HI,"Hawaii",50,12.5,112.5,50,15,2026-11-30,https://llcformation.cc/states/hawaii
 ID,"Idaho",100,0,100,100,0,2026-11-30,https://llcformation.cc/states/idaho
 IL,"Illinois",150,75,525,150,75,2026-11-30,https://llcformation.cc/states/illinois
@@ -26,12 +26,12 @@ MN,"Minnesota",155,0,155,155,0,2026-11-30,https://llcformation.cc/states/minneso
 MS,"Mississippi",50,0,50,50,50,2026-11-30,https://llcformation.cc/states/mississippi
 MO,"Missouri",50,0,50,58,20,2026-11-30,https://llcformation.cc/states/missouri
 MT,"Montana",35,35,210,35,35,2026-11-30,https://llcformation.cc/states/montana
-NE,"Nebraska",100,15,175,100,,2026-11-30,https://llcformation.cc/states/nebraska
-NV,"Nevada",225,350,1975,75,650,2026-11-30,https://llcformation.cc/states/nevada
+NE,"Nebraska",125,15,,125,,2026-11-30,https://llcformation.cc/states/nebraska
+NV,"Nevada",225,350,1975,225,650,2026-11-30,https://llcformation.cc/states/nevada
 NH,"New Hampshire",100,100,600,,,2026-11-30,https://llcformation.cc/states/new-hampshire
 NJ,"New Jersey",100,75,475,100,75,2026-11-30,https://llcformation.cc/states/new-jersey
 NM,"New Mexico",50,0,50,,,2026-12-04,https://llcformation.cc/states/new-mexico
-NY,"New York",250,4.5,272.5,,,2026-11-30,https://llcformation.cc/states/new-york
+NY,"New York",250,4.5,,,,2026-11-30,https://llcformation.cc/states/new-york
 NC,"North Carolina",125,200,1125,125,25,2026-11-30,https://llcformation.cc/states/north-carolina
 ND,"North Dakota",135,50,385,100,25,2026-11-30,https://llcformation.cc/states/north-dakota
 OH,"Ohio",99,0,99,99,0,2026-11-30,https://llcformation.cc/states/ohio
@@ -39,7 +39,7 @@ OK,"Oklahoma",100,25,225,50,10,2026-11-30,https://llcformation.cc/states/oklahom
 OR,"Oregon",100,100,600,100,100,2026-11-30,https://llcformation.cc/states/oregon
 PA,"Pennsylvania",125,7,160,125,7,2026-11-30,https://llcformation.cc/states/pennsylvania
 RI,"Rhode Island",150,450,2400,230,450,2026-11-30,https://llcformation.cc/states/rhode-island
-SC,"South Carolina",110,0,110,100,,2026-11-30,https://llcformation.cc/states/south-carolina
+SC,"South Carolina",110,0,110,125,,2026-11-30,https://llcformation.cc/states/south-carolina
 SD,"South Dakota",150,55,425,150,55,2026-11-30,https://llcformation.cc/states/south-dakota
 TN,"Tennessee",300,300,1800,100,20,2026-11-30,https://llcformation.cc/states/tennessee
 TX,"Texas",300,0,300,300,0,2026-11-30,https://llcformation.cc/states/texas

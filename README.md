@@ -16,7 +16,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24851629.svg)](https://doi.org/10.5281/zenodo.24851629)
 
-What every US state charges to form an LLC or a C-corporation and to keep it each year, with each fee quoted word for word from the state's own page (its Secretary of State, Division of Corporations or tax department) and the day it was read. Last read: 2026-11-30.
+What every US state charges to form an LLC or a C-corporation and to keep it each year, with each fee quoted word for word from the state's own page (its Secretary of State, Division of Corporations or tax department) and the day it was read. Last read: 2026-12-04 (statutory fee audit updated 2026-12-20).
 
 Maintained by [LLCformation.cc](https://llcformation.cc/?utm_source=github&utm_medium=dataset), which adds these fees up with a registered agent, the EIN and Form 5472 for founders who live outside the US, state by state.
 
@@ -37,7 +37,7 @@ Download the 4-page 2027 benchmark report combining all 50 states + DC statutory
 
 ## What "year one" means here
 
-The state's year one is its filing fee, any filing due right after it, and one year of its report and of any minimum tax owed whatever the company earns. A report due every two years counts at half. A fee owed only in some cases (income above a threshold, for example) is listed but not added. A fee no official page we could read states is `null`, and that state is never counted as complete. Not complete today: New Mexico, New York (New York's newspaper publication is priced by the papers, not the state).
+The state's year one is its filing fee, any filing due right after it, and one year of its report and of any minimum tax owed whatever the company earns. A report due every two years counts at half. A fee owed only in some cases (income above a threshold, for example) is listed but not added. A fee no official page we could read states is `null`, and that state is never counted as complete. Not complete today: Nebraska, New York (both require local newspaper publication priced by the papers, not the state).
 
 ## The lowest state year one for an LLC
 
@@ -46,13 +46,13 @@ The state's year one is its filing fee, any filing due right after it, and one y
 | [Arizona](https://llcformation.cc/states/arizona?utm_source=github&utm_medium=dataset) | $50 | $0 | $50 |
 | [Mississippi](https://llcformation.cc/states/mississippi?utm_source=github&utm_medium=dataset) | $50 | $0 | $50 |
 | [Missouri](https://llcformation.cc/states/missouri?utm_source=github&utm_medium=dataset) | $50 | $0 | $50 |
+| [New Mexico](https://llcformation.cc/states/new-mexico?utm_source=github&utm_medium=dataset) | $50 | $0 | $50 |
 | [Kentucky](https://llcformation.cc/states/kentucky?utm_source=github&utm_medium=dataset) | $40 | $15 | $55 |
 | [Hawaii](https://llcformation.cc/states/hawaii?utm_source=github&utm_medium=dataset) | $50 | $12.50 | $62.50 |
 | [Iowa](https://llcformation.cc/states/iowa?utm_source=github&utm_medium=dataset) | $50 | $15 | $65 |
 | [Montana](https://llcformation.cc/states/montana?utm_source=github&utm_medium=dataset) | $35 | $35 | $70 |
 | [Colorado](https://llcformation.cc/states/colorado?utm_source=github&utm_medium=dataset) | $50 | $25 | $75 |
 | [Michigan](https://llcformation.cc/states/michigan?utm_source=github&utm_medium=dataset) | $50 | $25 | $75 |
-| [Utah](https://llcformation.cc/states/utah?utm_source=github&utm_medium=dataset) | $59 | $18 | $77 |
 
 ## The states founders abroad pick most
 
@@ -62,7 +62,7 @@ The state's year one is its filing fee, any filing due right after it, and one y
 | [Florida](https://llcformation.cc/states/florida?utm_source=github&utm_medium=dataset) | $125 | $138.75 | $263.75 | not confirmed |
 | [Texas](https://llcformation.cc/states/texas?utm_source=github&utm_medium=dataset) | $300 | $0 | $300 | $300 |
 | [Delaware](https://llcformation.cc/states/delaware?utm_source=github&utm_medium=dataset) | $110 | $400 | $510 | $334 |
-| [Nevada](https://llcformation.cc/states/nevada?utm_source=github&utm_medium=dataset) | $225 | $350 | $575 | $725 |
+| [Nevada](https://llcformation.cc/states/nevada?utm_source=github&utm_medium=dataset) | $225 | $350 | $575 | $875 |
 | [California](https://llcformation.cc/states/california?utm_source=github&utm_medium=dataset) | $90 | $810 | $900 | $925 |
 
 These are the state's own fees only. A founder abroad also pays a registered agent in the state every year, and a foreign-owned single-member LLC generally files Form 5472 with a pro forma Form 1120 for any tax year with a reportable related-party transaction (including formation payments, contributions or distributions). [The calculator](https://llcformation.cc/?utm_source=github&utm_medium=dataset) adds them up for any state.

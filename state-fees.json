@@ -1698,10 +1698,10 @@
           "owed_only_if": null
         },
         "report": {
-          "usd": null,
-          "what": "Biennial Report (corporation): standard fee not found on an official page read",
-          "quote": null,
-          "source_url": null,
+          "usd": 26,
+          "what": "Biennial occupation tax report, corporation with paid-up capital of $10,000 or less (the tax rises with paid-up capital, $40 up to $20,000 and so on)",
+          "quote": "When the paid-up capital stock of a corporation does not exceed ten thousand dollars, an occupation tax of twenty-six dollars",
+          "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-303",
           "owed_only_if": null,
           "frequency": "biennial"
         },
@@ -1711,8 +1711,8 @@
         "publication_quote": "Notice of incorporation, amendment, merger, or share exchange of a domestic corporation shall be published for three successive weeks in some legal newspaper of general circulation in the county where the corporation's principal office, or, if none in this state, its registered office, is located.",
         "publication_source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-2,229",
         "formation_total_usd": 125,
-        "yearly_usd": null,
-        "state_year_one_usd": null,
+        "yearly_usd": 13,
+        "state_year_one_usd": 138,
         "every_fee_confirmed": false
       }
     },

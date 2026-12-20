@@ -643,18 +643,19 @@
         },
         "initial_filing": null,
         "report": {
-          "usd": null,
-          "what": "Annual report fee for a corporation",
-          "quote": null,
-          "source_url": null,
-          "owed_only_if": null
+          "usd": 150,
+          "what": "Profit corporation Annual Report with the supplemental corporate fee ($61.25 plus $88.75, sections 607.0122 and 607.193)",
+          "quote": "Profit Annual Report (& Supplemental Fee) $ 150.00",
+          "source_url": "https://dos.fl.gov/sunbiz/forms/fees/corporate-fees/",
+          "owed_only_if": null,
+          "frequency": "annual"
         },
         "minimum_tax": null,
         "publication_required": false,
         "formation_total_usd": 35,
-        "yearly_usd": null,
-        "state_year_one_usd": null,
-        "every_fee_confirmed": false
+        "yearly_usd": 150,
+        "state_year_one_usd": 185,
+        "every_fee_confirmed": true
       }
     },
     {
@@ -1343,17 +1344,17 @@
           "frequency": "annual"
         },
         "minimum_tax": {
-          "usd": null,
-          "what": "Minimum corporate excise owed to the Massachusetts Department of Revenue, not read yet",
-          "quote": null,
-          "source_url": null,
+          "usd": 456,
+          "what": "Minimum corporate excise, owed to the Department of Revenue each year whatever the income (a corporation with income pays its income and non-income measures when they are larger)",
+          "quote": "a corporation subject to Massachusetts tax owes both an income measure tax and a non-income measure tax or a minimum corporate excise of $456.",
+          "source_url": "https://www.sec.state.ma.us/divisions/corporations/important-tax-info.htm",
           "owed_only_if": null
         },
         "publication_required": false,
         "formation_total_usd": 265,
-        "yearly_usd": 110,
-        "state_year_one_usd": 375,
-        "every_fee_confirmed": false
+        "yearly_usd": 566,
+        "state_year_one_usd": 831,
+        "every_fee_confirmed": true
       }
     },
     {
@@ -1389,27 +1390,27 @@
       "c_corp": {
         "before_filing": null,
         "formation": {
-          "usd": null,
-          "what": "Articles of Incorporation, domestic profit corporation (fee not verified from the official page)",
-          "quote": null,
-          "source_url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf",
+          "usd": 60,
+          "what": "Articles of Incorporation, for-profit corporation (form 500): $10 filing fee plus the $50 organization fee for up to 60,000 authorized shares",
+          "quote": "Non-Refundable Fee: $10.00 ... 1-60,000: $50.00",
+          "source_url": "https://www.michigan.gov/lara/bureau-list/cscl/corps/filing-fees/domestic-profit-professional",
           "owed_only_if": null
         },
         "initial_filing": null,
         "report": {
-          "usd": null,
-          "what": "Annual report, domestic profit corporation (fee not verified from the official page)",
-          "quote": null,
+          "usd": 25,
+          "what": "Annual report, profit corporation, filed on time (later filings cost $35 to $75)",
+          "quote": "2500 Profit and Professional Service Corporations If annual report is received: On time 25.00",
           "source_url": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/Folder6/Filing_Fees.pdf",
           "owed_only_if": null,
           "frequency": "annual"
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": null,
-        "yearly_usd": null,
-        "state_year_one_usd": null,
-        "every_fee_confirmed": false
+        "formation_total_usd": 60,
+        "yearly_usd": 25,
+        "state_year_one_usd": 85,
+        "every_fee_confirmed": true
       }
     },
     {
@@ -1829,33 +1830,27 @@
       "c_corp": {
         "before_filing": null,
         "formation": {
-          "usd": null,
-          "what": "Articles of Incorporation, domestic for-profit corporation",
-          "quote": null,
-          "source_url": null,
+          "usd": 100,
+          "what": "Articles of Incorporation (Form 11), corporation or benefit corporation",
+          "quote": "Form 11 Articles of Incorporation $100",
+          "source_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/domestic-and-foreign-corporation",
           "owed_only_if": null
         },
         "initial_filing": null,
         "report": {
-          "usd": null,
-          "what": "Corporation annual or biennial report (not read)",
-          "quote": null,
-          "source_url": null,
+          "usd": 100,
+          "what": "Annual Report, filed online with QuickStart ($50 more if late)",
+          "quote": "Report Fee $100",
+          "source_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/domestic-and-foreign-corporation",
           "owed_only_if": null,
           "frequency": "annual"
         },
-        "minimum_tax": {
-          "usd": null,
-          "what": "New Hampshire minimum corporate tax, if any (not read)",
-          "quote": null,
-          "source_url": null,
-          "owed_only_if": null
-        },
+        "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": null,
-        "yearly_usd": null,
-        "state_year_one_usd": null,
-        "every_fee_confirmed": false
+        "formation_total_usd": 100,
+        "yearly_usd": 100,
+        "state_year_one_usd": 200,
+        "every_fee_confirmed": true
       }
     },
     {
@@ -1907,17 +1902,17 @@
           "frequency": "annual"
         },
         "minimum_tax": {
-          "usd": null,
-          "what": "New Jersey corporation business tax minimum, not read",
-          "quote": null,
-          "source_url": null,
+          "usd": 500,
+          "what": "Minimum Corporation Business Tax, C corporation with New Jersey gross receipts under $100,000 (it rises with receipts to $2,000)",
+          "quote": "The minimum tax is assessed based on New Jersey Gross Receipts: Gross Receipts: Tax: Less than $100,000 $500",
+          "source_url": "https://www.nj.gov/treasury/taxation/corp_over.shtml",
           "owed_only_if": null
         },
         "publication_required": false,
         "formation_total_usd": 100,
-        "yearly_usd": 75,
-        "state_year_one_usd": 175,
-        "every_fee_confirmed": false
+        "yearly_usd": 575,
+        "state_year_one_usd": 675,
+        "every_fee_confirmed": true
       }
     },
     {
@@ -2024,33 +2019,33 @@
       "c_corp": {
         "before_filing": null,
         "formation": {
-          "usd": null,
-          "what": "Articles of Incorporation, domestic for-profit corporation",
-          "quote": null,
-          "source_url": null,
+          "usd": 125,
+          "what": "Certificate of Incorporation, business corporation",
+          "quote": "Incorporation (all corporations) $125",
+          "source_url": "https://dos.ny.gov/fee-schedules",
           "owed_only_if": null
         },
         "initial_filing": null,
         "report": {
-          "usd": null,
-          "what": "Corporation annual or biennial report (not read)",
-          "quote": null,
-          "source_url": null,
+          "usd": 9,
+          "what": "Biennial Statement",
+          "quote": "Biennial Statement/Biennial Statement Amendment $9",
+          "source_url": "https://dos.ny.gov/fee-schedules",
           "owed_only_if": null,
-          "frequency": "annual"
+          "frequency": "biennial"
         },
         "minimum_tax": {
-          "usd": null,
-          "what": "New York minimum corporate tax, if any (not read)",
-          "quote": null,
-          "source_url": null,
+          "usd": 25,
+          "what": "Fixed dollar minimum franchise tax, the lowest amount, for a corporation with small New York receipts (it rises with receipts, up to $200,000)",
+          "quote": "The fixed dollar minimum tax ranges from $25 to $200,000 depending on the taxpayer’s New York receipts for the taxable year.",
+          "source_url": "https://www.tax.ny.gov/data/stats/ter/fiscal-year27/corporate-franchise-tax.htm",
           "owed_only_if": null
         },
         "publication_required": false,
-        "formation_total_usd": null,
-        "yearly_usd": null,
-        "state_year_one_usd": null,
-        "every_fee_confirmed": false
+        "formation_total_usd": 125,
+        "yearly_usd": 29.5,
+        "state_year_one_usd": 154.5,
+        "every_fee_confirmed": true
       }
     },
     {
@@ -2102,17 +2097,17 @@
           "frequency": "annual"
         },
         "minimum_tax": {
-          "usd": null,
-          "what": "North Carolina corporate franchise tax (Department of Revenue), not read",
-          "quote": null,
-          "source_url": null,
+          "usd": 200,
+          "what": "Minimum franchise tax, owed each year with the corporate return (the tax is $1.50 per $1,000 of net worth, at most $500 on the first $1,000,000; a new corporation with little net worth pays the $200 minimum)",
+          "quote": "the franchise tax rate is $1.50 per $1,000 of the corporation's tax base, with a maximum of $500 for the first $1,000,000 of its tax base and is applied as set forth in the law. The minimum franchise tax is $200.",
+          "source_url": "https://www.ncdor.gov/taxes-forms/corporate-income-franchise-tax/corporate-income-and-franchise-tax-rates",
           "owed_only_if": null
         },
         "publication_required": false,
         "formation_total_usd": 125,
-        "yearly_usd": 25,
-        "state_year_one_usd": 150,
-        "every_fee_confirmed": false
+        "yearly_usd": 225,
+        "state_year_one_usd": 350,
+        "every_fee_confirmed": true
       }
     },
     {
@@ -2219,18 +2214,12 @@
           "owed_only_if": null,
           "frequency": "none"
         },
-        "minimum_tax": {
-          "usd": null,
-          "what": "Ohio minimum corporate tax, if any (not read)",
-          "quote": null,
-          "source_url": null,
-          "owed_only_if": null
-        },
+        "minimum_tax": null,
         "publication_required": false,
         "formation_total_usd": 99,
         "yearly_usd": 0,
         "state_year_one_usd": 99,
-        "every_fee_confirmed": false
+        "every_fee_confirmed": true
       }
     },
     {
@@ -2519,19 +2508,19 @@
           "owed_only_if": null
         },
         "report": {
-          "usd": null,
-          "what": "Annual report, corporation (fee paid to the Department of Revenue under Title 12, Chapter 19)",
-          "quote": "Annual report-As provided in Section 12-19-20\n | Fee Paidto theDepartmentof Revenue",
-          "source_url": "https://www.scstatehouse.gov/code/t33c001",
+          "usd": 25,
+          "what": "Annual report to the Department of Revenue with its annual license fee: $15 plus $1 for each $1,000 of capital stock and paid-in surplus, at least $25",
+          "quote": "In no case may the license fee provided by this section be less than twenty-five dollars.",
+          "source_url": "https://www.scstatehouse.gov/code/t12c020",
           "owed_only_if": null,
           "frequency": "annual"
         },
         "minimum_tax": null,
         "publication_required": false,
         "formation_total_usd": 125,
-        "yearly_usd": null,
-        "state_year_one_usd": null,
-        "every_fee_confirmed": false
+        "yearly_usd": 25,
+        "state_year_one_usd": 150,
+        "every_fee_confirmed": true
       }
     },
     {

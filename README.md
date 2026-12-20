@@ -59,7 +59,7 @@ The state's year one is its filing fee, any filing due right after it, and one y
 | State | LLC to file | LLC each year | LLC year one | C-corp year one |
 |---|---|---|---|---|
 | [Wyoming](https://llcformation.cc/states/wyoming?utm_source=github&utm_medium=dataset) | $100 | $60 | $160 | $160 |
-| [Florida](https://llcformation.cc/states/florida?utm_source=github&utm_medium=dataset) | $125 | $138.75 | $263.75 | not confirmed |
+| [Florida](https://llcformation.cc/states/florida?utm_source=github&utm_medium=dataset) | $125 | $138.75 | $263.75 | $185 |
 | [Texas](https://llcformation.cc/states/texas?utm_source=github&utm_medium=dataset) | $300 | $0 | $300 | $300 |
 | [Delaware](https://llcformation.cc/states/delaware?utm_source=github&utm_medium=dataset) | $110 | $400 | $510 | $334 |
 | [Nevada](https://llcformation.cc/states/nevada?utm_source=github&utm_medium=dataset) | $225 | $350 | $575 | $875 |

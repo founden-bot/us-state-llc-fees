@@ -48,9 +48,9 @@ The state's year one is its filing fee, any filing due right after it, and one y
 | [Missouri](https://llcformation.cc/states/missouri?utm_source=github&utm_medium=dataset) | $50 | $0 | $50 |
 | [New Mexico](https://llcformation.cc/states/new-mexico?utm_source=github&utm_medium=dataset) | $50 | $0 | $50 |
 | [Kentucky](https://llcformation.cc/states/kentucky?utm_source=github&utm_medium=dataset) | $40 | $15 | $55 |
+| [Montana](https://llcformation.cc/states/montana?utm_source=github&utm_medium=dataset) | $35 | $20 | $55 |
 | [Hawaii](https://llcformation.cc/states/hawaii?utm_source=github&utm_medium=dataset) | $50 | $12.50 | $62.50 |
 | [Iowa](https://llcformation.cc/states/iowa?utm_source=github&utm_medium=dataset) | $50 | $15 | $65 |
-| [Montana](https://llcformation.cc/states/montana?utm_source=github&utm_medium=dataset) | $35 | $35 | $70 |
 | [Colorado](https://llcformation.cc/states/colorado?utm_source=github&utm_medium=dataset) | $50 | $25 | $75 |
 | [Michigan](https://llcformation.cc/states/michigan?utm_source=github&utm_medium=dataset) | $50 | $25 | $75 |
 

@@ -70,7 +70,7 @@ select { width:100%; padding:10px; border:1px solid var(--border); border-radius
   </section>
 </main>
 <script>
-const S = [["NM", "New Mexico", 50, 0, 50], ["MT", "Montana", 35, 35, 210], ["TX", "Texas", 300, 0, 300], ["WY", "Wyoming", 100, 60, 400], ["FL", "Florida", 125, 138.75, 818.75], ["NV", "Nevada", 225, 350, 1975], ["DE", "Delaware", 110, 400, 2110], ["CA", "California", 90, 810, 4140]];
+const S = [["NM", "New Mexico", 50, 0, 50], ["MT", "Montana", 35, 20, 135], ["TX", "Texas", 300, 0, 300], ["WY", "Wyoming", 100, 60, 400], ["FL", "Florida", 125, 138.75, 818.75], ["NV", "Nevada", 225, 350, 1975], ["DE", "Delaware", 110, 400, 2110], ["CA", "California", 90, 810, 4140]];
 const st = document.getElementById("st"), ra = document.getElementById("ra");
 const fmt = n => Number.isInteger(n) ? "$" + n.toLocaleString("en-US") : "$" + n.toLocaleString("en-US", {minimumFractionDigits:2, maximumFractionDigits:2});
 S.forEach(x => { const o = document.createElement("option"); o.value = x[0]; o.textContent = x[1] + " (" + fmt(x[4]) + " / 5yr)"; if (x[0]==="WY") o.selected=true; st.appendChild(o); });

@@ -1327,17 +1327,17 @@
       "c_corp": {
         "before_filing": null,
         "formation": {
-          "usd": 275,
-          "what": "Articles of Organization, business corporation (M.G.L. c. 156D), filed by mail: minimum for up to 275,000 shares",
-          "quote": "Articles of Organization MGL Ch 156D $275.00 min. for up to 275,000 shares",
+          "usd": 265,
+          "what": "Articles of Organization, business corporation (M.G.L. c. 156D), filed electronically: $250 plus the $15 expedite fee every electronic filing carries, for up to 275,000 shares ($275 minimum by mail)",
+          "quote": "$250.00 plus $15.00 expedite fee with limit of 275,000 shares.",
           "source_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
           "owed_only_if": null
         },
         "initial_filing": null,
         "report": {
-          "usd": 125,
-          "what": "Annual Report for domestic and foreign corporations, filed by mail ($150 if late)",
-          "quote": "Annual Report for Domestic and Foreign Corporations $125.00, $150.00 if late.",
+          "usd": 110,
+          "what": "Annual Report for domestic and foreign corporations, filed electronically: $100 plus the $10 expedite fee ($125 by mail; $135 electronically if late)",
+          "quote": "$100.00 plus $10.00 expedite fee; $125.00 plus $10.00 expedite fee if late.",
           "source_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
           "owed_only_if": null,
           "frequency": "annual"
@@ -1350,9 +1350,9 @@
           "owed_only_if": null
         },
         "publication_required": false,
-        "formation_total_usd": 275,
-        "yearly_usd": 125,
-        "state_year_one_usd": 400,
+        "formation_total_usd": 265,
+        "yearly_usd": 110,
+        "state_year_one_usd": 375,
         "every_fee_confirmed": false
       }
     },
@@ -1602,9 +1602,9 @@
         },
         "initial_filing": null,
         "report": {
-          "usd": 35,
-          "what": "Annual report filed after April 15 (the standard fee; waived before April 15)",
-          "quote": "Annual report after April 15th  ............................................................................. $35.00",
+          "usd": 20,
+          "what": "Annual report filed by April 15 ($35 after April 15; the Secretary of State has waived the fee for reports filed January 1 to April 15 in recent years)",
+          "quote": "Annual report prior to April 15th ................................................................... $20.00",
           "source_url": "https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf",
           "owed_only_if": null,
           "frequency": "annual"
@@ -1612,8 +1612,8 @@
         "minimum_tax": null,
         "publication_required": false,
         "formation_total_usd": 35,
-        "yearly_usd": 35,
-        "state_year_one_usd": 70,
+        "yearly_usd": 20,
+        "state_year_one_usd": 55,
         "every_fee_confirmed": true
       },
       "c_corp": {
@@ -1627,9 +1627,9 @@
         },
         "initial_filing": null,
         "report": {
-          "usd": 35,
-          "what": "Annual report filed after April 15 (waived before April 15)",
-          "quote": "Annual report after April 15th ......................................................................................... $35.00",
+          "usd": 20,
+          "what": "Annual report filed by April 15 ($35 after April 15; the Secretary of State has waived the fee for reports filed January 1 to April 15 in recent years)",
+          "quote": "Annual report prior to April 15th ................................................................... $20.00",
           "source_url": "https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf",
           "owed_only_if": null,
           "frequency": "annual"
@@ -1637,8 +1637,8 @@
         "minimum_tax": null,
         "publication_required": false,
         "formation_total_usd": 35,
-        "yearly_usd": 35,
-        "state_year_one_usd": 70,
+        "yearly_usd": 20,
+        "state_year_one_usd": 55,
         "every_fee_confirmed": true
       }
     },

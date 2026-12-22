@@ -515,7 +515,7 @@
         "report": {
           "usd": 50,
           "what": "Annual report fee, non-exempt domestic corporation, due March 1 with the franchise tax",
-          "quote": "Non-Exempt Domestic Corporations – $50.00.",
+          "quote": "Non-Exempt Domestic Corporations \u2013 $50.00.",
           "source_url": "https://corp.delaware.gov/paytaxes/",
           "owed_only_if": null,
           "frequency": "annual"
@@ -791,7 +791,7 @@
         "report": {
           "usd": 0,
           "what": "Annual report, limited liability company: no fee (Idaho Code 30-21-214)",
-          "quote": "(7)  Annual report\n.............................................. No fee",
+          "quote": "(7)\u00a0\u00a0Annual report\n..............................................\u00a0No fee",
           "source_url": "https://legislature.idaho.gov/statutesrules/idstat/title30/t30ch21/sect30-21-214/",
           "owed_only_if": null,
           "frequency": "annual"
@@ -816,7 +816,7 @@
         "report": {
           "usd": 0,
           "what": "Annual report, business corporation: no fee (Idaho Code 30-21-214)",
-          "quote": "(7)  Annual report\n.............................................. No fee",
+          "quote": "(7)\u00a0\u00a0Annual report\n..............................................\u00a0No fee",
           "source_url": "https://legislature.idaho.gov/statutesrules/idstat/title30/t30ch21/sect30-21-214/",
           "owed_only_if": null,
           "frequency": "annual"
@@ -1448,7 +1448,7 @@
         "formation": {
           "usd": 155,
           "what": "Articles of Incorporation, domestic business corporation (Chapter 302A), filed in person or online; $135 if filed by mail",
-          "quote": "Articles of Incorporation – Original Filing $135.00 $155.00",
+          "quote": "Articles of Incorporation \u2013 Original Filing $135.00 $155.00",
           "source_url": "https://www.sos.mn.gov/media/1687/businessentityfees.pdf",
           "owed_only_if": null
         },
@@ -1479,7 +1479,7 @@
         "formation": {
           "usd": 50,
           "what": "MS LLC Certificate of Formation (one fee on the schedule; online filing not separately priced)",
-          "quote": "F0100   MS LLC Certificate of Formation  $50",
+          "quote": "F0100\u00a0\u00a0\u00a0MS\u00a0LLC\u00a0Certificate\u00a0of\u00a0Formation\u00a0 $50",
           "source_url": "https://www.sos.ms.gov/content/documents/Business/FeeSchedule.pdf",
           "owed_only_if": null
         },
@@ -1487,7 +1487,7 @@
         "report": {
           "usd": 0,
           "what": "MS LLC Annual Report (no fee)",
-          "quote": "F0108    MS LLC Annual Report  $0",
+          "quote": "F0108\u00a0\u00a0\u00a0\u00a0MS\u00a0LLC\u00a0Annual\u00a0Report\u00a0 $0",
           "source_url": "https://www.sos.ms.gov/content/documents/Business/FeeSchedule.pdf",
           "owed_only_if": null,
           "frequency": "annual"
@@ -1504,7 +1504,7 @@
         "formation": {
           "usd": 50,
           "what": "Articles of Incorporation, domestic for-profit corporation",
-          "quote": "F0001   Articles of Incorporation  $50",
+          "quote": "F0001\u00a0\u00a0\u00a0Articles\u00a0of\u00a0Incorporation\u00a0 $50",
           "source_url": "https://www.sos.ms.gov/content/documents/Business/FeeSchedule.pdf",
           "owed_only_if": null
         },
@@ -1512,7 +1512,7 @@
         "report": {
           "usd": 25,
           "what": "Annual Report, domestic business corporation",
-          "quote": "F0008    Annual Report  $25",
+          "quote": "F0008\u00a0\u00a0\u00a0\u00a0Annual\u00a0Report\u00a0 $25",
           "source_url": "https://www.sos.ms.gov/content/documents/Business/FeeSchedule.pdf",
           "owed_only_if": null,
           "frequency": "annual"
@@ -1520,7 +1520,7 @@
         "minimum_tax": {
           "usd": 25,
           "what": "Franchise tax, minimum yearly (2026 rate $0.50 per $1,000 of capital over $100,000; $25 minimum)",
-          "quote": "The minimum franchise tax due is $25.00​.",
+          "quote": "The minimum franchise tax due is\u00a0$25.00\u200b.",
           "source_url": "https://www.dor.ms.gov/business/corporate-income-and-franchise-tax-faqs",
           "owed_only_if": null
         },
@@ -1924,7 +1924,7 @@
         "before_filing": null,
         "formation": {
           "usd": 50,
-          "what": "Articles of Organization, domestic LLC (NMSA 1978 § 53-19-63(A))",
+          "what": "Articles of Organization, domestic LLC (NMSA 1978 \u00a7 53-19-63(A))",
           "quote": "A.  for filing the original articles of organization and issuing a certificate of organization, fifty dollars ($50.00);",
           "source_url": "https://nmonesource.com/nmos/nmsa/en/item/4400/index.do#!b/53-19-63",
           "owed_only_if": null
@@ -1932,7 +1932,7 @@
         "initial_filing": null,
         "report": {
           "usd": 0,
-          "what": "New Mexico has no annual or biennial report for an LLC: NMSA 1978 § 53-19-63 lists every statutory filing fee under the Limited Liability Company Act and imposes no periodic report",
+          "what": "New Mexico has no annual or biennial report for an LLC: NMSA 1978 \u00a7 53-19-63 lists every statutory filing fee under the Limited Liability Company Act and imposes no periodic report",
           "quote": "The secretary of state shall charge and collect: A.  for filing the original articles of organization and issuing a certificate of organization, fifty dollars ($50.00);",
           "source_url": "https://nmonesource.com/nmos/nmsa/en/item/4400/index.do#!b/53-19-63",
           "owed_only_if": null,
@@ -2037,7 +2037,7 @@
         "minimum_tax": {
           "usd": 25,
           "what": "Fixed dollar minimum franchise tax, the lowest amount, for a corporation with small New York receipts (it rises with receipts, up to $200,000)",
-          "quote": "The fixed dollar minimum tax ranges from $25 to $200,000 depending on the taxpayer’s New York receipts for the taxable year.",
+          "quote": "The fixed dollar minimum tax ranges from $25 to $200,000 depending on the taxpayer\u2019s New York receipts for the taxable year.",
           "source_url": "https://www.tax.ny.gov/data/stats/ter/fiscal-year27/corporate-franchise-tax.htm",
           "owed_only_if": null
         },
@@ -2184,7 +2184,7 @@
         "report": {
           "usd": 0,
           "what": "Ohio has no annual or biennial report for an LLC: every Secretary of State fee for an LLC in Ohio's official list of the agency's fees is one time or as needed (the only biennial reports are for LLPs and professional associations)",
-          "quote": "Limited liability companies – filing and recording articles of organization 111.16(F) $99.00 No One time",
+          "quote": "Limited liability companies \u2013 filing and recording articles of organization 111.16(F) $99.00 No One time",
           "source_url": "https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/2025-state-agency-fees-sos.pdf",
           "owed_only_if": null,
           "frequency": "none"
@@ -2209,7 +2209,7 @@
         "report": {
           "usd": 0,
           "what": "Ohio has no annual or biennial report for a for-profit corporation: every Secretary of State fee for a domestic corporation in Ohio's official list of the agency's fees is one time or as needed",
-          "quote": "Domestic corporations – initial articles of incorporation, including designation of agent, for corporations not authorized to issue shares of capital stock 111.16(A)(1) $99.00 No One time",
+          "quote": "Domestic corporations \u2013 initial articles of incorporation, including designation of agent, for corporations not authorized to issue shares of capital stock 111.16(A)(1) $99.00 No One time",
           "source_url": "https://www.lsc.ohio.gov/assets/organizations/legislative-service-commission/files/2025-state-agency-fees-sos.pdf",
           "owed_only_if": null,
           "frequency": "none"
@@ -2769,7 +2769,7 @@
         "formation": {
           "usd": 155,
           "what": "Articles of Organization, domestic LLC (online filing has no extra fee)",
-          "quote": "Articles of Organization\n | 11 V.S.A. § 4023\n | $155.00",
+          "quote": "Articles of Organization\n | 11 V.S.A. \u00a7 4023\n | $155.00",
           "source_url": "https://sos.vermont.gov/business-services/fees-statutes",
           "owed_only_if": null
         },
@@ -2777,7 +2777,7 @@
         "report": {
           "usd": 45,
           "what": "Annual Report (domestic LLC)",
-          "quote": "Annual Report\n | 11 V.S.A. § 4033\n | $45.00",
+          "quote": "Annual Report\n | 11 V.S.A. \u00a7 4033\n | $45.00",
           "source_url": "https://sos.vermont.gov/business-services/fees-statutes",
           "owed_only_if": null,
           "frequency": "annual"
@@ -2793,16 +2793,16 @@
         "before_filing": null,
         "formation": {
           "usd": 155,
-          "what": "Articles of Incorporation, domestic profit corporation (11A V.S.A. § 2.02)",
-          "quote": "Articles of Incorporation\n | 11A V.S.A. § 2.02\n | $155.00",
+          "what": "Articles of Incorporation, domestic profit corporation (11A V.S.A. \u00a7 2.02)",
+          "quote": "Articles of Incorporation\n | 11A V.S.A. \u00a7 2.02\n | $155.00",
           "source_url": "https://sos.vermont.gov/business-services/fees-statutes",
           "owed_only_if": null
         },
         "initial_filing": null,
         "report": {
           "usd": 60,
-          "what": "Annual Report, domestic profit corporation (11A V.S.A. § 16.22)",
-          "quote": "Annual Report\n | 11A V.S.A. § 16.22\n | $60.00",
+          "what": "Annual Report, domestic profit corporation (11A V.S.A. \u00a7 16.22)",
+          "quote": "Annual Report\n | 11A V.S.A. \u00a7 16.22\n | $60.00",
           "source_url": "https://sos.vermont.gov/business-services/fees-statutes",
           "owed_only_if": null,
           "frequency": "annual"
@@ -2824,7 +2824,7 @@
         "before_filing": null,
         "formation": {
           "usd": 100,
-          "what": "Articles of organization, domestic LLC (Code § 13.1-1005; the SCC's online filing is not separately priced on the statute)",
+          "what": "Articles of organization, domestic LLC (Code \u00a7 13.1-1005; the SCC's online filing is not separately priced on the statute)",
           "quote": "For filing any one of the following, the fee shall be $100:",
           "source_url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter12/",
           "owed_only_if": null
@@ -2840,7 +2840,7 @@
         },
         "minimum_tax": {
           "usd": 50,
-          "what": "Annual registration fee, every domestic LLC (Code § 13.1-1062)",
+          "what": "Annual registration fee, every domestic LLC (Code \u00a7 13.1-1062)",
           "quote": "an annual registration fee of $50,",
           "source_url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter12/article11/",
           "owed_only_if": null
@@ -2855,7 +2855,7 @@
         "before_filing": null,
         "formation": {
           "usd": 75,
-          "what": "Articles of incorporation: $25 filing fee (§ 13.1-616, quoted in notes) plus the charter fee, minimum $50 for up to 25,000 authorized shares (§ 13.1-615.1)",
+          "what": "Articles of incorporation: $25 filing fee (\u00a7 13.1-616, quoted in notes) plus the charter fee, minimum $50 for up to 25,000 authorized shares (\u00a7 13.1-615.1)",
           "quote": "$50 for each 25,000 shares or fraction thereof",
           "source_url": "https://law.lis.virginia.gov/vacodefull/title13.1/chapter9/article2/",
           "owed_only_if": null
@@ -2863,7 +2863,7 @@
         "initial_filing": null,
         "report": {
           "usd": 0,
-          "what": "Annual report (Code § 13.1-775; no fee stated in that section)",
+          "what": "Annual report (Code \u00a7 13.1-775; no fee stated in that section)",
           "quote": "the annual report of a domestic or foreign corporation shall be filed with the Commission on or before the last day of the twelfth month next succeeding the month in which it was incorporated or authorized to transact business in the Commonwealth",
           "source_url": "https://law.lis.virginia.gov/vacode/title13.1/chapter9/section13.1-775/",
           "owed_only_if": null,
@@ -2871,7 +2871,7 @@
         },
         "minimum_tax": {
           "usd": 50,
-          "what": "Annual registration fee, corporations with 5,000 or fewer authorized shares (Code § 13.1-775.1)",
+          "what": "Annual registration fee, corporations with 5,000 or fewer authorized shares (Code \u00a7 13.1-775.1)",
           "quote": "Any such corporation whose number of authorized shares is 5,000 or less shall pay an annual registration fee of $50.",
           "source_url": "https://law.lis.virginia.gov/vacode/title13.1/chapter9/section13.1-775.1/",
           "owed_only_if": null
@@ -2900,7 +2900,7 @@
         "initial_filing": {
           "usd": 0,
           "what": "Initial Report (principal office and governors), free when filed with the formation document; $10 for an Initial Report filed later within 120 days",
-          "quote": "The initial report can be filed with the origination document for free or it can be submitted at any point within the first 120 days of existence for an additional fee.",
+          "quote": "The initial report can be filed with\u00a0the origination document for free or it can be submitted at any point within the first 120 days of existence for an additional fee.",
           "source_url": "https://www.sos.wa.gov/corporations-charities/business-entities/limited-liability-company-llc-professional-llc-pllc-filing-resource-page",
           "owed_only_if": null
         },
@@ -3011,7 +3011,7 @@
         "formation": {
           "usd": 130,
           "what": "Articles of Organization, domestic LLC, filed online (the paper filing is $170)",
-          "quote": "| ​$130.00",
+          "quote": "| \u200b$130.00",
           "source_url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Fees.aspx",
           "owed_only_if": null
         },
@@ -3036,7 +3036,7 @@
         "formation": {
           "usd": 100,
           "what": "Articles of Incorporation, domestic business corporation, online (paper is also $100 on this table)",
-          "quote": "| ​$100.00",
+          "quote": "| \u200b$100.00",
           "source_url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Fees.aspx",
           "owed_only_if": null
         },
@@ -3044,7 +3044,7 @@
         "report": {
           "usd": 25,
           "what": "Annual report, domestic business corporation (online; $40 on paper)",
-          "quote": "Annual Report via Online Filing\n | ​$25.00",
+          "quote": "Annual Report via Online Filing\n | \u200b$25.00",
           "source_url": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Fees.aspx",
           "owed_only_if": null,
           "frequency": "annual"

@@ -652,9 +652,9 @@
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 35,
+        "formation_total_usd": 70,
         "yearly_usd": 150,
-        "state_year_one_usd": 185,
+        "state_year_one_usd": 220,
         "every_fee_confirmed": true
       }
     },
@@ -1971,10 +1971,10 @@
           "owed_only_if": null
         },
         "publication_required": false,
-        "formation_total_usd": null,
-        "yearly_usd": null,
-        "state_year_one_usd": null,
-        "every_fee_confirmed": false
+        "formation_total_usd": 125,
+        "yearly_usd": 62.5,
+        "state_year_one_usd": 187.5,
+        "every_fee_confirmed": true
       }
     },
     {
@@ -2517,9 +2517,9 @@
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 125,
+        "formation_total_usd": 135,
         "yearly_usd": 25,
-        "state_year_one_usd": 150,
+        "state_year_one_usd": 160,
         "every_fee_confirmed": true
       }
     },

@@ -1,21 +1,59 @@
-%PDF-1.4
+%PDF-1.3
+%‚„œ”
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [9 0 R] /Count 1 >>
+<<
+/Type /Pages
+/Kids [ 3 0 R ]
+/Count 1
+>>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 4 0 R
+/F2 5 0 R
+/F3 6 0 R
+>>
+>>
+/Contents 10 0 R
+/Annots [ 8 0 R 9 0 R ]
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+>>
 endobj
 6 0 obj
-<< /Length 5271 >>
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Courier
+>>
+endobj
+7 0 obj
+<<
+/Length 5271
+>>
 stream
 0.059 0.361 0.333 rg 0 712 612 80 re f
 0.769 0.478 0.102 rg 0 708 612 4 re f
@@ -96,29 +134,123 @@ stream
 0.35 0.41 0.40 rg BT /F1 8 Tf 50 49 Td (License: CC BY 4.0. Independent fee research, not a law firm, CPA, or registered agent. Verify directly before filing.) Tj ET
 endstream
 endobj
-7 0 obj
-<< /Type /Annot /Subtype /Link /Rect [40 578 572 604] /Border [0 0 0] /A << /S /URI /URI (https://llcformation.cc/states/wyoming?utm_source=github-pages&utm_campaign=jan1-2027) >> >>
-endobj
 8 0 obj
-<< /Type /Annot /Subtype /Link /Rect [40 42 572 78] /Border [0 0 0] /A << /S /URI /URI (https://llcformation.cc/open-dataset?utm_source=github-pages&utm_campaign=jan1-2027) >> >>
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 40 578 572 604 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/URI (https\072\057\057llcformation\056cc\057states\057wyoming\077utm\137source\075github\055pages\046utm\137campaign\075jan1\0552027)
+>>
+>>
 endobj
 9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R] >>
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 40 42 572 78 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/URI (https\072\057\057llcformation\056cc\057open\055dataset\077utm\137source\075github\055pages\046utm\137campaign\075jan1\0552027)
+>>
+>>
+endobj
+10 0 obj
+<<
+/Length 4803
+>>
+stream
+0.059 0.361 0.333 rg 0 712 612 80 re f
+0.769 0.478 0.102 rg 0 708 612 4 re f
+1 1 1 rg 40 738 26 26 re f
+0.059 0.361 0.333 rg 47 744 5 14 re f 47 744 13 5 re f
+1 1 1 rg BT /F2 15 Tf 76 749 Td (LLCformation.cc) Tj ET
+0.85 0.93 0.92 rg BT /F1 9 Tf 76 734 Td (Primary-Source 2027 US LLC & C-Corp Fee Benchmark  |  CC BY 4.0 Open Data) Tj ET
+0.85 0.93 0.92 rg BT /F3 8.5 Tf 452 749 Td (Verified Dec 2026) Tj ET
+0.067 0.102 0.098 rg BT /F2 17 Tf 40 682 Td (Wyoming LLC Cost & Formation Benchmark \(2027\): $100) Tj ET
+0.067 0.102 0.098 rg BT /F2 17 Tf 40 660 Td (Filing + $60/yr) Tj ET
+0.24 0.31 0.30 rg BT /F1 10.5 Tf 40 636 Td (Primary-source 2027 Wyoming Secretary of State fees, 5-year service totals, non-SSN EIN) Tj ET
+0.24 0.31 0.30 rg BT /F1 10.5 Tf 40 622 Td (steps, and Form 5472 rules.) Tj ET
+0.969 0.973 0.973 rg 0.863 0.886 0.886 RG 40 578 532 26 re B
+0.059 0.361 0.333 rg BT /F2 9.5 Tf 50 587 Td (Live interactive table & calculator: https://llcformation.cc/states/wyoming) Tj ET
+0.059 0.361 0.333 rg BT /F2 12 Tf 40 558 Td (2027 Wyoming LLC Formation Services: Verified 5-Year Total Cost) Tj ET
+0.059 0.361 0.333 rg 40 534 532 20 re f
+1 1 1 rg BT /F2 9 Tf 46 540 Td (Provider) Tj ET
+1 1 1 rg BT /F2 9 Tf 206 540 Td (Year 1) Tj ET
+1 1 1 rg BT /F2 9 Tf 294 540 Td (Yearly) Tj ET
+1 1 1 rg BT /F2 9 Tf 382 540 Td (5-Yr Total) Tj ET
+1 1 1 rg BT /F2 9 Tf 478 540 Td (Non-SSN EIN) Tj ET
+0.863 0.886 0.886 RG 0.5 w 40 510 m 572 510 l S
+0.067 0.102 0.098 rg BT /F2 9 Tf 46 516 Td (Wyoming State Fees) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 206 516 Td ($100) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 294 516 Td ($60/yr) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 382 516 Td ($400) Tj ET
+0.067 0.102 0.098 rg BT /F1 9 Tf 478 516 Td (DIY / Free IRS) Tj ET
+0.863 0.886 0.886 RG 0.5 w 40 490 m 572 490 l S
+0.067 0.102 0.098 rg BT /F2 9 Tf 46 496 Td (Zenind \(Wyoming LLC\)) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 206 496 Td ($259) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 294 496 Td ($159/yr) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 382 496 Td ($895) Tj ET
+0.067 0.102 0.098 rg BT /F1 9 Tf 478 496 Td (Yes) Tj ET
+0.863 0.886 0.886 RG 0.5 w 40 470 m 572 470 l S
+0.067 0.102 0.098 rg BT /F2 9 Tf 46 476 Td (MyCompanyWorks) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 206 476 Td ($338) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 294 476 Td ($159/yr) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 382 476 Td ($974) Tj ET
+0.067 0.102 0.098 rg BT /F1 9 Tf 478 476 Td (Yes) Tj ET
+0.863 0.886 0.886 RG 0.5 w 40 450 m 572 450 l S
+0.067 0.102 0.098 rg BT /F2 9 Tf 46 456 Td (CorpNet) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 206 456 Td ($408) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 294 456 Td ($209/yr) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 382 456 Td ($1244) Tj ET
+0.067 0.102 0.098 rg BT /F1 9 Tf 478 456 Td (Yes) Tj ET
+0.863 0.886 0.886 RG 0.5 w 40 430 m 572 430 l S
+0.067 0.102 0.098 rg BT /F2 9 Tf 46 436 Td (doola \(Wyoming LLC\)) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 206 436 Td ($457) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 294 436 Td ($357/yr) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 382 436 Td ($1885) Tj ET
+0.067 0.102 0.098 rg BT /F1 9 Tf 478 436 Td (Yes) Tj ET
+0.863 0.886 0.886 RG 0.5 w 40 410 m 572 410 l S
+0.067 0.102 0.098 rg BT /F2 9 Tf 46 416 Td (Stripe Atlas \(DE LLC\)) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 206 416 Td ($900) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 294 416 Td ($500/yr) Tj ET
+0.067 0.102 0.098 rg BT /F3 9 Tf 382 416 Td ($2900) Tj ET
+0.067 0.102 0.098 rg BT /F1 9 Tf 478 416 Td (Yes) Tj ET
+0.059 0.361 0.333 rg BT /F2 12 Tf 40 380 Td (Verified 2027 Key Takeaways & Compliance Notes) Tj ET
+0.12 0.17 0.16 rg BT /F1 9.5 Tf 44 362 Td (- Wyoming charges $100 online + $60/yr \($400 over 5 years\), saving $1710 vs Delaware LLC) Tj ET
+0.12 0.17 0.16 rg BT /F1 9.5 Tf 44 349 Td (  state fees.) Tj ET
+0.12 0.17 0.16 rg BT /F1 9.5 Tf 44 332 Td (- Zenind totals $895 over 5 years in Wyoming, saving $2005 vs Stripe Atlas DE LLC) Tj ET
+0.12 0.17 0.16 rg BT /F1 9.5 Tf 44 319 Td (  \($2900\).) Tj ET
+0.12 0.17 0.16 rg BT /F1 9.5 Tf 44 302 Td (- IRS EIN is free directly via Form SS-4 fax \(+1-304-707-9471\) or phone) Tj ET
+0.12 0.17 0.16 rg BT /F1 9.5 Tf 44 289 Td (  \(+1-267-941-1099\) without an SSN or ITIN.) Tj ET
+0.12 0.17 0.16 rg BT /F1 9.5 Tf 44 272 Td (- Foreign-owned single-member disregarded LLCs generally file IRS Form 5472 + pro forma) Tj ET
+0.12 0.17 0.16 rg BT /F1 9.5 Tf 44 259 Td (  Form 1120 by April 15 \($25,000 penalty if missed\).) Tj ET
+0.969 0.973 0.973 rg 0.863 0.886 0.886 RG 40 42 532 36 re B
+0.059 0.361 0.333 rg BT /F2 9.5 Tf 50 63 Td (Compare live 2027 fees & open JSON API: https://llcformation.cc/open-dataset) Tj ET
+0.35 0.41 0.40 rg BT /F1 8 Tf 50 49 Td (License: CC BY 4.0. Independent fee research, not a law firm, CPA, or registered agent. Verify directly before filing.) Tj ET
+endstream
 endobj
 xref
-0 10
+0 11
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000185 00000 n 
-0000000260 00000 n 
-0000000328 00000 n 
-0000005651 00000 n 
-0000005849 00000 n 
-0000006043 00000 n 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000123 00000 n 
+0000000296 00000 n 
+0000000366 00000 n 
+0000000441 00000 n 
+0000000509 00000 n 
+0000005832 00000 n 
+0000006076 00000 n 
+0000006316 00000 n 
 trailer
-<< /Size 10 /Root 1 0 R >>
+<<
+/Size 11
+/Root 1 0 R
+>>
 startxref
-6211
+11172
 %%EOF

@@ -17,7 +17,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24851629.svg)](https://doi.org/10.5281/zenodo.24851629)
 
-What every US state charges to form an LLC or a C-corporation and to keep it each year, with each fee quoted word for word from the state's own page (its Secretary of State, Division of Corporations or tax department) and the day it was read. Last read: 2026-12-04 (statutory fee audit updated 2026-12-20).
+What every US state charges to form an LLC or a C-corporation and to keep it each year, with each fee quoted word for word from the state's own page (its Secretary of State, Division of Corporations or tax department) and the day it was read. Last read: 2026-12-04 (statutory fee audit updated 2026-12-23).
 
 Maintained by [LLCformation.cc](https://llcformation.cc/?utm_source=github&utm_medium=dataset), which adds these fees up with a registered agent, the EIN and Form 5472 for founders who live outside the US, state by state.
 
@@ -34,11 +34,11 @@ Download the 4-page 2027 benchmark report combining all 50 states + DC statutory
 
 - `state-fees.csv`: one row per state with the LLC and C-corp filing fee, the yearly state fees, the state's year one, whether every fee is confirmed, the day it was read and the state's page on LLCformation.cc.
 - `state-5yr-ranking.csv`: all 49 fully confirmed US jurisdictions ranked by 5-year LLC state fees and 5-year total with a registered agent, with links to each state's fee breakdown and 2027 service ranking.
-- `state-fees.json`: the same, with each fee's own words (`quote`), the official page it was read on (`source_url`), what it is for, and when it is owed only in some cases (`owed_only_if`).
+- `state-fees.json`: the same, with each fee's own words (`quote`), the official page it was read on (`source_url`), what it is for, and when it is owed only in some cases (`owed_only_if`). Where the state adds a charge to an online filing, `added` holds that charge with its own quote, and `usd` includes it.
 
 ## What "year one" means here
 
-The state's year one is its filing fee, any filing due right after it, and one year of its report and of any minimum tax owed whatever the company earns. A report due every two years counts at half. A fee owed only in some cases (income above a threshold, for example) is listed but not added. A fee no official page we could read states is `null`, and that state is never counted as complete. Not complete today: Nebraska, New York (both require local newspaper publication priced by the papers, not the state).
+The state's year one is its filing fee, any filing due right after it, and one year of its report and of any minimum tax owed whatever the company earns. Every figure is the state's price for filing online, so a charge the state itself adds to an online filing is inside it: Washington $20, Massachusetts $20 (on the yearly report too), Rhode Island $6 ($8 for a corporation, $2.50 on a report), Hawaii $1, West Virginia $1. Card and portal payment charges are not. A report due every two years counts at half. A fee owed only in some cases (income above a threshold, for example) is listed but not added. A fee no official page we could read states is `null`, and that state is never counted as complete. Not complete today: Nebraska, New York (both require local newspaper publication priced by the papers, not the state).
 
 ## The lowest state year one for an LLC
 
@@ -50,7 +50,7 @@ The state's year one is its filing fee, any filing due right after it, and one y
 | [New Mexico](https://llcformation.cc/states/new-mexico?utm_source=github&utm_medium=dataset) | $50 | $0 | $50 |
 | [Kentucky](https://llcformation.cc/states/kentucky?utm_source=github&utm_medium=dataset) | $40 | $15 | $55 |
 | [Montana](https://llcformation.cc/states/montana?utm_source=github&utm_medium=dataset) | $35 | $20 | $55 |
-| [Hawaii](https://llcformation.cc/states/hawaii?utm_source=github&utm_medium=dataset) | $50 | $12.50 | $62.50 |
+| [Hawaii](https://llcformation.cc/states/hawaii?utm_source=github&utm_medium=dataset) | $51 | $12.50 | $63.50 |
 | [Iowa](https://llcformation.cc/states/iowa?utm_source=github&utm_medium=dataset) | $50 | $15 | $65 |
 | [Colorado](https://llcformation.cc/states/colorado?utm_source=github&utm_medium=dataset) | $50 | $25 | $75 |
 | [Michigan](https://llcformation.cc/states/michigan?utm_source=github&utm_medium=dataset) | $50 | $25 | $75 |
@@ -60,7 +60,7 @@ The state's year one is its filing fee, any filing due right after it, and one y
 | State | LLC to file | LLC each year | LLC year one | C-corp year one |
 |---|---|---|---|---|
 | [Wyoming](https://llcformation.cc/states/wyoming?utm_source=github&utm_medium=dataset) | $100 | $60 | $160 | $160 |
-| [Florida](https://llcformation.cc/states/florida?utm_source=github&utm_medium=dataset) | $125 | $138.75 | $263.75 | $185 |
+| [Florida](https://llcformation.cc/states/florida?utm_source=github&utm_medium=dataset) | $125 | $138.75 | $263.75 | $220 |
 | [Texas](https://llcformation.cc/states/texas?utm_source=github&utm_medium=dataset) | $300 | $0 | $300 | $300 |
 | [Delaware](https://llcformation.cc/states/delaware?utm_source=github&utm_medium=dataset) | $110 | $400 | $510 | $334 |
 | [Nevada](https://llcformation.cc/states/nevada?utm_source=github&utm_medium=dataset) | $225 | $350 | $575 | $875 |

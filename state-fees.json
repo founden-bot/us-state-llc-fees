@@ -2,7 +2,7 @@
   "source": "https://llcformation.cc",
   "license": "CC BY 4.0",
   "read_on": "2026-12-04",
-  "updated_on": "2026-12-20",
+  "updated_on": "2026-12-23",
   "states": [
     {
       "state": "Alabama",
@@ -37,9 +37,9 @@
         },
         "minimum_tax": {
           "usd": 0,
-          "what": "Business privilege tax: no filing for 2026 for an LLC that would owe only the $100 minimum",
-          "quote": "For taxable year 2026, taxpayers who would be subject to the minimum tax of one hundred dollars ($100), do not have a filing require-",
-          "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/26quickrefcptpptinst.pdf",
+          "what": "Business privilege tax: no filing for an LLC whose tax would be only the $100 minimum or less",
+          "quote": "Taxpayers who would be subject to the minimum tax of $100 or less, do not have a filing requirement",
+          "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2025/05/summary.pdf",
           "owed_only_if": null
         },
         "publication_required": false,
@@ -76,9 +76,9 @@
         },
         "minimum_tax": {
           "usd": 0,
-          "what": "Business privilege tax: no filing for 2026 for a corporation that would owe only the $100 minimum",
-          "quote": "For taxable year 2026, taxpayers who would be subject to the minimum tax of one hundred dollars ($100), do not have a filing require-",
-          "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2026/01/26quickrefcptpptinst.pdf",
+          "what": "Business privilege tax: no filing for a corporation whose tax would be only the $100 minimum or less",
+          "quote": "Taxpayers who would be subject to the minimum tax of $100 or less, do not have a filing requirement",
+          "source_url": "https://www.revenue.alabama.gov/wp-content/uploads/2025/05/summary.pdf",
           "owed_only_if": null
         },
         "publication_required": false,
@@ -635,10 +635,10 @@
       "c_corp": {
         "before_filing": null,
         "formation": {
-          "usd": 35,
-          "what": "Articles of Incorporation, domestic for-profit corporation (statute fee; the $35 registered agent designation fee is added on the Sunbiz form)",
-          "quote": "Articles of incorporation: $35.",
-          "source_url": "https://www.flsenate.gov/Laws/Statutes/2025/607.0122",
+          "usd": 70,
+          "what": "Articles of Incorporation ($35) plus the Registered Agent Designation ($35) that every new Florida corporation files with them on Sunbiz (the certified copy, $8.75, is optional)",
+          "quote": "Filing Fees | $ 35.00 | | | Registered Agent Designation | $ 35.00",
+          "source_url": "https://dos.fl.gov/sunbiz/forms/fees/corporate-fees/",
           "owed_only_if": null
         },
         "initial_filing": null,
@@ -725,11 +725,17 @@
       "llc": {
         "before_filing": null,
         "formation": {
-          "usd": 50,
-          "what": "Articles of Organization, domestic LLC (Form LLC-1); expedited review costs $25 more",
+          "usd": 51,
+          "what": "Articles of Organization, domestic LLC (Form LLC-1): the $50 filing fee plus the $1 State Archives fee; expedited review costs $25 more",
           "quote": "Articles of Organization\n | $50.00",
           "source_url": "https://cca.hawaii.gov/breg/registration/dllc/fees/",
-          "owed_only_if": null
+          "owed_only_if": null,
+          "added": {
+            "usd": 1,
+            "what": "the State Archives fee",
+            "quote": "There is an additional State Archives fee of $1.00.",
+            "source_url": "https://cca.hawaii.gov/breg/registration/dllc/"
+          }
         },
         "initial_filing": null,
         "report": {
@@ -742,34 +748,40 @@
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 50,
+        "formation_total_usd": 51,
         "yearly_usd": 12.5,
-        "state_year_one_usd": 62.5,
+        "state_year_one_usd": 63.5,
         "every_fee_confirmed": true
       },
       "c_corp": {
         "before_filing": null,
         "formation": {
-          "usd": 50,
-          "what": "Articles of Incorporation, domestic profit corporation",
+          "usd": 51,
+          "what": "Articles of Incorporation, domestic profit corporation: the $50 filing fee plus the $1 State Archives fee",
           "quote": "Articles of Incorporation\n | $50.00",
           "source_url": "https://cca.hawaii.gov/breg/registration/dpc/fees/",
-          "owed_only_if": null
+          "owed_only_if": null,
+          "added": {
+            "usd": 1,
+            "what": "the State Archives fee",
+            "quote": "There is an additional State Archives fee of $1.00.",
+            "source_url": "https://cca.hawaii.gov/breg/registration/dpc/"
+          }
         },
         "initial_filing": null,
         "report": {
-          "usd": 15,
-          "what": "Annual Report, domestic profit corporation",
-          "quote": "Annual Report\n | $15.00",
-          "source_url": "https://cca.hawaii.gov/breg/registration/dpc/fees/",
+          "usd": 12.5,
+          "what": "Annual Report, domestic profit corporation, filed online ($15 on paper)",
+          "quote": "Online filing fee for Domestic Profit Corporation Annual Report: $12.50",
+          "source_url": "https://cca.hawaii.gov/wp-content/uploads/2026/01/DC-INFO_3-2023.pdf",
           "owed_only_if": null,
           "frequency": "annual"
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 50,
-        "yearly_usd": 15,
-        "state_year_one_usd": 65,
+        "formation_total_usd": 51,
+        "yearly_usd": 12.5,
+        "state_year_one_usd": 63.5,
         "every_fee_confirmed": true
       }
     },
@@ -1303,26 +1315,38 @@
       "llc": {
         "before_filing": null,
         "formation": {
-          "usd": 500,
-          "what": "Certificate of Organization, domestic LLC",
-          "quote": "Certificate of Organization (Professional) $500.00 $500.00 plus $20.00 expedite fee MAINTAIN Annual Report $500.00",
+          "usd": 520,
+          "what": "Certificate of Organization, domestic LLC, filed online: the $500 filing fee plus the $20 expedite fee every online filing carries ($500 by mail)",
+          "quote": "Certificate of Organization $500.00 $500.00 plus $20.00 expedite fee",
           "source_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
-          "owed_only_if": null
+          "owed_only_if": null,
+          "added": {
+            "usd": 20,
+            "what": "the expedite fee on every online filing",
+            "quote": "$500.00 plus $20.00 expedite fee",
+            "source_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf"
+          }
         },
         "initial_filing": null,
         "report": {
-          "usd": 500,
-          "what": "Annual Report, domestic LLC",
-          "quote": "Certificate of Organization (Professional) $500.00 $500.00 plus $20.00 expedite fee MAINTAIN Annual Report $500.00",
+          "usd": 520,
+          "what": "Annual Report, domestic LLC, filed online: $500 plus the $20 expedite fee every online filing carries ($500 by mail)",
+          "quote": "Annual Report $500.00 $500.00 plus $20.00 expedite fee",
           "source_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf",
           "owed_only_if": null,
-          "frequency": "annual"
+          "frequency": "annual",
+          "added": {
+            "usd": 20,
+            "what": "the expedite fee on every online filing",
+            "quote": "$500.00 plus $20.00 expedite fee",
+            "source_url": "https://www.sec.state.ma.us/divisions/corporations/download/Fee_Schedule.pdf"
+          }
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 500,
-        "yearly_usd": 500,
-        "state_year_one_usd": 1000,
+        "formation_total_usd": 520,
+        "yearly_usd": 520,
+        "state_year_one_usd": 1040,
         "every_fee_confirmed": true
       },
       "c_corp": {
@@ -1948,18 +1972,24 @@
       "c_corp": {
         "before_filing": null,
         "formation": {
-          "usd": null,
-          "what": "Articles of Incorporation, domestic for-profit corporation (not read)",
-          "quote": null,
-          "source_url": null,
+          "usd": 100,
+          "what": "Articles of Incorporation, domestic profit corporation (minimum fee; NMSA 1978 \u00a7 53-2-1(A)(1) charges $1 for each 1,000 authorized shares, at least $100 and at most $1,000)",
+          "quote": "filing articles of incorporation and issuing a certificate of incorporation, a fee of one dollar ($1.00) for each one thousand shares of the total amount of authorized shares, but in no case less than one hundred dollars ($100) or more than one thousand dollars ($1,000);",
+          "source_url": "https://nmonesource.com/nmos/nmsa/en/4400/1/document.do",
           "owed_only_if": null
         },
-        "initial_filing": null,
+        "initial_filing": {
+          "usd": 25,
+          "what": "First corporate report, due within 30 days after the certificate of incorporation is issued (NMSA 1978 \u00a7 53-5-2(A)), $25 under \u00a7 53-2-1(A)(16)",
+          "quote": "(16) filing a corporate report and filing a supplemental report, a fee of twenty-five dollars ($25.00);",
+          "source_url": "https://nmonesource.com/nmos/nmsa/en/4400/1/document.do",
+          "owed_only_if": null
+        },
         "report": {
-          "usd": null,
-          "what": "Corporation biennial report (not read)",
-          "quote": null,
-          "source_url": null,
+          "usd": 25,
+          "what": "Biennial corporate report (NMSA 1978 \u00a7 53-5-2(A)), $25 under \u00a7 53-2-1(A)(16)",
+          "quote": "(16) filing a corporate report and filing a supplemental report, a fee of twenty-five dollars ($25.00);",
+          "source_url": "https://nmonesource.com/nmos/nmsa/en/4400/1/document.do",
           "owed_only_if": null,
           "frequency": "biennial"
         },
@@ -2401,20 +2431,32 @@
       "llc": {
         "before_filing": null,
         "formation": {
-          "usd": 150,
-          "what": "Articles of Organization, domestic LLC (Department of State filing fee)",
-          "quote": "Complete an initial application for Articles of Organization, a filing fee of $150; one year after the initial filing you will need to submit an annual report yearly for $50 per year",
-          "source_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/types-of-structures",
-          "owed_only_if": null
+          "usd": 156,
+          "what": "Articles of Organization, domestic LLC, filed online: the $150 filing fee plus the $6 enhanced fee ($150 by mail)",
+          "quote": "400 ARTICLES OF ORGANIZATION YES $150.00 $6.00",
+          "source_url": "https://docs.sos.ri.gov/documents/BusinessServices/business-forms-fee-schedule.pdf",
+          "owed_only_if": null,
+          "added": {
+            "usd": 6,
+            "what": "the state's enhanced fee for filing online",
+            "quote": "400 ARTICLES OF ORGANIZATION YES $150.00 $6.00",
+            "source_url": "https://docs.sos.ri.gov/documents/BusinessServices/business-forms-fee-schedule.pdf"
+          }
         },
         "initial_filing": null,
         "report": {
-          "usd": 50,
-          "what": "Department of State Annual Report, LLC",
-          "quote": "Initial RI Dept. of State Filing Fee | $230 | $230 | $230 | $150 | $20 | $20\n | RI Dept. of State Annual Report | $50 | $60 | $50 | $50 | $0 | $0",
-          "source_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/costs-and-fees",
+          "usd": 52.5,
+          "what": "Department of State Annual Report, LLC, filed online: $50 plus the $2.50 enhanced fee ($50 by mail)",
+          "quote": "632 ANNUAL REPORT YES $50.00 $2.50",
+          "source_url": "https://docs.sos.ri.gov/documents/BusinessServices/business-forms-fee-schedule.pdf",
           "owed_only_if": null,
-          "frequency": "annual"
+          "frequency": "annual",
+          "added": {
+            "usd": 2.5,
+            "what": "the state's enhanced fee for filing online",
+            "quote": "632 ANNUAL REPORT YES $50.00 $2.50",
+            "source_url": "https://docs.sos.ri.gov/documents/BusinessServices/business-forms-fee-schedule.pdf"
+          }
         },
         "minimum_tax": {
           "usd": 400,
@@ -2424,28 +2466,40 @@
           "owed_only_if": null
         },
         "publication_required": false,
-        "formation_total_usd": 150,
-        "yearly_usd": 450,
-        "state_year_one_usd": 600,
+        "formation_total_usd": 156,
+        "yearly_usd": 452.5,
+        "state_year_one_usd": 608.5,
         "every_fee_confirmed": true
       },
       "c_corp": {
         "before_filing": null,
         "formation": {
-          "usd": 230,
-          "what": "Articles of Incorporation, domestic business corporation (Department of State filing fee)",
-          "quote": "Complete an initial application for Articles of Incorporation, a filing fee of $230; one year after the initial filing you will need to submit an annual report yearly for $50 per year",
-          "source_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/types-of-structures",
-          "owed_only_if": null
+          "usd": 238,
+          "what": "Articles of Incorporation, domestic business corporation, filed online: the $230 filing fee plus the $8 enhanced fee ($230 by mail)",
+          "quote": "100 ARTICLES OF INCORPORATION (UNDER 75,000,000 SHARES) YES $230.00 $8.00",
+          "source_url": "https://docs.sos.ri.gov/documents/BusinessServices/business-forms-fee-schedule.pdf",
+          "owed_only_if": null,
+          "added": {
+            "usd": 8,
+            "what": "the state's enhanced fee for filing online",
+            "quote": "100 ARTICLES OF INCORPORATION (UNDER 75,000,000 SHARES) YES $230.00 $8.00",
+            "source_url": "https://docs.sos.ri.gov/documents/BusinessServices/business-forms-fee-schedule.pdf"
+          }
         },
         "initial_filing": null,
         "report": {
-          "usd": 50,
-          "what": "Department of State Annual Report, business corporation",
-          "quote": "Initial RI Dept. of State Filing Fee | $230 | $230 | $230 | $150 | $20 | $20\n | RI Dept. of State Annual Report | $50 | $60 | $50 | $50 | $0 | $0",
-          "source_url": "https://www.sos.ri.gov/divisions/business-services/business-basics/costs-and-fees",
+          "usd": 52.5,
+          "what": "Department of State Annual Report, business corporation, filed online: $50 plus the $2.50 enhanced fee ($50 by mail)",
+          "quote": "630 ANNUAL REPORT YES $50.00 $2.50",
+          "source_url": "https://docs.sos.ri.gov/documents/BusinessServices/business-forms-fee-schedule.pdf",
           "owed_only_if": null,
-          "frequency": "annual"
+          "frequency": "annual",
+          "added": {
+            "usd": 2.5,
+            "what": "the state's enhanced fee for filing online",
+            "quote": "630 ANNUAL REPORT YES $50.00 $2.50",
+            "source_url": "https://docs.sos.ri.gov/documents/BusinessServices/business-forms-fee-schedule.pdf"
+          }
         },
         "minimum_tax": {
           "usd": 400,
@@ -2455,9 +2509,9 @@
           "owed_only_if": null
         },
         "publication_required": false,
-        "formation_total_usd": 230,
-        "yearly_usd": 450,
-        "state_year_one_usd": 680,
+        "formation_total_usd": 238,
+        "yearly_usd": 452.5,
+        "state_year_one_usd": 690.5,
         "every_fee_confirmed": true
       }
     },
@@ -2478,9 +2532,9 @@
         "initial_filing": null,
         "report": {
           "usd": 0,
-          "what": "No annual report found for South Carolina LLCs in the Secretary of State's LLC fee list (33-44-1204)",
-          "quote": null,
-          "source_url": "https://www.scstatehouse.gov/code/t33c044",
+          "what": "No annual report or license fee for an LLC not taxed as a corporation (SC Department of Revenue Corporate FAQs); an LLC taxed as a corporation files the CL-1 Initial Annual Report within 60 days and then the corporate annual report and license fee",
+          "quote": "The following organizations, companies, and associations are not subject to the annual report or the License Fee: A Limited Liability Company (LLC) not taxed as a corporation",
+          "source_url": "https://dor.sc.gov/business-income-taxes/corporate/corporate-faqs",
           "owed_only_if": null,
           "frequency": "none"
         },
@@ -2494,8 +2548,8 @@
       "c_corp": {
         "before_filing": null,
         "formation": {
-          "usd": 100,
-          "what": "Articles of incorporation, domestic corporation: the $100 Secretary of State fee (the minimum license fee due with the articles is its own line)",
+          "usd": 110,
+          "what": "Articles of incorporation: the $10 filing fee (S.C. Code 33-1-220(a)(1)) plus the $100 tax the Secretary of State collects before filing them (33-1-220(d)(1)); the minimum license fee due with the articles is its own line",
           "quote": "(1) articles of incorporation, one hundred dollars plus the minimum license fee imposed pursuant to Chapter 19 of Title 12;",
           "source_url": "https://www.scstatehouse.gov/code/t33c001",
           "owed_only_if": null
@@ -2660,7 +2714,7 @@
         },
         "minimum_tax": {
           "usd": 0,
-          "what": "Franchise tax: no tax due below the No Tax Due Threshold ($2,650,000 for 2026 and 2027 report years); the franchise tax report is still filed",
+          "what": "Franchise tax: no tax due below the No Tax Due Threshold ($2,650,000 for 2026 and 2027 report years); an LLC below it files only the Public Information Report",
           "quote": "No Tax Due Threshold\n | $2,650,000",
           "source_url": "https://comptroller.texas.gov/taxes/franchise/",
           "owed_only_if": null
@@ -2683,7 +2737,7 @@
         "initial_filing": null,
         "report": {
           "usd": 0,
-          "what": "Public Information Report with the franchise tax report (no fee when no tax is due)",
+          "what": "Public Information Report (no fee when no franchise tax is due)",
           "quote": null,
           "source_url": null,
           "owed_only_if": null,
@@ -2891,11 +2945,17 @@
       "llc": {
         "before_filing": null,
         "formation": {
-          "usd": 180,
-          "what": "Original filing, domestic LLC (online; standard processing)",
-          "quote": "Original Filings\n | $180",
-          "source_url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services",
-          "owed_only_if": null
+          "usd": 200,
+          "what": "Certificate of Formation, domestic LLC, filed online: the $180 filing fee plus the $20 processing fee Washington adds to an online filing ($180 by mail)",
+          "quote": "Filing Fee: $180 in addition to an online processing fee.",
+          "source_url": "https://www.sos.wa.gov/corporations-charities/business-entities/online-filing-instructions/start-domestic-wa-limited-liability-company-llc-online",
+          "owed_only_if": null,
+          "added": {
+            "usd": 20,
+            "what": "the state's online processing fee",
+            "quote": "Online filings will be subject to an online processing fee of $20",
+            "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=434-112&full=true"
+          }
         },
         "initial_filing": {
           "usd": 0,
@@ -2914,19 +2974,25 @@
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 180,
+        "formation_total_usd": 200,
         "yearly_usd": 70,
-        "state_year_one_usd": 250,
+        "state_year_one_usd": 270,
         "every_fee_confirmed": true
       },
       "c_corp": {
         "before_filing": null,
         "formation": {
-          "usd": 180,
-          "what": "Original filing, domestic profit corporation",
-          "quote": "Original Filings\n | $180",
-          "source_url": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services",
-          "owed_only_if": null
+          "usd": 200,
+          "what": "Articles of Incorporation, domestic profit corporation, filed online: the $180 filing fee plus the $20 processing fee Washington adds to an online filing ($180 by mail)",
+          "quote": "Filing Fee: $180 in addition to an online processing fee.",
+          "source_url": "https://www.sos.wa.gov/corporations-charities/business-entities/online-filing-instructions/start-domestic-wa-profit-corporation-online",
+          "owed_only_if": null,
+          "added": {
+            "usd": 20,
+            "what": "the state's online processing fee",
+            "quote": "Online filings will be subject to an online processing fee of $20",
+            "source_url": "https://app.leg.wa.gov/WAC/default.aspx?cite=434-112&full=true"
+          }
         },
         "initial_filing": null,
         "report": {
@@ -2939,9 +3005,9 @@
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 180,
+        "formation_total_usd": 200,
         "yearly_usd": 70,
-        "state_year_one_usd": 250,
+        "state_year_one_usd": 270,
         "every_fee_confirmed": true
       }
     },
@@ -2953,51 +3019,75 @@
       "llc": {
         "before_filing": null,
         "formation": {
-          "usd": 100,
-          "what": "Articles of Organization, domestic LLC (Form LLD-1, rev. 08/2026; veteran-owned organizations are waived)",
+          "usd": 101,
+          "what": "Articles of Organization, domestic LLC (Form LLD-1), filed online: the $100 filing fee plus the $1 online processing fee ($100 by mail; veteran-owned organizations are waived)",
           "quote": "FILING FEE: $100",
-          "source_url": "https://sos.wv.gov/sites/default/files/2026-08/lld-1.pdf",
-          "owed_only_if": null
+          "source_url": "https://sos.wv.gov/media/282/download",
+          "owed_only_if": null,
+          "added": {
+            "usd": 1,
+            "what": "the state's online processing fee",
+            "quote": "An additional $1.00 online processing fee will apply to all online filings.",
+            "source_url": "https://sos.wv.gov/register-new-wv-business"
+          }
         },
         "initial_filing": null,
         "report": {
-          "usd": 25,
-          "what": "LLC Annual Report, filed for the current calendar year",
-          "quote": "FILING FEE: If paid by JUNE 30 deadline . . . $25",
-          "source_url": "https://sos.wv.gov/sites/default/files/2026-07/annualreportllc.pdf",
+          "usd": 26,
+          "what": "LLC Annual Report, filed online: $25 plus the $1 online processing fee ($25 by mail)",
+          "quote": "If received by June 30: $25.00",
+          "source_url": "https://sos.wv.gov/limited-liability-companies",
           "owed_only_if": null,
-          "frequency": "annual"
+          "frequency": "annual",
+          "added": {
+            "usd": 1,
+            "what": "the state's online processing fee",
+            "quote": "An additional $1.00 online processing fee will apply to all online filings.",
+            "source_url": "https://sos.wv.gov/limited-liability-companies"
+          }
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 100,
-        "yearly_usd": 25,
-        "state_year_one_usd": 125,
+        "formation_total_usd": 101,
+        "yearly_usd": 26,
+        "state_year_one_usd": 127,
         "every_fee_confirmed": true
       },
       "c_corp": {
         "before_filing": null,
         "formation": {
-          "usd": 100,
-          "what": "Articles of Incorporation, domestic for-profit corporation (2019 fee schedule; no current corporate articles form read)",
-          "quote": "Domestic For-Profit Corporation  $100.00",
-          "source_url": "https://sos.wv.gov/media/335/download",
-          "owed_only_if": null
+          "usd": 101,
+          "what": "Articles of Incorporation, domestic for-profit corporation, filed online: the $100 filing fee plus the $1 online processing fee ($100 by mail)",
+          "quote": "Corporation (for profit) $100.00",
+          "source_url": "https://sos.wv.gov/register-new-wv-business",
+          "owed_only_if": null,
+          "added": {
+            "usd": 1,
+            "what": "the state's online processing fee",
+            "quote": "An additional $1.00 online processing fee will apply to all online filings.",
+            "source_url": "https://sos.wv.gov/register-new-wv-business"
+          }
         },
         "initial_filing": null,
         "report": {
-          "usd": 25,
-          "what": "Corporation Annual Report",
-          "quote": "FILING FEE: If paid by JULY 1 deadline . . . . .  $25",
-          "source_url": "https://sos.wv.gov/sites/default/files/2026-04/AR-CORP-COR.pdf",
+          "usd": 26,
+          "what": "Corporation Annual Report, filed online: $25 plus the $1 online processing fee ($25 by mail)",
+          "quote": "If received by June 30: $25.00",
+          "source_url": "https://sos.wv.gov/corporations-limited-partnerships-voluntary-associations-and-business-trusts",
           "owed_only_if": null,
-          "frequency": "annual"
+          "frequency": "annual",
+          "added": {
+            "usd": 1,
+            "what": "the state's online processing fee",
+            "quote": "An additional $1.00 online processing fee will apply to all online filings.",
+            "source_url": "https://sos.wv.gov/corporations-limited-partnerships-voluntary-associations-and-business-trusts"
+          }
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 100,
-        "yearly_usd": 25,
-        "state_year_one_usd": 125,
+        "formation_total_usd": 101,
+        "yearly_usd": 26,
+        "state_year_one_usd": 127,
         "every_fee_confirmed": true
       }
     },

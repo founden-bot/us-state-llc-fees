@@ -8,9 +8,9 @@ CO,"Colorado",50,25,175,50,25,2026-11-30,https://llcformation.cc/states/colorado
 CT,"Connecticut",120,80,520,250,400,2026-11-30,https://llcformation.cc/states/connecticut
 DE,"Delaware",110,400,2110,109,225,2026-11-30,https://llcformation.cc/states/delaware
 DC,"District of Columbia",99,150,849,99,150,2026-11-30,https://llcformation.cc/states/district-of-columbia
-FL,"Florida",125,138.75,818.75,35,150,2026-11-30,https://llcformation.cc/states/florida
+FL,"Florida",125,138.75,818.75,70,150,2026-11-30,https://llcformation.cc/states/florida
 GA,"Georgia",110,60,410,110,60,2026-11-30,https://llcformation.cc/states/georgia
-HI,"Hawaii",50,12.5,112.5,50,15,2026-11-30,https://llcformation.cc/states/hawaii
+HI,"Hawaii",51,12.5,113.5,51,12.5,2026-11-30,https://llcformation.cc/states/hawaii
 ID,"Idaho",100,0,100,100,0,2026-11-30,https://llcformation.cc/states/idaho
 IL,"Illinois",150,75,525,150,75,2026-11-30,https://llcformation.cc/states/illinois
 IN,"Indiana",95,15.5,172.5,95,15.5,2026-11-30,https://llcformation.cc/states/indiana
@@ -20,7 +20,7 @@ KY,"Kentucky",40,15,115,50,15,2026-11-30,https://llcformation.cc/states/kentucky
 LA,"Louisiana",125,35,300,95,35,2026-11-30,https://llcformation.cc/states/louisiana
 ME,"Maine",175,85,600,145,85,2026-11-30,https://llcformation.cc/states/maine
 MD,"Maryland",100,300,1600,120,300,2026-11-30,https://llcformation.cc/states/maryland
-MA,"Massachusetts",500,500,3000,265,566,2026-11-30,https://llcformation.cc/states/massachusetts
+MA,"Massachusetts",520,520,3120,265,566,2026-11-30,https://llcformation.cc/states/massachusetts
 MI,"Michigan",50,25,175,60,25,2026-11-30,https://llcformation.cc/states/michigan
 MN,"Minnesota",155,0,155,155,0,2026-11-30,https://llcformation.cc/states/minnesota
 MS,"Mississippi",50,0,50,50,50,2026-11-30,https://llcformation.cc/states/mississippi
@@ -30,7 +30,7 @@ NE,"Nebraska",125,15,,125,13,2026-11-30,https://llcformation.cc/states/nebraska
 NV,"Nevada",225,350,1975,225,650,2026-11-30,https://llcformation.cc/states/nevada
 NH,"New Hampshire",100,100,600,100,100,2026-11-30,https://llcformation.cc/states/new-hampshire
 NJ,"New Jersey",100,75,475,100,575,2026-11-30,https://llcformation.cc/states/new-jersey
-NM,"New Mexico",50,0,50,,,2026-12-04,https://llcformation.cc/states/new-mexico
+NM,"New Mexico",50,0,50,125,62.5,2026-12-04,https://llcformation.cc/states/new-mexico
 NY,"New York",250,4.5,,125,29.5,2026-11-30,https://llcformation.cc/states/new-york
 NC,"North Carolina",125,200,1125,125,225,2026-11-30,https://llcformation.cc/states/north-carolina
 ND,"North Dakota",135,50,385,100,25,2026-11-30,https://llcformation.cc/states/north-dakota
@@ -38,15 +38,15 @@ OH,"Ohio",99,0,99,99,0,2026-11-30,https://llcformation.cc/states/ohio
 OK,"Oklahoma",100,25,225,50,10,2026-11-30,https://llcformation.cc/states/oklahoma
 OR,"Oregon",100,100,600,100,100,2026-11-30,https://llcformation.cc/states/oregon
 PA,"Pennsylvania",125,7,160,125,7,2026-11-30,https://llcformation.cc/states/pennsylvania
-RI,"Rhode Island",150,450,2400,230,450,2026-11-30,https://llcformation.cc/states/rhode-island
-SC,"South Carolina",110,0,110,125,25,2026-11-30,https://llcformation.cc/states/south-carolina
+RI,"Rhode Island",156,452.5,2418.5,238,452.5,2026-11-30,https://llcformation.cc/states/rhode-island
+SC,"South Carolina",110,0,110,135,25,2026-11-30,https://llcformation.cc/states/south-carolina
 SD,"South Dakota",150,55,425,150,55,2026-11-30,https://llcformation.cc/states/south-dakota
 TN,"Tennessee",300,300,1800,100,20,2026-11-30,https://llcformation.cc/states/tennessee
 TX,"Texas",300,0,300,300,0,2026-11-30,https://llcformation.cc/states/texas
 UT,"Utah",59,18,149,59,18,2026-11-30,https://llcformation.cc/states/utah
 VT,"Vermont",155,45,380,155,60,2026-11-30,https://llcformation.cc/states/vermont
 VA,"Virginia",100,50,350,75,50,2026-11-30,https://llcformation.cc/states/virginia
-WA,"Washington",180,70,530,180,70,2026-11-30,https://llcformation.cc/states/washington
-WV,"West Virginia",100,25,225,100,25,2026-11-30,https://llcformation.cc/states/west-virginia
+WA,"Washington",200,70,550,200,70,2026-11-30,https://llcformation.cc/states/washington
+WV,"West Virginia",101,26,231,101,26,2026-11-30,https://llcformation.cc/states/west-virginia
 WI,"Wisconsin",130,25,255,100,25,2026-11-30,https://llcformation.cc/states/wisconsin
 WY,"Wyoming",100,60,400,100,60,2026-11-30,https://llcformation.cc/states/wyoming

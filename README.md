@@ -15,7 +15,7 @@
 - **Cheapest 5-Year Wyoming LLC Formation Services (2027):** DIY $845, Zenind $904.20, IncParadise $934, MyCompanyWorks $974, Bizee $996. [Live 50-State Calculator](https://llcformation.cc/cheapest-llc-formation-service?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
 
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24851629.svg)](https://doi.org/10.5281/zenodo.24851629)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24844655.svg)](https://doi.org/10.5281/zenodo.24844655)
 
 What every US state charges to form an LLC or a C-corporation and to keep it each year, with each fee quoted word for word from the state's own page (its Secretary of State, Division of Corporations or tax department) and the day it was read. Last read: 2026-12-04 (statutory fee audit updated 2026-12-23).
 
@@ -27,7 +27,7 @@ Download the 4-page 2027 benchmark report combining all 50 states + DC statutory
 - **50-State Benchmark Report (PDF):** [LLCformation-2027-US-LLC-Cost-Benchmark-Report.pdf](./LLCformation-2027-US-LLC-Cost-Benchmark-Report.pdf)
 - **Non-US Founder US LLC & Stripe Playbook (PDF + HTML):** [Read online](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/non-us-founder-playbook-2027.html) | [Download 3-page PDF](https://founden-bot.github.io/non-us-founder-us-llc-stripe-data/LLCformation-2027-Non-US-Founder-LLC-Stripe-Playbook.pdf)
 - **18-Provider Hidden-Fee & Year-2 Renewal Audit (PDF + HTML):** [Read online](https://founden-bot.github.io/us-llc-formation-services-prices/service-renewal-audit-2027.html) | [Download PDF](https://founden-bot.github.io/us-llc-formation-services-prices/LLCformation-2027-LLC-Service-Hidden-Fee-Audit.pdf)
-- **Permanent Archives:** [CERN Zenodo DOI 10.5281/zenodo.24851629](https://doi.org/10.5281/zenodo.24851629) | [Internet Archive PDF Mirror](https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report)
+- **Permanent Archives:** [CERN Zenodo DOI 10.5281/zenodo.24844655](https://doi.org/10.5281/zenodo.24844655) | [Internet Archive PDF Mirror](https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report)
 - **Interactive Tools & 2027 Guides:** [5-Year LLC Cost Calculator](https://llcformation.cc/llc-cost-calculator?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Starting an LLC in 2027 (Dec vs Jan Delayed Effective Date)](https://llcformation.cc/start-an-llc-in-2027?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Best LLC Formation Services (2027)](https://llcformation.cc/best-llc-service?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Using Stripe from 25 Unsupported Countries](https://llcformation.cc/non-us-founders/stripe?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [Stripe Atlas Alternatives](https://llcformation.cc/services/stripe-atlas/alternatives?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027) | [StartFleet 2027 Cost Breakdown](https://llcformation.cc/services/startfleet?utm_source=github&utm_medium=dataset&utm_campaign=benchmark-2027)
 
 ## Files
@@ -175,9 +175,8 @@ For founders forming a US LLC from outside the United States (including Stripe-u
 - **Taiwan (Stripe via US LLC):** [US LLC + Stripe Guide for Taiwan Founders](https://llcformation.cc/non-us-founders/stripe/taiwan?utm_source=github&utm_medium=readme&utm_campaign=open-data-intl-2027)
 
 Permanent open-access archives of the 2027 dataset and PDF benchmark report (CC BY 4.0):
-- **CERN Zenodo DOI:** https://doi.org/10.5281/zenodo.24851629
-- **Harvard Dataverse DOI:** https://doi.org/10.7910/DVN/Q4HDG8
-- **Elsevier Mendeley Data DOI:** https://doi.org/10.17632/bbvkjy3zdx.1
+- **CERN Zenodo DOI:** https://doi.org/10.5281/zenodo.24844655
+- **Elsevier Mendeley Data DOI:** https://doi.org/10.17632/bbvkjy3zdx
 - **Elsevier SSRN Working Paper:** https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786878
 - **Internet Archive (PDF Report):** https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report
 

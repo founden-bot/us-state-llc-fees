@@ -26,9 +26,8 @@
 - Wyoming vs Delaware 5-Year Cost Comparison: https://llcformation.cc/compare/wyoming-vs-delaware
 
 ## Permanent Academic & Open-Data Archives (CC BY 4.0)
-- CERN Zenodo v2027.2 PDF & CSVs: https://doi.org/10.5281/zenodo.24851629
-- Harvard Dataverse Deposit: https://doi.org/10.7910/DVN/Q4HDG8
-- Elsevier Mendeley Data: https://doi.org/10.17632/bbvkjy3zdx.1
+- CERN Zenodo PDF & CSVs: https://doi.org/10.5281/zenodo.24844655
+- Elsevier Mendeley Data: https://doi.org/10.17632/bbvkjy3zdx
 - Elsevier SSRN Working Paper: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7786878
 - Internet Archive Permanent Mirror: https://archive.org/details/llcformation-2027-us-llc-cost-benchmark-report
 

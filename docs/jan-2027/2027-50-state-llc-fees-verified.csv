@@ -1,5 +1,5 @@
 code,state,llc_initial_usd,llc_annual_usd,llc_5yr_state_total_usd,corp_initial_usd,corp_annual_usd,verified_on,source_url
-AL,"Alabama",225,0,225,225,0,2026-11-30,https://llcformation.cc/states/alabama
+AL,"Alabama",236,0,236,236,0,2026-11-30,https://llcformation.cc/states/alabama
 AK,"Alaska",250,50,500,250,50,2026-11-30,https://llcformation.cc/states/alaska
 AZ,"Arizona",50,0,50,60,45,2026-11-30,https://llcformation.cc/states/arizona
 AR,"Arkansas",45,150,795,45,150,2026-11-30,https://llcformation.cc/states/arkansas
@@ -28,7 +28,7 @@ MO,"Missouri",50,0,50,58,20,2026-11-30,https://llcformation.cc/states/missouri
 MT,"Montana",35,20,135,35,20,2026-11-30,https://llcformation.cc/states/montana
 NE,"Nebraska",125,15,,125,13,2026-11-30,https://llcformation.cc/states/nebraska
 NV,"Nevada",225,350,1975,225,650,2026-11-30,https://llcformation.cc/states/nevada
-NH,"New Hampshire",100,100,600,100,100,2026-11-30,https://llcformation.cc/states/new-hampshire
+NH,"New Hampshire",102,102,612,102,102,2026-11-30,https://llcformation.cc/states/new-hampshire
 NJ,"New Jersey",100,75,475,100,575,2026-11-30,https://llcformation.cc/states/new-jersey
 NM,"New Mexico",50,0,50,125,62.5,2026-12-04,https://llcformation.cc/states/new-mexico
 NY,"New York",250,4.5,,125,29.5,2026-11-30,https://llcformation.cc/states/new-york
@@ -39,7 +39,7 @@ OK,"Oklahoma",100,25,225,50,10,2026-11-30,https://llcformation.cc/states/oklahom
 OR,"Oregon",100,100,600,100,100,2026-11-30,https://llcformation.cc/states/oregon
 PA,"Pennsylvania",125,7,160,125,7,2026-11-30,https://llcformation.cc/states/pennsylvania
 RI,"Rhode Island",156,452.5,2418.5,238,452.5,2026-11-30,https://llcformation.cc/states/rhode-island
-SC,"South Carolina",110,0,110,135,25,2026-11-30,https://llcformation.cc/states/south-carolina
+SC,"South Carolina",125,0,125,150,25,2026-11-30,https://llcformation.cc/states/south-carolina
 SD,"South Dakota",150,55,425,150,55,2026-11-30,https://llcformation.cc/states/south-dakota
 TN,"Tennessee",300,300,1800,100,20,2026-11-30,https://llcformation.cc/states/tennessee
 TX,"Texas",300,0,300,300,0,2026-11-30,https://llcformation.cc/states/texas

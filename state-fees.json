@@ -11,20 +11,32 @@
       "page": "https://llcformation.cc/states/alabama",
       "llc": {
         "before_filing": {
-          "usd": 25,
-          "what": "Certificate of Name Reservation, which Alabama requires before the Certificate of Formation is filed",
+          "usd": 28,
+          "what": "Certificate of Name Reservation, which Alabama requires before the Certificate of Formation is filed: $25 plus the $3 Alabama.gov adds online",
           "quote": "Name Reservations (New/Duplicate/Correction/Renewal/Transfer) $25.00",
           "source_url": "https://www.sos.alabama.gov/sites/default/files/form-files/FeeSchedule.pdf",
           "rule_quote": "You must obtain a Certificate of Name Reservation [10A-1-4.02(f)] prior to filing your formation documents.",
           "rule_url": "https://www.sos.alabama.gov/business-entities/llcs",
-          "owed_only_if": null
+          "owed_only_if": null,
+          "added": {
+            "usd": 3,
+            "what": "the charge Alabama.gov, the state's filing site, adds to an online filing",
+            "quote": "$25.00 Subtotal Total Fee through Alabama.gov: $28.00",
+            "source_url": "https://www.alabamainteractive.org/sos/introduction_input.action"
+          }
         },
         "formation": {
-          "usd": 200,
-          "what": "Certificate of Formation, domestic LLC (filed with the Secretary of State; the LLC page lists the form for download and the fee)",
+          "usd": 208,
+          "what": "Certificate of Formation, domestic LLC, filed online: $100 to the county, $100 to the Secretary of State and the $8 Alabama.gov adds ($200 by mail)",
           "quote": "Secretary of State: $200.00",
           "source_url": "https://www.sos.alabama.gov/business-entities/llcs",
-          "owed_only_if": null
+          "owed_only_if": null,
+          "added": {
+            "usd": 8,
+            "what": "the charge Alabama.gov, the state's filing site, adds to an online filing",
+            "quote": "$100.00 County Fee $100.00 Secretary of State Fee Total Fee through Alabama.gov: $208.00",
+            "source_url": "https://www.alabamainteractive.org/sos/introduction_input.action"
+          }
         },
         "initial_filing": null,
         "report": {
@@ -43,27 +55,39 @@
           "owed_only_if": null
         },
         "publication_required": false,
-        "formation_total_usd": 225,
+        "formation_total_usd": 236,
         "yearly_usd": 0,
-        "state_year_one_usd": 225,
+        "state_year_one_usd": 236,
         "every_fee_confirmed": true
       },
       "c_corp": {
         "before_filing": {
-          "usd": 25,
-          "what": "Certificate of Name Reservation, which Alabama requires before the Certificate of Formation is filed",
+          "usd": 28,
+          "what": "Certificate of Name Reservation, which Alabama requires before the Certificate of Formation is filed: $25 plus the $3 Alabama.gov adds online",
           "quote": "Name Reservations (New/Duplicate/Correction/Renewal/Transfer) $25.00",
           "source_url": "https://www.sos.alabama.gov/sites/default/files/form-files/FeeSchedule.pdf",
           "rule_quote": "You are required to obtain a Certificate of Name Reservation prior to filing your formation documents.",
           "rule_url": "https://www.sos.alabama.gov/business-entities/domestic-corporations",
-          "owed_only_if": null
+          "owed_only_if": null,
+          "added": {
+            "usd": 3,
+            "what": "the charge Alabama.gov, the state's filing site, adds to an online filing",
+            "quote": "$25.00 Subtotal Total Fee through Alabama.gov: $28.00",
+            "source_url": "https://www.alabamainteractive.org/sos/introduction_input.action"
+          }
         },
         "formation": {
-          "usd": 200,
-          "what": "Certificate of Formation, domestic for-profit corporation",
+          "usd": 208,
+          "what": "Certificate of Formation, domestic for-profit corporation, filed online: $100 to the county, $100 to the Secretary of State and the $8 Alabama.gov adds ($200 by mail)",
           "quote": "Secretary of State: $200.00",
           "source_url": "https://www.sos.alabama.gov/business-entities/domestic-corporations",
-          "owed_only_if": null
+          "owed_only_if": null,
+          "added": {
+            "usd": 8,
+            "what": "the charge Alabama.gov, the state's filing site, adds to an online filing",
+            "quote": "$100.00 County Fee $100.00 Secretary of State Fee Total Fee through Alabama.gov: $208.00",
+            "source_url": "https://www.alabamainteractive.org/sos/introduction_input.action"
+          }
         },
         "initial_filing": null,
         "report": {
@@ -82,9 +106,9 @@
           "owed_only_if": null
         },
         "publication_required": false,
-        "formation_total_usd": 225,
+        "formation_total_usd": 236,
         "yearly_usd": 0,
-        "state_year_one_usd": 225,
+        "state_year_one_usd": 236,
         "every_fee_confirmed": true
       }
     },
@@ -1829,51 +1853,75 @@
       "llc": {
         "before_filing": null,
         "formation": {
-          "usd": 100,
-          "what": "Form LLC-1, Certificate of Formation",
-          "quote": "Certificate of Formation $100",
+          "usd": 102,
+          "what": "Certificate of Formation (Form LLC-1), filed online: the $100 fee plus the $2 handling charge state law adds to a fee paid online ($100 by mail)",
+          "quote": "Form LLC-1  Certificate of Formation | | $100",
           "source_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies",
-          "owed_only_if": null
+          "owed_only_if": null,
+          "added": {
+            "usd": 2,
+            "what": "the state's handling charge on a fee paid online",
+            "quote": "all fees received electronically by the State of New Hampshire will be charged an additional $2.00 handling charge.",
+            "source_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies"
+          }
         },
         "initial_filing": null,
         "report": {
-          "usd": 100,
-          "what": "Annual Report",
-          "quote": "Annual Report: Report Fee $100",
+          "usd": 102,
+          "what": "Annual Report, filed online: $100 plus the $2 handling charge ($50 more if late)",
+          "quote": "Annual Report File Online with QuickStart | Report Fee  Late Fee | $100",
           "source_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies",
           "owed_only_if": null,
-          "frequency": "annual"
+          "frequency": "annual",
+          "added": {
+            "usd": 2,
+            "what": "the state's handling charge on a fee paid online",
+            "quote": "all fees received electronically by the State of New Hampshire will be charged an additional $2.00 handling charge.",
+            "source_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/limited-liability-companies"
+          }
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 100,
-        "yearly_usd": 100,
-        "state_year_one_usd": 200,
+        "formation_total_usd": 102,
+        "yearly_usd": 102,
+        "state_year_one_usd": 204,
         "every_fee_confirmed": true
       },
       "c_corp": {
         "before_filing": null,
         "formation": {
-          "usd": 100,
-          "what": "Articles of Incorporation (Form 11), corporation or benefit corporation",
-          "quote": "Form 11 Articles of Incorporation $100",
+          "usd": 102,
+          "what": "Articles of Incorporation (Form 11), corporation or benefit corporation, filed online: the $100 fee plus the $2 handling charge state law adds to a fee paid online ($100 by mail)",
+          "quote": "Form 11  Articles of Incorporation   Use this form to file a corporation OR a benefit corporation | | $100",
           "source_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/domestic-and-foreign-corporation",
-          "owed_only_if": null
+          "owed_only_if": null,
+          "added": {
+            "usd": 2,
+            "what": "the state's handling charge on a fee paid online",
+            "quote": "all fees received electronically by the State of New Hampshire will be charged an additional $2.00 handling charge.",
+            "source_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/domestic-and-foreign-corporation"
+          }
         },
         "initial_filing": null,
         "report": {
-          "usd": 100,
-          "what": "Annual Report, filed online with QuickStart ($50 more if late)",
-          "quote": "Report Fee $100",
+          "usd": 102,
+          "what": "Annual Report, filed online: $100 plus the $2 handling charge ($50 more if late)",
+          "quote": "Annual Report File Online with Quickstart | Report Fee  Late Fee | $100",
           "source_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/domestic-and-foreign-corporation",
           "owed_only_if": null,
-          "frequency": "annual"
+          "frequency": "annual",
+          "added": {
+            "usd": 2,
+            "what": "the state's handling charge on a fee paid online",
+            "quote": "all fees received electronically by the State of New Hampshire will be charged an additional $2.00 handling charge.",
+            "source_url": "https://www.sos.nh.gov/corporations-0/forms-and-fees/domestic-and-foreign-corporation"
+          }
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 100,
-        "yearly_usd": 100,
-        "state_year_one_usd": 200,
+        "formation_total_usd": 102,
+        "yearly_usd": 102,
+        "state_year_one_usd": 204,
         "every_fee_confirmed": true
       }
     },
@@ -2523,11 +2571,17 @@
       "llc": {
         "before_filing": null,
         "formation": {
-          "usd": 110,
-          "what": "Articles of organization of a limited liability company (S.C. Code 33-44-1204; the Secretary of State collects this fee)",
+          "usd": 125,
+          "what": "Articles of organization of a limited liability company, filed online: the $110 fee (S.C. Code 33-44-1204) plus the $15 the state adds to an online filing ($110 by mail)",
           "quote": "(1) articles of organization of a limited liability company: one hundred ten dollars.",
           "source_url": "https://www.scstatehouse.gov/code/t33c044",
-          "owed_only_if": null
+          "owed_only_if": null,
+          "added": {
+            "usd": 15,
+            "what": "the state's Electronic Records Access charge on an online filing",
+            "quote": "$100.00 \u2013 up $15.00",
+            "source_url": "https://scdgs.sc.gov/sites/scdgs/files/Documents/06252025_SC_Subscriber_Agreement.pdf"
+          }
         },
         "initial_filing": null,
         "report": {
@@ -2540,19 +2594,25 @@
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 110,
+        "formation_total_usd": 125,
         "yearly_usd": 0,
-        "state_year_one_usd": 110,
+        "state_year_one_usd": 125,
         "every_fee_confirmed": true
       },
       "c_corp": {
         "before_filing": null,
         "formation": {
-          "usd": 110,
-          "what": "Articles of incorporation: the $10 filing fee (S.C. Code 33-1-220(a)(1)) plus the $100 tax the Secretary of State collects before filing them (33-1-220(d)(1)); the minimum license fee due with the articles is its own line",
+          "usd": 125,
+          "what": "Articles of incorporation, filed online: the $10 filing fee (S.C. Code 33-1-220(a)(1)), the $100 tax the Secretary of State collects before filing them (33-1-220(d)(1)) and the $15 the state adds to an online filing; the minimum license fee due with the articles is its own line",
           "quote": "(1) articles of incorporation, one hundred dollars plus the minimum license fee imposed pursuant to Chapter 19 of Title 12;",
           "source_url": "https://www.scstatehouse.gov/code/t33c001",
-          "owed_only_if": null
+          "owed_only_if": null,
+          "added": {
+            "usd": 15,
+            "what": "the state's Electronic Records Access charge on an online filing",
+            "quote": "$100.00 \u2013 up $15.00",
+            "source_url": "https://scdgs.sc.gov/sites/scdgs/files/Documents/06252025_SC_Subscriber_Agreement.pdf"
+          }
         },
         "initial_filing": {
           "usd": 25,
@@ -2571,9 +2631,9 @@
         },
         "minimum_tax": null,
         "publication_required": false,
-        "formation_total_usd": 135,
+        "formation_total_usd": 150,
         "yearly_usd": 25,
-        "state_year_one_usd": 160,
+        "state_year_one_usd": 175,
         "every_fee_confirmed": true
       }
     },

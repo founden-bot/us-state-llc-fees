@@ -5,9 +5,9 @@ rank_5yr,state,code,llc_filing_usd,llc_yearly_usd,llc_year_one_state_usd,llc_5yr
 4,"New Mexico",NM,50,0,50,50,495,2026-12-04,https://llcformation.cc/states/new-mexico,https://llcformation.cc/best-llc-service/new-mexico
 5,"Ohio",OH,99,0,99,99,544,2026-11-30,https://llcformation.cc/states/ohio,https://llcformation.cc/best-llc-service/ohio
 6,"Idaho",ID,100,0,100,100,545,2026-11-30,https://llcformation.cc/states/idaho,https://llcformation.cc/best-llc-service/idaho
-7,"South Carolina",SC,110,0,110,110,555,2026-11-30,https://llcformation.cc/states/south-carolina,https://llcformation.cc/best-llc-service/south-carolina
-8,"Hawaii",HI,51,12.5,63.5,113.5,558.5,2026-11-30,https://llcformation.cc/states/hawaii,https://llcformation.cc/best-llc-service/hawaii
-9,"Kentucky",KY,40,15,55,115,560,2026-11-30,https://llcformation.cc/states/kentucky,https://llcformation.cc/best-llc-service/kentucky
+7,"Hawaii",HI,51,12.5,63.5,113.5,558.5,2026-11-30,https://llcformation.cc/states/hawaii,https://llcformation.cc/best-llc-service/hawaii
+8,"Kentucky",KY,40,15,55,115,560,2026-11-30,https://llcformation.cc/states/kentucky,https://llcformation.cc/best-llc-service/kentucky
+9,"South Carolina",SC,125,0,125,125,570,2026-11-30,https://llcformation.cc/states/south-carolina,https://llcformation.cc/best-llc-service/south-carolina
 10,"Iowa",IA,50,15,65,125,570,2026-11-30,https://llcformation.cc/states/iowa,https://llcformation.cc/best-llc-service/iowa
 11,"Montana",MT,35,20,55,135,580,2026-11-30,https://llcformation.cc/states/montana,https://llcformation.cc/best-llc-service/montana
 12,"Utah",UT,59,18,77,149,594,2026-11-30,https://llcformation.cc/states/utah,https://llcformation.cc/best-llc-service/utah
@@ -17,8 +17,8 @@ rank_5yr,state,code,llc_filing_usd,llc_yearly_usd,llc_year_one_state_usd,llc_5yr
 16,"Colorado",CO,50,25,75,175,620,2026-11-30,https://llcformation.cc/states/colorado,https://llcformation.cc/best-llc-service/colorado
 17,"Michigan",MI,50,25,75,175,620,2026-11-30,https://llcformation.cc/states/michigan,https://llcformation.cc/best-llc-service/michigan
 18,"Oklahoma",OK,100,25,125,225,670,2026-11-30,https://llcformation.cc/states/oklahoma,https://llcformation.cc/best-llc-service/oklahoma
-19,"Alabama",AL,225,0,225,225,670,2026-11-30,https://llcformation.cc/states/alabama,https://llcformation.cc/best-llc-service/alabama
-20,"West Virginia",WV,101,26,127,231,676,2026-11-30,https://llcformation.cc/states/west-virginia,https://llcformation.cc/best-llc-service/west-virginia
+19,"West Virginia",WV,101,26,127,231,676,2026-11-30,https://llcformation.cc/states/west-virginia,https://llcformation.cc/best-llc-service/west-virginia
+20,"Alabama",AL,236,0,236,236,681,2026-11-30,https://llcformation.cc/states/alabama,https://llcformation.cc/best-llc-service/alabama
 21,"Wisconsin",WI,130,25,155,255,700,2026-11-30,https://llcformation.cc/states/wisconsin,https://llcformation.cc/best-llc-service/wisconsin
 22,"Louisiana",LA,125,35,160,300,745,2026-11-30,https://llcformation.cc/states/louisiana,https://llcformation.cc/best-llc-service/louisiana
 23,"Texas",TX,300,0,300,300,745,2026-11-30,https://llcformation.cc/states/texas,https://llcformation.cc/best-llc-service/texas
@@ -34,9 +34,9 @@ rank_5yr,state,code,llc_filing_usd,llc_yearly_usd,llc_year_one_state_usd,llc_5yr
 33,"Connecticut",CT,120,80,200,520,965,2026-11-30,https://llcformation.cc/states/connecticut,https://llcformation.cc/best-llc-service/connecticut
 34,"Illinois",IL,150,75,225,525,970,2026-11-30,https://llcformation.cc/states/illinois,https://llcformation.cc/best-llc-service/illinois
 35,"Washington",WA,200,70,270,550,995,2026-11-30,https://llcformation.cc/states/washington,https://llcformation.cc/best-llc-service/washington
-36,"New Hampshire",NH,100,100,200,600,1045,2026-11-30,https://llcformation.cc/states/new-hampshire,https://llcformation.cc/best-llc-service/new-hampshire
-37,"Oregon",OR,100,100,200,600,1045,2026-11-30,https://llcformation.cc/states/oregon,https://llcformation.cc/best-llc-service/oregon
-38,"Maine",ME,175,85,260,600,1045,2026-11-30,https://llcformation.cc/states/maine,https://llcformation.cc/best-llc-service/maine
+36,"Oregon",OR,100,100,200,600,1045,2026-11-30,https://llcformation.cc/states/oregon,https://llcformation.cc/best-llc-service/oregon
+37,"Maine",ME,175,85,260,600,1045,2026-11-30,https://llcformation.cc/states/maine,https://llcformation.cc/best-llc-service/maine
+38,"New Hampshire",NH,102,102,204,612,1057,2026-11-30,https://llcformation.cc/states/new-hampshire,https://llcformation.cc/best-llc-service/new-hampshire
 39,"Arkansas",AR,45,150,195,795,1240,2026-11-30,https://llcformation.cc/states/arkansas,https://llcformation.cc/best-llc-service/arkansas
 40,"Florida",FL,125,138.75,263.75,818.75,1263.75,2026-11-30,https://llcformation.cc/states/florida,https://llcformation.cc/best-llc-service/florida
 41,"District of Columbia",DC,99,150,249,849,1294,2026-11-30,https://llcformation.cc/states/district-of-columbia,https://llcformation.cc/best-llc-service/district-of-columbia

@@ -145,6 +145,13 @@ More 2027 buyer guides built on this dataset:
 - [How to start an LLC in 2027 (6-step guide)](https://llcformation.cc/how-to-start-an-llc)
 - [EIN number cost: $0 IRS vs formation service add-ons](https://llcformation.cc/ein-number-cost)
 
+## For US bookkeepers, CPAs and tax preparers
+
+- Interactive 51-state preparer guide (state UPL rules, client-lowest-cost 3-year ranking, 51-state LLC tax returns, S-corp elections, IRS form signers, and free English/Spanish client handout PDF): [LLCformation.cc/set-up-an-llc-for-a-client](https://llcformation.cc/set-up-an-llc-for-a-client?utm_source=github&utm_medium=readme&utm_campaign=llc-for-a-client-crosslink)
+- All 51 jurisdictions on one printable page (PDF): [Setting-Up-an-LLC-for-a-Client-2027-State-Chart.pdf](https://llcformation.cc/downloads/Setting-Up-an-LLC-for-a-Client-2027-State-Chart.pdf)
+- Companion CC BY 4.0 CSV dataset (`llc-for-a-client-state-rules-2027.csv`, `llc-state-tax-return-2027.csv`, `s-corporation-election-by-state-2027.csv`): [founden-bot/llc-for-a-client-state-rules-2027](https://github.com/founden-bot/llc-for-a-client-state-rules-2027) ([web table](https://founden-bot.github.io/llc-for-a-client-state-rules-2027/))
+- Remote MCP tool: `llc_for_a_client` on `https://llcformation.cc/api/mcp` (zero auth).
+
 ## License
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Credit "LLCformation.cc (llcformation.cc)".

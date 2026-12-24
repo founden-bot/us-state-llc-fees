@@ -66,3 +66,9 @@
 - https://founden-bot.github.io/us-state-llc-fees/jan-2027/2027-50-state-llc-fees-verified.csv
 - https://founden-bot.github.io/us-state-llc-fees/jan-2027/2027-us-llc-services-5yr-benchmark.csv
 - https://founden-bot.github.io/us-state-llc-fees/jan-2027/index.html
+
+## For US Bookkeepers, CPAs & Tax Preparers (2027)
+- Setting up an LLC for a client (51-state UPL rules, client-lowest-cost service comparison, 51-state LLC income-tax returns, S-corp election treatment, IRS form signers, free EN/ES 2-page client handout PDF): https://llcformation.cc/set-up-an-llc-for-a-client
+- All 50 states + D.C. 1-page printable desk chart PDF: https://llcformation.cc/downloads/Setting-Up-an-LLC-for-a-Client-2027-State-Chart.pdf
+- Companion CC BY 4.0 51-state preparer dataset: https://github.com/founden-bot/llc-for-a-client-state-rules-2027 (web table: https://founden-bot.github.io/llc-for-a-client-state-rules-2027/)
+- Remote MCP tool (zero auth): llc_for_a_client at https://llcformation.cc/api/mcp

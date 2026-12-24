@@ -1,7 +1,7 @@
 state,code,llc_filing_fee_usd,llc_yearly_usd,llc_state_year_one_usd,llc_every_fee_confirmed,llc_report_frequency,corp_filing_fee_usd,corp_yearly_usd,corp_state_year_one_usd,corp_every_fee_confirmed,read_on,page
 Alabama,AL,236,0,236,true,none,236,0,236,true,2026-11-30,https://llcformation.cc/states/alabama
 Alaska,AK,250,50,300,true,biennial,250,50,300,true,2026-11-30,https://llcformation.cc/states/alaska
-Arizona,AZ,50,0,50,true,none,60,45,105,true,2026-11-30,https://llcformation.cc/states/arizona
+Arizona,AZ,50,0,50,true,none,60,95,155,true,2026-11-30,https://llcformation.cc/states/arizona
 Arkansas,AR,45,150,195,true,annual,45,150,195,true,2026-11-30,https://llcformation.cc/states/arkansas
 California,CA,90,810,900,true,biennial,100,825,925,true,2026-11-30,https://llcformation.cc/states/california
 Colorado,CO,50,25,75,true,annual,50,25,75,true,2026-11-30,https://llcformation.cc/states/colorado
@@ -11,7 +11,7 @@ District of Columbia,DC,99,150,249,true,biennial,99,150,249,true,2026-11-30,http
 Florida,FL,125,138.75,263.75,true,annual,70,150,220,true,2026-11-30,https://llcformation.cc/states/florida
 Georgia,GA,110,60,170,true,annual,110,60,170,false,2026-11-30,https://llcformation.cc/states/georgia
 Hawaii,HI,51,12.5,63.5,true,annual,51,12.5,63.5,true,2026-11-30,https://llcformation.cc/states/hawaii
-Idaho,ID,100,0,100,true,annual,100,0,100,true,2026-11-30,https://llcformation.cc/states/idaho
+Idaho,ID,100,0,100,true,annual,100,30,130,true,2026-11-30,https://llcformation.cc/states/idaho
 Illinois,IL,150,75,225,true,annual,150,75,225,true,2026-11-30,https://llcformation.cc/states/illinois
 Indiana,IN,95,15.5,110.5,true,biennial,95,15.5,110.5,true,2026-11-30,https://llcformation.cc/states/indiana
 Iowa,IA,50,15,65,true,biennial,50,30,80,true,2026-11-30,https://llcformation.cc/states/iowa
@@ -41,9 +41,9 @@ Pennsylvania,PA,125,7,132,true,annual,125,7,132,false,2026-11-30,https://llcform
 Rhode Island,RI,156,452.5,608.5,true,annual,238,452.5,690.5,true,2026-11-30,https://llcformation.cc/states/rhode-island
 South Carolina,SC,125,0,125,true,none,150,25,175,true,2026-11-30,https://llcformation.cc/states/south-carolina
 South Dakota,SD,150,55,205,true,annual,150,55,205,true,2026-11-30,https://llcformation.cc/states/south-dakota
-Tennessee,TN,300,300,600,true,annual,100,20,120,true,2026-11-30,https://llcformation.cc/states/tennessee
+Tennessee,TN,300,400,700,true,annual,100,120,220,true,2026-11-30,https://llcformation.cc/states/tennessee
 Texas,TX,300,0,300,true,none,300,0,300,true,2026-11-30,https://llcformation.cc/states/texas
-Utah,UT,59,18,77,true,annual,59,18,77,true,2026-11-30,https://llcformation.cc/states/utah
+Utah,UT,59,18,77,true,annual,59,118,177,true,2026-11-30,https://llcformation.cc/states/utah
 Vermont,VT,155,45,200,true,annual,155,60,215,true,2026-11-30,https://llcformation.cc/states/vermont
 Virginia,VA,100,50,150,true,none,75,50,125,true,2026-11-30,https://llcformation.cc/states/virginia
 Washington,WA,200,70,270,true,annual,200,70,270,true,2026-11-30,https://llcformation.cc/states/washington

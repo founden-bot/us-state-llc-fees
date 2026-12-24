@@ -1,7 +1,7 @@
 code,state,llc_initial_usd,llc_annual_usd,llc_5yr_state_total_usd,corp_initial_usd,corp_annual_usd,verified_on,source_url
 AL,"Alabama",236,0,236,236,0,2026-11-30,https://llcformation.cc/states/alabama
 AK,"Alaska",250,50,500,250,50,2026-11-30,https://llcformation.cc/states/alaska
-AZ,"Arizona",50,0,50,60,45,2026-11-30,https://llcformation.cc/states/arizona
+AZ,"Arizona",50,0,50,60,95,2026-11-30,https://llcformation.cc/states/arizona
 AR,"Arkansas",45,150,795,45,150,2026-11-30,https://llcformation.cc/states/arkansas
 CA,"California",90,810,4140,100,825,2026-11-30,https://llcformation.cc/states/california
 CO,"Colorado",50,25,175,50,25,2026-11-30,https://llcformation.cc/states/colorado
@@ -11,7 +11,7 @@ DC,"District of Columbia",99,150,849,99,150,2026-11-30,https://llcformation.cc/s
 FL,"Florida",125,138.75,818.75,70,150,2026-11-30,https://llcformation.cc/states/florida
 GA,"Georgia",110,60,410,110,60,2026-11-30,https://llcformation.cc/states/georgia
 HI,"Hawaii",51,12.5,113.5,51,12.5,2026-11-30,https://llcformation.cc/states/hawaii
-ID,"Idaho",100,0,100,100,0,2026-11-30,https://llcformation.cc/states/idaho
+ID,"Idaho",100,0,100,100,30,2026-11-30,https://llcformation.cc/states/idaho
 IL,"Illinois",150,75,525,150,75,2026-11-30,https://llcformation.cc/states/illinois
 IN,"Indiana",95,15.5,172.5,95,15.5,2026-11-30,https://llcformation.cc/states/indiana
 IA,"Iowa",50,15,125,50,30,2026-11-30,https://llcformation.cc/states/iowa
@@ -41,9 +41,9 @@ PA,"Pennsylvania",125,7,160,125,7,2026-11-30,https://llcformation.cc/states/penn
 RI,"Rhode Island",156,452.5,2418.5,238,452.5,2026-11-30,https://llcformation.cc/states/rhode-island
 SC,"South Carolina",125,0,125,150,25,2026-11-30,https://llcformation.cc/states/south-carolina
 SD,"South Dakota",150,55,425,150,55,2026-11-30,https://llcformation.cc/states/south-dakota
-TN,"Tennessee",300,300,1800,100,20,2026-11-30,https://llcformation.cc/states/tennessee
+TN,"Tennessee",300,400,2300,100,120,2026-11-30,https://llcformation.cc/states/tennessee
 TX,"Texas",300,0,300,300,0,2026-11-30,https://llcformation.cc/states/texas
-UT,"Utah",59,18,149,59,18,2026-11-30,https://llcformation.cc/states/utah
+UT,"Utah",59,18,149,59,118,2026-11-30,https://llcformation.cc/states/utah
 VT,"Vermont",155,45,380,155,60,2026-11-30,https://llcformation.cc/states/vermont
 VA,"Virginia",100,50,350,75,50,2026-11-30,https://llcformation.cc/states/virginia
 WA,"Washington",200,70,550,200,70,2026-11-30,https://llcformation.cc/states/washington

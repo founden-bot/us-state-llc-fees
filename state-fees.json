@@ -2,7 +2,7 @@
   "source": "https://llcformation.cc",
   "license": "CC BY 4.0",
   "read_on": "2026-12-04",
-  "updated_on": "2026-12-23",
+  "updated_on": "2026-12-24",
   "states": [
     {
       "state": "Alabama",
@@ -222,11 +222,17 @@
           "owed_only_if": null,
           "frequency": "annual"
         },
-        "minimum_tax": null,
+        "minimum_tax": {
+          "usd": 50,
+          "what": "Corporate income tax, minimum, owed each year whatever the income (a corporation with more income pays 4.9% of it)",
+          "quote": "taxes in an amount of the greater of fifty dollars or:",
+          "source_url": "https://www.azleg.gov/ars/43/01111.htm",
+          "owed_only_if": null
+        },
         "publication_required": false,
         "formation_total_usd": 60,
-        "yearly_usd": 45,
-        "state_year_one_usd": 105,
+        "yearly_usd": 95,
+        "state_year_one_usd": 155,
         "every_fee_confirmed": true
       }
     },
@@ -857,11 +863,23 @@
           "owed_only_if": null,
           "frequency": "annual"
         },
-        "minimum_tax": null,
+        "minimum_tax": {
+          "usd": 30,
+          "what": "Corporate income tax, minimum $20, and the $10 tax on every income tax return, owed each year by a corporation authorized to do business in Idaho",
+          "quote": "shall not be less than twenty dollars ($20.00)",
+          "source_url": "https://legislature.idaho.gov/statutesrules/idstat/Title63/T63CH30/SECT63-3025/",
+          "owed_only_if": null,
+          "added": {
+            "usd": 10,
+            "what": "the tax Idaho adds to every income tax return",
+            "quote": "Every person required to file an income tax return shall pay a tax of ten dollars ($10.00).",
+            "source_url": "https://legislature.idaho.gov/statutesrules/idstat/Title63/T63CH30/SECT63-3082/"
+          }
+        },
         "publication_required": false,
         "formation_total_usd": 100,
-        "yearly_usd": 0,
-        "state_year_one_usd": 100,
+        "yearly_usd": 30,
+        "state_year_one_usd": 130,
         "every_fee_confirmed": true
       }
     },
@@ -1683,7 +1701,13 @@
           "owed_only_if": null,
           "frequency": "annual"
         },
-        "minimum_tax": null,
+        "minimum_tax": {
+          "usd": 50,
+          "what": "Corporate income tax, minimum, for a corporation doing business in Montana",
+          "quote": "Minimum Tax | $50",
+          "source_url": "https://revenue.mt.gov/taxes/corporate-income-tax",
+          "owed_only_if": "Owed only by a corporation doing business in Montana."
+        },
         "publication_required": false,
         "formation_total_usd": 35,
         "yearly_usd": 20,
@@ -2084,7 +2108,13 @@
           "owed_only_if": null,
           "frequency": "biennial"
         },
-        "minimum_tax": null,
+        "minimum_tax": {
+          "usd": 25,
+          "what": "Yearly LLC filing fee (Form IT-204-LL): $25 for an LLC with one owner and any New York income, gain, loss or deduction; an LLC with several owners pays $25 to $4,500 by its New York gross income",
+          "quote": "If your LLC is treated as a disregarded entity for federal income tax purposes and has any income, gain, loss, or deduction from New York sources, the filing fee is $25.",
+          "source_url": "https://www.tax.ny.gov/forms/current-forms/it/it204lli.htm",
+          "owed_only_if": "Owed only by an LLC with income, gain, loss or deduction from New York sources, so it is in no total."
+        },
         "publication_required": true,
         "publication_what": "New York requires a new LLC to publish a notice of its formation in two newspapers chosen by the county clerk, then file the Certificate of Publication. The newspapers charge their own rates, which vary by county and are not in our totals.",
         "publication_quote": "A Certificate of Publication, with the affidavits of publication of the newspapers annexed thereto, must be submitted to the Department of State, with a $50 filing fee.",
@@ -2404,7 +2434,13 @@
           "owed_only_if": null,
           "frequency": "annual"
         },
-        "minimum_tax": null,
+        "minimum_tax": {
+          "usd": 150,
+          "what": "Corporation excise tax, minimum, for a corporation doing business in Oregon with sales under $500,000",
+          "quote": "Minimum tax, only for excise tax filers: $150.",
+          "source_url": "https://www.oregon.gov/dor/programs/businesses/Pages/corp-requirements.aspx",
+          "owed_only_if": "Owed only by a corporation doing business in Oregon."
+        },
         "publication_required": false,
         "formation_total_usd": 100,
         "yearly_usd": 100,
@@ -2716,11 +2752,17 @@
           "owed_only_if": null,
           "frequency": "annual"
         },
-        "minimum_tax": null,
+        "minimum_tax": {
+          "usd": 100,
+          "what": "Franchise tax, minimum, owed every year by any LLC registered in Tennessee, active or not; more for an LLC with a larger net worth",
+          "quote": "The minimum franchise tax is $100 and is payable if you are incorporated, domesticated, qualified, or otherwise registered through the Secretary of State to do business in Tennessee, regardless of whether the company is active or inactive.",
+          "source_url": "https://www.tn.gov/content/tn/revenue/taxes/franchise---excise-tax.html",
+          "owed_only_if": null
+        },
         "publication_required": false,
         "formation_total_usd": 300,
-        "yearly_usd": 300,
-        "state_year_one_usd": 600,
+        "yearly_usd": 400,
+        "state_year_one_usd": 700,
         "every_fee_confirmed": true
       },
       "c_corp": {
@@ -2741,11 +2783,17 @@
           "owed_only_if": null,
           "frequency": "annual"
         },
-        "minimum_tax": null,
+        "minimum_tax": {
+          "usd": 100,
+          "what": "Franchise tax, minimum, owed every year by any corporation registered in Tennessee, active or not; more for one with a larger net worth",
+          "quote": "The minimum franchise tax is $100 and is payable if you are incorporated, domesticated, qualified, or otherwise registered through the Secretary of State to do business in Tennessee, regardless of whether the company is active or inactive.",
+          "source_url": "https://www.tn.gov/content/tn/revenue/taxes/franchise---excise-tax.html",
+          "owed_only_if": null
+        },
         "publication_required": false,
         "formation_total_usd": 100,
-        "yearly_usd": 20,
-        "state_year_one_usd": 120,
+        "yearly_usd": 120,
+        "state_year_one_usd": 220,
         "every_fee_confirmed": true
       }
     },
@@ -2865,11 +2913,17 @@
           "owed_only_if": null,
           "frequency": "annual"
         },
-        "minimum_tax": null,
+        "minimum_tax": {
+          "usd": 100,
+          "what": "Corporate franchise and income tax, minimum, owed each year whatever the income (a corporation with more income pays 4.45% of it)",
+          "quote": "The minimum tax a corporation shall pay under this chapter is $100.",
+          "source_url": "https://le.utah.gov/xcode/Title59/Chapter7/59-7-S104.html",
+          "owed_only_if": null
+        },
         "publication_required": false,
         "formation_total_usd": 59,
-        "yearly_usd": 18,
-        "state_year_one_usd": 77,
+        "yearly_usd": 118,
+        "state_year_one_usd": 177,
         "every_fee_confirmed": true
       }
     },
@@ -2921,7 +2975,13 @@
           "owed_only_if": null,
           "frequency": "annual"
         },
-        "minimum_tax": null,
+        "minimum_tax": {
+          "usd": 100,
+          "what": "Corporate income tax, minimum, for an active corporation with Vermont receipts under $500,000",
+          "quote": "A minimum tax applies to all active Corporations (including LLCs electing to be taxed as C-Corporations).",
+          "source_url": "https://tax.vermont.gov/business/corporate-income-tax",
+          "owed_only_if": "Owed only by an active corporation; one with no activity files an inactive return and owes none."
+        },
         "publication_required": false,
         "formation_total_usd": 155,
         "yearly_usd": 60,

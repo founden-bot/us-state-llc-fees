@@ -2,7 +2,7 @@
   "source": "https://llcformation.cc",
   "license": "CC BY 4.0",
   "read_on": "2026-12-04",
-  "updated_on": "2026-12-24",
+  "updated_on": "2026-12-25",
   "states": [
     {
       "state": "Alabama",
@@ -1737,10 +1737,10 @@
           "owed_only_if": null
         },
         "report": {
-          "usd": 30,
-          "what": "Biennial Report (LLC)",
-          "quote": "The Biennial Filing fee is $30.00",
-          "source_url": "https://sos.nebraska.gov/sites/default/files/doc/business-services/Corporations/Reinstatement/DLLCReinstatement.pdf",
+          "usd": 25,
+          "what": "Biennial Report (LLC), filed online ($30 on paper)",
+          "quote": "The filing fee for all filings under the Nebraska Uniform Limited Liability Company Act, including amendments and name reservation, shall be thirty dollars if the filing is submitted in writing and twenty-five dollars if the filing is submitted electronically",
+          "source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-192",
           "owed_only_if": null,
           "frequency": "biennial"
         },
@@ -1750,8 +1750,8 @@
         "publication_quote": "Notice of organization, amendment of the certificate of organization, merger, conversion, or domestication must be published three successive weeks in some legal newspaper of general circulation near the designated office of the limited liability company.",
         "publication_source_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=21-193",
         "formation_total_usd": 125,
-        "yearly_usd": 15,
-        "state_year_one_usd": 140,
+        "yearly_usd": 12.5,
+        "state_year_one_usd": 137.5,
         "every_fee_confirmed": false
       },
       "c_corp": {

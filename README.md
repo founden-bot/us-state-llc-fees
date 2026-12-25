@@ -18,7 +18,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24844655.svg)](https://doi.org/10.5281/zenodo.24844655)
 
-What every US state charges to form an LLC or a C-corporation and to keep it each year, with each fee quoted word for word from the state's own page (its Secretary of State, Division of Corporations or tax department) and the day it was read. Last read: 2026-12-04 (statutory fee audit updated 2026-12-24).
+What every US state charges to form an LLC or a C-corporation and to keep it each year, with each fee quoted word for word from the state's own page (its Secretary of State, Division of Corporations or tax department) and the day it was read. Last read: 2026-12-04 (statutory fee audit updated 2026-12-25).
 
 Maintained by [LLCformation.cc](https://llcformation.cc/?utm_source=github&utm_medium=dataset), which adds these fees up with a registered agent, the EIN and Form 5472 for founders who live outside the US, state by state.
 

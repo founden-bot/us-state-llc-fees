@@ -1,25 +1,25 @@
 slug,service,ra_renewal_usd,non_ssn_ein,wy_yr1_usd,wy_yearly_usd,wy_5yr_usd,de_llc_5yr_usd,de_corp_5yr_usd,nm_5yr_usd,fl_5yr_usd,tx_5yr_usd,verified_on,source_url
-betterlegal,"BetterLegal",120,false,579,180,1299,3009,2133,949,1717.75,1199,2026-12-09,https://llcformation.cc/services/betterlegal
-bizee,"Bizee (formerly Incfile)",149,false,160,209,996,2706,1830,646,1414.75,896,2026-12-09,https://llcformation.cc/services/bizee
-bizfilings,"BizFilings",230,false,259,290,1419,3129,2543,1069,1837.75,1319,2026-12-09,https://llcformation.cc/services/bizfilings
-clemta,"Clemta",,false,509,409,2145,3855,2979,1795,2563.75,2045,2026-12-09,https://llcformation.cc/services/clemta
-clerky,"Clerky",,true,487,,,,,,,,2026-12-09,https://llcformation.cc/services/clerky
-corpnet,"CorpNet",149,false,408,209,1244,2954,2078,894,1662.75,1144,2026-12-09,https://llcformation.cc/services/corpnet
-doola,"doola",,true,457,357,1885,3595,2719,1535,2303.75,1785,2026-12-09,https://llcformation.cc/services/doola
-firstbase,"Firstbase",299,true,558,359,1994,3704,2828,1644,2412.75,1894,2026-12-09,https://llcformation.cc/services/firstbase
-globalfy,"Globalfy",,false,748,648,3340,5050,4174,2990,3758.75,3240,2026-12-11,https://llcformation.cc/services/globalfy
-inc-authority,"Inc Authority",249,false,160,309,1396,3106,2230,1046,1814.75,1296,2026-12-09,https://llcformation.cc/services/inc-authority
-kick-start-companies,"Kick Start Companies",,false,160,,,,,,,,2026-12-11,https://llcformation.cc/services/kick-start-companies
-legalzoom,"LegalZoom",249,true,409,309,1645,3355,2479,1295,2063.75,1545,2026-12-09,https://llcformation.cc/services/legalzoom
-llc-attorney,"LLC Attorney",179.88,true,388.88,239.88,1348.4,3058.4,2182.4,998.4,1767.15,1248.4,2026-12-09,https://llcformation.cc/services/llc-attorney
-mycompanyworks,"MyCompanyWorks",99,true,338,159,974,2684,1808,624,1392.75,874,2026-12-09,https://llcformation.cc/services/mycompanyworks
-new-business-filing,"New Business Filing",,false,,,,,,,,,2026-12-01,https://llcformation.cc/services/new-business-filing
-nonresident-tax,"Nonresident Tax",,true,359,259,1395,3105,2729,1045,1813.75,1295,2026-12-11,https://llcformation.cc/services/nonresident-tax
-northwest,"Northwest Registered Agent",,false,199,,,,,,,,2026-11-30,https://llcformation.cc/services/northwest
-rocket-lawyer,"Rocket Lawyer",125,false,434,334,1770,3480,2604,1420,2188.75,1670,2026-11-30,https://llcformation.cc/services/rocket-lawyer
-startfleet,"StartFleet",329,true,509,389,2065,3775,2899,1715,2483.75,1965,2026-12-09,https://llcformation.cc/services/startfleet
-stripe-atlas,"Stripe Atlas",100,true,560,160,1200,2900,2025,900,1593.75,900,2026-12-09,https://llcformation.cc/services/stripe-atlas
-swyft-filings,"Swyft Filings",,false,,,,,,,,,2026-12-09,https://llcformation.cc/services/swyft-filings
-tailor-brands,"Tailor Brands",199,true,359,259,1395,3105,2229,1045,1813.75,1295,2026-12-09,https://llcformation.cc/services/tailor-brands
-zenbusiness,"ZenBusiness",199,false,259,259,1295,3005,2129,945,1713.75,1195,2026-12-09,https://llcformation.cc/services/zenbusiness
-zenind,"Zenind",99,true,259,159,895,2605,1729,545,1313.75,795,2026-12-09,https://llcformation.cc/services/zenind
+betterlegal,BetterLegal,120,false,579,180,1299,3009,2133,949,1717.75,1199,2026-12-09,https://llcformation.cc/services/betterlegal
+bizee,Bizee (formerly Incfile),149,false,160,209,996,2706,,646,1414.75,896,2026-12-09,https://llcformation.cc/services/bizee
+bizfilings,BizFilings,220,false,479,280,1599,3309,2723,1249,2017.75,1499,2026-12-09,https://llcformation.cc/services/bizfilings
+clemta,Clemta,0,false,509,409,2145,3855,2979,1795,2563.75,2045,2026-12-09,https://llcformation.cc/services/clemta
+clerky,Clerky,,true,,,,,,,,,2026-12-09,https://llcformation.cc/services/clerky
+corpnet,CorpNet,149,false,379,209,1215,2925,2049,865,1633.75,1115,2026-12-09,https://llcformation.cc/services/corpnet
+doola,doola,0,true,457,357,1885,3595,2719,1535,2303.75,1785,2026-12-09,https://llcformation.cc/services/doola
+firstbase,Firstbase,299,true,558,359,1994,3704,2828,,,,2026-12-09,https://llcformation.cc/services/firstbase
+globalfy,Globalfy,0,false,748,648,3340,5050,4174,2990,3758.75,3240,2026-12-11,https://llcformation.cc/services/globalfy
+inc-authority,Inc Authority,249,false,160,309,1396,3106,2230,1046,1814.75,1296,2026-12-09,https://llcformation.cc/services/inc-authority
+kick-start-companies,Kick Start Companies,,false,,,,,,,,,2026-12-11,https://llcformation.cc/services/kick-start-companies
+legalzoom,LegalZoom,249,true,409,309,1645,3355,2479,1295,2063.75,1545,2026-12-09,https://llcformation.cc/services/legalzoom
+llc-attorney,LLC Attorney,179.88,true,388.88,239.88,1348.4,3058.4,2182.4,998.4,1767.15,1248.4,2026-12-09,https://llcformation.cc/services/llc-attorney
+mycompanyworks,MyCompanyWorks,99,true,338,159,974,2684,1808,624,1392.75,874,2026-12-09,https://llcformation.cc/services/mycompanyworks
+new-business-filing,New Business Filing,,false,,,,,,,,,2026-12-01,https://llcformation.cc/services/new-business-filing
+nonresident-tax,Nonresident Tax,0,true,369,259,1405,3115,2740,,,,2026-12-11,https://llcformation.cc/services/nonresident-tax
+northwest,Northwest Registered Agent,125,false,199,185,939,2649,,589,1357.75,839,2026-11-30,https://llcformation.cc/services/northwest
+rocket-lawyer,Rocket Lawyer,125,false,534,434,2270,3980,3104,1920,2688.75,2170,2026-11-30,https://llcformation.cc/services/rocket-lawyer
+startfleet,StartFleet,329,true,509,389,2065,3775,2899,,2483.75,,2026-12-09,https://llcformation.cc/services/startfleet
+stripe-atlas,Stripe Atlas,,true,,,,2900,2025,,,,2026-12-09,https://llcformation.cc/services/stripe-atlas
+swyft-filings,Swyft Filings,596,false,756,656,3380,5090,4214,3030,3798.75,3280,2026-12-09,https://llcformation.cc/services/swyft-filings
+tailor-brands,Tailor Brands,199,true,359,259,1395,3105,,1045,1813.75,1295,2026-12-09,https://llcformation.cc/services/tailor-brands
+zenbusiness,ZenBusiness,199,false,259,259,1295,3005,2129,945,1713.75,1195,2026-12-09,https://llcformation.cc/services/zenbusiness
+zenind,Zenind,99,true,268.2,159,904.2,2621,1744.95,549.6,1320,820.5,2026-12-09,https://llcformation.cc/services/zenind

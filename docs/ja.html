@@ -45,7 +45,7 @@
           <option value="FL">フロリダ州 (設立 $125 + 年 $138.75)</option>
           <option value="TX">テキサス州 (設立 $300 + 年 $0)</option>
           <option value="NV">ネバダ州 (設立 $225 + 年 $350)</option>
-          <option value="CA">カリフォルニア州 (設立 $90 + 年 $810)</option>
+          <option value="CA">カリフォルニア州 (設立 $90 + 初年 $410、翌年から年 $810)</option>
         </select>
       </div>
       <div class="card">
@@ -84,7 +84,7 @@
   <script>
     const STATES = {
       WY:{n:'ワイオミング州',f:100,a:60}, NM:{n:'ニューメキシコ州',f:50,a:0}, DE:{n:'デラウェア州',f:110,a:400},
-      FL:{n:'フロリダ州',f:125,a:138.75}, TX:{n:'テキサス州',f:300,a:0}, NV:{n:'ネバダ州',f:225,a:350}, CA:{n:'カリフォルニア州',f:90,a:810}
+      FL:{n:'フロリダ州',f:125,a:138.75}, TX:{n:'テキサス州',f:300,a:0}, NV:{n:'ネバダ州',f:225,a:350}, CA:{n:'カリフォルニア州',f:90,a:810,d:400}
     };
     const SVCS = {
       zenind:{n:'Zenind',y1:99,yr:99}, mycompanyworks:{n:'MyCompanyWorks',y1:178,yr:99},
@@ -95,7 +95,7 @@
     function calc(){
       const st = STATES[document.getElementById('state').value];
       const sv = SVCS[document.getElementById('service').value];
-      const s5 = st.f + st.a * 5;
+      const s5 = st.f + st.a * 5 - (st.d || 0);
       const y1 = st.f + sv.y1;
       const t5 = s5 + sv.y1 + sv.yr * 4;
       document.getElementById('k-state').textContent = fmt(s5);

@@ -338,12 +338,19 @@
           "what": "Annual LLC tax (Franchise Tax Board), owed by every LLC doing business or organized in California, even with no activity, until cancelled",
           "quote": "Every LLC that is doing business or organized in California must pay an annual tax of $800.",
           "source_url": "https://www.ftb.ca.gov/file/business/types/limited-liability-company/index.html",
-          "owed_only_if": null
+          "owed_only_if": null,
+          "first_year": {
+            "usd": 400,
+            "for_first_tax_years_from": "2027-01-01",
+            "until": "2030-01-01",
+            "quote": "For taxable years beginning on or after January 1, 2027, and before January 1, 2030, every limited liability company required to file a return under Section 18633.5 shall, instead of the amount specified in Section 23153, pay the annual tax to this state in the amount of four hundred dollars ($400) for its first taxable year.",
+            "source_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=RTC&sectionNum=17941"
+          }
         },
         "publication_required": false,
         "formation_total_usd": 90,
         "yearly_usd": 810,
-        "state_year_one_usd": 900,
+        "state_year_one_usd": 500,
         "every_fee_confirmed": true
       },
       "c_corp": {
@@ -369,12 +376,19 @@
           "what": "Minimum franchise tax (Franchise Tax Board), owed by every corporation incorporated, registered or doing business in California",
           "quote": "Your minimum franchise tax ($800) is due the first quarter of each accounting period",
           "source_url": "https://www.ftb.ca.gov/file/business/types/corporations/c-corporations.html",
-          "owed_only_if": null
+          "owed_only_if": null,
+          "first_year": {
+            "usd": 0,
+            "for_first_tax_years_from": null,
+            "until": null,
+            "quote": "Newly incorporated or qualified corporations are not required to pay the minimum franchise tax in their first year",
+            "source_url": "https://www.ftb.ca.gov/file/business/types/corporations/c-corporations.html"
+          }
         },
         "publication_required": false,
         "formation_total_usd": 100,
         "yearly_usd": 825,
-        "state_year_one_usd": 925,
+        "state_year_one_usd": 125,
         "every_fee_confirmed": true
       }
     },

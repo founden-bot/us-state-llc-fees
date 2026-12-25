@@ -10,7 +10,7 @@
 - Wyoming LLC: $100 initial filing + $60/yr minimum annual report = $400 over 5 years (saves $1,710 vs Delaware).
 - New Mexico LLC: $50 initial filing + $0/yr annual report = $50 over 5 years (lowest statutory US total).
 - Texas LLC: $300 initial filing + $0/yr franchise tax below threshold = $300 over 5 years.
-- California LLC: $90 initial filing + $800/yr minimum franchise tax + $20 biennial = $4,140 over 5 years.
+- California LLC that starts in 2027: $90 initial filing + $400 tax for its first year ($800 a year after it) + $20 biennial statement = $3,740 over 5 years.
 - Foreign-owned single-member US LLCs: annual IRS Form 5472 + pro-forma Form 1120 required ($25,000 penalty per missed/late return). Forming in December 2026: request a Jan 1, 2027 delayed effective date (or file Jan 2) to avoid a short-year 2026 Form 5472.
 
 ## Core Interactive Pages on LLCformation.cc

@@ -295,3 +295,14 @@ Permanent Internet Archive open-data editions (verified December 2026 official s
 - **Deutsch:** [US-LLC zum 1. Januar 2027 gründen](https://llcformation.cc/de/us-llc-gruenden-kosten?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-de#januar-2027)
 - **العربية:** [تكلفة تأسيس شركة LLC في أمريكا (1 يناير 2027)](https://llcformation.cc/ar/taklufat-tasis-llc-fi-amrika?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-ar#january-2027)
 - **Multilingual Structured Dataset (CC BY 4.0):** [Hugging Face `llcformation/us-llc-jan1-2027-multilingual-latam-eu-guide`](https://huggingface.co/datasets/llcformation/us-llc-jan1-2027-multilingual-latam-eu-guide)
+
+## 2027 Desk Reference for Cross-Border Accountants, Bookkeepers, Agencies & Founder Newsletters
+
+Advising repeat US or non-US founders in January 2027? Share or embed these primary-source references:
+
+- **Advisor Desk Reference & Embeddable Calculator (HTML):** https://founden-bot.github.io/us-llc-fees-2027/advisor-2027.html
+- **CPA & Bookkeeper 51-State UPL Rules + Printable Client Handoff PDF (EN/ES):** https://llcformation.cc/set-up-an-llc-for-a-client?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **EIN Without SSN/ITIN (Revised Dec 2026 IRS Form SS-4 Line 7d & Fax-TIN):** https://llcformation.cc/non-us-founders/ein-without-ssn?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **IRS Form 5472 + Pro Forma 1120 ($25,000 Penalty Trigger) & Free Browser-Only Filler:** https://llcformation.cc/non-us-founders/form-5472?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **Formation Service 1-Year & 5-Year Comparison:** https://llcformation.cc/services?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor
+- **Registered-Agent Renewal Comparison ($45/yr to $596/yr):** https://llcformation.cc/registered-agents?utm_source=github&utm_medium=intermediary&utm_campaign=jan2027_advisor

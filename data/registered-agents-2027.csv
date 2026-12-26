@@ -1,0 +1,26 @@
+slug,name,all_50_states,states_only,first_year_included_with_formation,first_year_usd,annual_renewal_usd,five_year_usd,prepaid_usd,prepaid_years,prepaid_per_year_usd,accepts_non_us,read_on,llcformation_url
+prime-registered-agent,"Prime Registered Agent",false,"CA",false,45,45,225,,,,true,2026-12-21,https://llcformation.cc/services/prime-registered-agent?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+incparadise,"IncParadise",true,,false,89,89,445,169,3,56,true,2026-12-20,https://llcformation.cc/services/incparadise?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+mycompanyworks,"MyCompanyWorks",true,,false,99,99,495,,,,true,2026-12-20,https://llcformation.cc/services/mycompanyworks?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+zenind,"Zenind",true,,false,99,99,495,,,,true,2026-12-20,https://llcformation.cc/services/zenind?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+delaware-business-incorporators,"Delaware Business Incorporators",false,"DE",true,0,100,400,,,,true,2026-12-20,https://llcformation.cc/services/delaware-business-incorporators?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+stripe-atlas,"Stripe Atlas",false,"DE",true,0,100,400,,,,true,2026-12-20,https://llcformation.cc/services/stripe-atlas?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+filenow,"Filenow",true,,false,119,119,595,,,,,2026-12-20,https://llcformation.cc/services/filenow?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+betterlegal,"BetterLegal",true,,false,120,120,600,,,,false,2026-12-20,https://llcformation.cc/services/betterlegal?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+northwest,"Northwest Registered Agent",true,,true,0,125,500,,,,true,2026-12-24,https://llcformation.cc/services/northwest?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+incorp,"InCorp Services",true,,false,129,129,645,435,5,87,true,2026-12-20,https://llcformation.cc/services/incorp?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+myllc,"MyLLC.com",true,,false,129,129,645,435,5,87,,2026-12-19,https://llcformation.cc/services/myllc?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+bizee,"Bizee (formerly Incfile)",true,,true,0,149,596,,,,true,2026-12-20,https://llcformation.cc/services/bizee?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+clear-formation,"ClearFormation",true,,true,0,149,596,,,,true,2026-12-20,https://llcformation.cc/services/clear-formation?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+corpnet,"CorpNet",true,,false,149,149,745,,,,true,2026-12-20,https://llcformation.cc/services/corpnet?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+llc-attorney,"LLC Attorney",true,,false,179.88,179.88,899.4,,,,true,2026-12-20,https://llcformation.cc/services/llc-attorney?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+namecheap,"Namecheap",true,,false,199,199,995,,,,true,2026-12-20,https://llcformation.cc/services/namecheap?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+tailor-brands,"Tailor Brands",true,,false,199,199,995,,,,true,2026-12-20,https://llcformation.cc/services/tailor-brands?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+zenbusiness,"ZenBusiness",true,,false,99,199,895,,,,true,2026-12-20,https://llcformation.cc/services/zenbusiness?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+registered-agents-inc,"Registered Agents Inc",true,,true,0,200,800,,,,,2026-12-20,https://llcformation.cc/services/registered-agents-inc?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+bizfilings,"BizFilings",true,,false,220,220,1100,,,,true,2026-12-20,https://llcformation.cc/services/bizfilings?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+inc-authority,"Inc Authority",true,,true,0,249,996,,,,true,2026-12-20,https://llcformation.cc/services/inc-authority?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+legalzoom,"LegalZoom",true,,false,249,249,1245,,,,true,2026-12-20,https://llcformation.cc/services/legalzoom?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+firstbase,"Firstbase",false,"DE,WY",false,299,299,1495,,,,true,2026-12-20,https://llcformation.cc/services/firstbase?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+startfleet,"StartFleet",false,"WY,DE,FL",true,0,329,1316,,,,true,2026-12-20,https://llcformation.cc/services/startfleet?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+swyft-filings,"Swyft Filings",true,,false,596,596,2980,,,,true,2026-12-20,https://llcformation.cc/services/swyft-filings?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027

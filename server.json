@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "cc.llcformation/us-llc-fees",
   "title": "LLCformation.cc US LLC & C-Corp Fee Calculator",
-  "description": "Verified 2027 US LLC & C-corp state fees, 51-state bookkeeper/tax-preparer UPL rules, state LLC tax returns, S-corp elections, IRS Form 5472 & 1099-NEC, and 22-service comparisons.",
-  "version": "1.3.0",
+  "description": "Verified 2027 US LLC & C-corp state fees, live 51-state approval times & Jan 1 office closures, 2027 True Cost & S-Corp break-even calculator, 51-state CPA UPL rules, IRS Form 5472 & 1099-NEC, and 22-service comparisons.",
+  "version": "1.4.0",
   "websiteUrl": "https://llcformation.cc",
   "repository": {
     "url": "https://github.com/founden-bot/us-state-llc-fees",

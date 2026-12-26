@@ -1,0 +1,1441 @@
+{
+ "read": "2026-12-26",
+ "license": "CC BY 4.0",
+ "source": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc",
+ "states": [
+  {
+   "code": "AL",
+   "state": "Alabama",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "The Secretary of State's LLC page and current formation form state no processing time; the form says a filing takes effect on the date the office receives it."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=alabama"
+  },
+  {
+   "code": "AK",
+   "state": "Alaska",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": {
+    "says": "3 weeks",
+    "about": "A paper (hard copy) Articles of Organization may take up to this long from the day it is received.",
+    "quote": "If submitting hard copy, processing times may be up to 3 weeks from the date received.",
+    "source": "https://www.commerce.alaska.gov/web/Portals/5/pub/corp0484.pdf"
+   },
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": {
+    "about": "Paper filings may be delayed from October to February because of renewals.",
+    "online_filing_shut": null,
+    "quote": "Between October and February, the processing time may be delayed due to renewals.",
+    "source": "https://www.commerce.alaska.gov/web/Portals/5/pub/corp0484.pdf"
+   },
+   "notes": [
+    "The three weeks is a ceiling for paper filings and may be exceeded between October and February."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=alaska"
+  },
+  {
+   "code": "AZ",
+   "state": "Arizona",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "12 days",
+    "about": "Regular review of a new LLC, counted from the day after the state receives it, on its chart of December 26, 2026.",
+    "quote": "1 LLCs - new filings - all 1 day 6 days 12 days",
+    "source": "https://arizonabusinesscenter.azcc.gov/processingTimes"
+   },
+   "mail": {
+    "says": "12 days",
+    "about": "Regular review of a new LLC, counted from the day after the state receives it, on its chart of December 26, 2026.",
+    "quote": "1 LLCs - new filings - all 1 day 6 days 12 days",
+    "source": "https://arizonabusinesscenter.azcc.gov/processingTimes"
+   },
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 35,
+     "speed": "6 days",
+     "about": "The fee page says typically 3 to 5 days; the state's chart of December 26 says 6 now.",
+     "source": "https://azcc.gov/faqs/BusinessServicesFAQs"
+    },
+    {
+     "usd": 100,
+     "speed": "next business day",
+     "about": "Next Day service: processed by 5:00pm the next business day if received by 5:00pm.",
+     "source": "https://azcc.gov/corporations/accelerated-services"
+    },
+    {
+     "usd": 200,
+     "speed": "same day",
+     "about": "Same Day service: processed by 5:00pm the same day if received by 10:00am.",
+     "source": "https://azcc.gov/corporations/accelerated-services"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "A 2-hour review costs $400 more. The clock on a paid review starts once the statutory agent has accepted the appointment."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=arizona"
+  },
+  {
+   "code": "AR",
+   "state": "Arkansas",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "1 to 3 business days",
+    "about": "Anticipated filing time for online corporation and LLC filings, given heavy volume.",
+    "quote": "All online filings: 1-3 business days.",
+    "source": "https://www.sos.arkansas.gov/business-commercial-services-bcs/for-new-business"
+   },
+   "mail": {
+    "says": "1 to 3 business days",
+    "about": "Anticipated filing time for mailed corporation and LLC filings, counted after they are received.",
+    "quote": "All mailed in documents: 1-3 business days after received",
+    "source": "https://www.sos.arkansas.gov/business-commercial-services-bcs/for-new-business"
+   },
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=arkansas"
+  },
+  {
+   "code": "CA",
+   "state": "California",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": {
+    "filings_received": "2026-12-22",
+    "as_of": "2026-12-24",
+    "which": "sent online",
+    "about": "The state says it is now reviewing online LLC formations on this date (mail: December 11, 2026; in person: December 17, 2026).",
+    "quote": "Formations/Registrations: 12/22/2026: 12/17/2026: 12/11/2026",
+    "source": "https://www.sos.ca.gov/business-programs/business-entities/processing-dates"
+   },
+   "faster_review": [
+    {
+     "usd": 350,
+     "speed": "24 hours",
+     "about": "24-Hour Filing Service, online or drop-off in Sacramento, excluding weekends and holidays.",
+     "source": "https://www.sos.ca.gov/business-programs/business-entities/service-options"
+    },
+    {
+     "usd": 750,
+     "speed": "same day",
+     "about": "Same Day Filing Service; the document must be received by 9:30 a.m.",
+     "source": "https://www.sos.ca.gov/business-programs/business-entities/service-options"
+    }
+   ],
+   "around_january_1": {
+    "about": "Processing takes longer at the end of the fiscal and calendar years.",
+    "online_filing_shut": null,
+    "quote": "As significantly more requests are submitted at the end of the fiscal and calendar years, the processing time for all requests takes longer.",
+    "source": "https://www.sos.ca.gov/business-programs/business-entities/processing-dates"
+   },
+   "notes": [
+    "California publishes the received date it is working on, not a number of days."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=california"
+  },
+  {
+   "code": "CO",
+   "state": "Colorado",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "At once",
+    "about": "A document submitted online is filed and processed as soon as payment is confirmed.",
+    "quote": "Documents submitted online are filed in real-time, which means that the document is immediately processed after you receive your payment confirmation.",
+    "source": "https://www.sos.state.co.us/pubs/business/FAQs/filing.html"
+   },
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "LLC Articles of Organization are filed online only, so there is no mail time or paid expedite for them."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=colorado"
+  },
+  {
+   "code": "CT",
+   "state": "Connecticut",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "At once",
+    "about": "Most filings on the state's website are accepted automatically; it gives no time for the ones a person has to look at.",
+    "quote": "Most filings made on Business.CT.gov are automatically accepted, so expedited service is unnecessary.",
+    "source": "https://business.ct.gov/knowledge-base/articles/expedited-services"
+   },
+   "mail": null,
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 50,
+     "speed": "24 hours",
+     "about": "Expedited Service per transaction, on top of the filing fee; a period ending on a day the office is closed runs to the next business day.",
+     "source": "https://business.ct.gov/-/media/businessonestop/allexpeditedservicepdf.pdf"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "Paper forms sent by post take much longer, says the state, and cannot be sped up."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=connecticut"
+  },
+  {
+   "code": "DE",
+   "state": "Delaware",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 50,
+     "speed": "next business day (24-hour)",
+     "about": "24-Hour service for a domestic LLC formation, on top of the $110 filing fee.",
+     "source": "https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf"
+    },
+    {
+     "usd": 100,
+     "speed": "same day",
+     "about": "Same Day service for a domestic LLC formation, received before 2:00pm Eastern.",
+     "source": "https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf"
+    },
+    {
+     "usd": 500,
+     "speed": "2 hours",
+     "about": "Priority 2 service, received before 7:00pm Eastern.",
+     "source": "https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "The Division's current FAQ says regular processing time varies with volume and gives no figure.",
+    "A 1-hour service costs $1,000."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=delaware"
+  },
+  {
+   "code": "DC",
+   "state": "District of Columbia",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "5 business days",
+    "about": "For a filing without a paid speed-up.",
+    "quote": "will process non-expedited filings within five (5) business days from the date of submission",
+    "source": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs"
+   },
+   "mail": null,
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 50,
+     "speed": "3 days",
+     "about": "Online.",
+     "source": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs"
+    },
+    {
+     "usd": 100,
+     "speed": "next business day",
+     "about": "Online; done by the end of the next business day.",
+     "source": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=district-of-columbia"
+  },
+  {
+   "code": "FL",
+   "state": "Florida",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": {
+    "filings_received": "2026-12-20",
+    "as_of": "2026-12-22",
+    "which": "sent online",
+    "about": "New LLCs sent online are processed up to this day, mailed ones up to December 17; the state updated the board on December 22, 2026.",
+    "quote": "New Florida Business Entity Filings – Submitted Online: 12/20/26",
+    "source": "https://dos.fl.gov/sunbiz/document-processing-dates/"
+   },
+   "faster_review": [],
+   "around_january_1": {
+    "about": "Online LLC filings are not processed until 8 a.m. on December 28, and all online filing is shut from 5 p.m. on December 30, 2026 until 8 a.m. on January 4, 2027.",
+    "online_filing_shut": {
+     "from": "2026-12-30",
+     "to": "2027-01-04"
+    },
+    "quote": "will be unavailable from 5:00 PM, December 30, 2026, until 8:00 AM, January 4, 2027.",
+    "source": "https://dos.fl.gov/sunbiz/"
+   },
+   "notes": [
+    "Florida sells no faster review. It lets a new LLC ask for a start date up to five business days before the day it files, or up to 90 days after."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=florida"
+  },
+  {
+   "code": "GA",
+   "state": "Georgia",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "7 business days",
+    "about": "About this long, depending on how busy the office is.",
+    "quote": "online filings are generally processed in approximately 7 business days",
+    "source": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity"
+   },
+   "mail": {
+    "says": "15 business days",
+    "about": "About this long from the day the paper form arrives.",
+    "quote": "paper filings are generally processed in approximately 15 business days from date of receipt by the Corporations Division",
+    "source": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity"
+   },
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 120,
+     "speed": "2 business days",
+     "about": "Expedited processing of an LLC registration, on top of the filing fee.",
+     "source": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity"
+    },
+    {
+     "usd": 275,
+     "speed": "same business day",
+     "about": "Same business day processing if submitted before noon, on top of the filing fee.",
+     "source": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "A one-hour review of a paper form costs $1,200 more."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=georgia"
+  },
+  {
+   "code": "HI",
+   "state": "Hawaii",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "The Business Registration Division moved to a new filing system on July 6, 2026, says to expect delays, and states no processing time.",
+    "Expedited review is currently not available, although the LLC fee page still lists a $25 expedited fee."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=hawaii"
+  },
+  {
+   "code": "ID",
+   "state": "Idaho",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "3 to 5 days",
+    "about": "Business filings in general, counted from the day of filing.",
+    "quote": "Business Filings are currently being processed approximately 3-5 days from the date of filing.",
+    "source": "https://sos.idaho.gov/business-resources/business-faq/"
+   },
+   "mail": {
+    "says": "3 to 5 days",
+    "about": "Business filings in general, counted from the day of filing.",
+    "quote": "Business Filings are currently being processed approximately 3-5 days from the date of filing.",
+    "source": "https://sos.idaho.gov/business-resources/business-faq/"
+   },
+   "working_on": {
+    "filings_received": "2026-12-22",
+    "as_of": "2026-12-26",
+    "which": "all filings",
+    "about": "The state says it has processed business filings received through this day.",
+    "quote": "BUSINESS PROCESSED THROUGH DATE 12/22/2026",
+    "source": "https://sosbiz.idaho.gov/ProcessedThroughDate.html"
+   },
+   "faster_review": [
+    {
+     "usd": 40,
+     "speed": "8 business hours",
+     "about": "Typically, says the state.",
+     "source": "https://archive.sos.idaho.gov/CORP/forms/LLC/LLC%20Cert%20Org.pdf"
+    },
+    {
+     "usd": 100,
+     "speed": "same day",
+     "about": "Asked for by 1 p.m. Mountain Time.",
+     "source": "https://archive.sos.idaho.gov/CORP/forms/LLC/LLC%20Cert%20Org.pdf"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=idaho"
+  },
+  {
+   "code": "IL",
+   "state": "Illinois",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "10 business days",
+    "about": "The longest the state says its online review takes without the paid service.",
+    "quote": "means that your submission will be reviewed within 10 business days.",
+    "source": "https://apps.ilsos.gov/llcarticles/expedited.do"
+   },
+   "mail": null,
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 100,
+     "speed": "24 business hours",
+     "about": "On top of the $150 fee, also online.",
+     "source": "https://www.ilsos.gov/content/dam/publications/pdf_publications/c334.pdf"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=illinois"
+  },
+  {
+   "code": "IN",
+   "state": "Indiana",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "Indiana's Secretary of State prints no current time. Its last report that names one, for 2021, says online filings take minutes to hours and paper ones 1 to 2 business days."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=indiana"
+  },
+  {
+   "code": "IA",
+   "state": "Iowa",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 15,
+     "speed": "5 business days",
+     "about": "Expedited surcharge per document, added to the filing fee.",
+     "source": "https://sos.iowa.gov/businesses/preclearance-and-expedited-services"
+    },
+    {
+     "usd": 50,
+     "speed": "2 business days",
+     "about": "Expedited surcharge per document, added to the filing fee.",
+     "source": "https://sos.iowa.gov/businesses/preclearance-and-expedited-services"
+    },
+    {
+     "usd": 125,
+     "speed": "same business day",
+     "about": "Expedited surcharge per document, added to the filing fee.",
+     "source": "https://sos.iowa.gov/businesses/preclearance-and-expedited-services"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "The state also sells a one hour service for $200.",
+    "Expedite requests are made in person or through the filing upload on Fast Track Filing."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=iowa"
+  },
+  {
+   "code": "KS",
+   "state": "Kansas",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "At once",
+    "about": "Online business registrations take effect at once.",
+    "quote": "The business filing is effective immediately.",
+    "source": "https://ksbiz.kansas.gov/register-your-business/"
+   },
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "The state gives no approval time for paper filings; it says to allow 3 to 5 days from the date of filing to receive the certified copy."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=kansas"
+  },
+  {
+   "code": "KY",
+   "state": "Kentucky",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "1 to 3 business days",
+    "about": "Usually the same day, and up to three business days.",
+    "quote": "documents are usually processed the same day they are received, but it may take up to three business days.",
+    "source": "https://www.sos.ky.gov/bus/business-filings/Pages/FAQs.aspx"
+   },
+   "mail": {
+    "says": "1 to 3 business days",
+    "about": "Usually the same day, and up to three business days.",
+    "quote": "documents are usually processed the same day they are received, but it may take up to three business days.",
+    "source": "https://www.sos.ky.gov/bus/business-filings/Pages/FAQs.aspx"
+   },
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=kentucky"
+  },
+  {
+   "code": "LA",
+   "state": "Louisiana",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 35,
+     "speed": "24 hours",
+     "about": "On top of the filing fee.",
+     "source": "https://www.sos.la.gov/business-services/file-business-documents"
+    },
+    {
+     "usd": 60,
+     "speed": "while you wait",
+     "about": "At the office counter.",
+     "source": "https://www.sos.la.gov/business-services/file-business-documents"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "The state prints no time for a filing without the extra fee."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=louisiana"
+  },
+  {
+   "code": "ME",
+   "state": "Maine",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "2 to 7 business days",
+    "about": "The office's current processing time for corporate filings, with no separate LLC figure.",
+    "quote": "Corporate filing processing time is currently 2 - 7 business days.",
+    "source": "https://www.maine.gov/sos/corporations-commissions"
+   },
+   "mail": {
+    "says": "2 to 7 business days",
+    "about": "The office's current processing time for corporate filings, with no separate figure for paper.",
+    "quote": "Corporate filing processing time is currently 2 - 7 business days.",
+    "source": "https://www.maine.gov/sos/corporations-commissions"
+   },
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 50,
+     "speed": "next business day",
+     "about": "24-hour expedited filing, added to the filing fee.",
+     "source": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc6.pdf"
+    },
+    {
+     "usd": 100,
+     "speed": "same business day",
+     "about": "Immediate expedited filing, added to the filing fee.",
+     "source": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc6.pdf"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "The office warns that expedited filings may be delayed because of high volume."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=maine"
+  },
+  {
+   "code": "MD",
+   "state": "Maryland",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "The month after next",
+    "about": "Without the $50 expedite fee an online filing is first reviewed in the second calendar month after it is sent: one sent in December waits until February.",
+    "quote": "Filings without an expedited fee will be reviewed during the second calendar month after submission.",
+    "source": "https://egov.maryland.gov/BusinessExpress/home/ProcessingTimes"
+   },
+   "mail": {
+    "says": "8 weeks",
+    "about": "Non-expedited paper filings are reviewed within this time of receipt.",
+    "quote": "Non-expedited hard copy filings are reviewed within eight weeks of receipt.",
+    "source": "https://egov.maryland.gov/BusinessExpress/home/ProcessingTimes"
+   },
+   "working_on": {
+    "filings_received": "2026-12-10",
+    "as_of": "2026-12-26",
+    "which": "sent online with the fee",
+    "about": "New LLCs sent online with the $50 expedite fee: the oldest ones under review came in on this day.",
+    "quote": "Articles of Organization for Maryland Limited Liability Company 12/10/2026",
+    "source": "https://egov.maryland.gov/BusinessExpress/home/ProcessingTimes"
+   },
+   "faster_review": [
+    {
+     "usd": 50,
+     "speed": "7 to 14 business days",
+     "about": "Online. Never reviewed before the seventh business day.",
+     "source": "https://egov.maryland.gov/BusinessExpress/Payment/FeesSchedule"
+    },
+    {
+     "usd": 325,
+     "speed": "3 hours",
+     "about": "Online, sent before 2:30 p.m. on a business day.",
+     "source": "https://egov.maryland.gov/BusinessExpress/home/ProcessingTimes"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "Once approved, the LLC counts from the day it was first sent in, as long as nothing had to be corrected."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=maryland"
+  },
+  {
+   "code": "MA",
+   "state": "Massachusetts",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "The state prints no processing time for a new LLC. Every online or fax filing already carries its $20 expedite charge."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=massachusetts"
+  },
+  {
+   "code": "MI",
+   "state": "Michigan",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "10 business days",
+    "about": "The longest the state says a review takes without the paid service.",
+    "quote": "Review times can take up to 10 business days for non-expedited submissions.",
+    "source": "https://www.michigan.gov/lara/bureau-list/cscl/corps/how-do-i/renewals/restore-my-llc"
+   },
+   "mail": null,
+   "working_on": {
+    "filings_received": "2026-12-19",
+    "as_of": "2026-12-26",
+    "which": "all filings",
+    "about": "New business filings are processed up to this day, as the state showed on December 26, 2026.",
+    "quote": "Business Filings are processed through 12/19/2026.",
+    "source": "https://michigan.gov/corpentitysearch"
+   },
+   "faster_review": [
+    {
+     "usd": 50,
+     "speed": "24 hours",
+     "about": "For a new company's formation papers.",
+     "source": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/701-0725.pdf"
+    },
+    {
+     "usd": 100,
+     "speed": "same day",
+     "about": "Received by 1 p.m. Eastern.",
+     "source": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/701-0725.pdf"
+    },
+    {
+     "usd": 500,
+     "speed": "2 hours",
+     "about": "Received by 3 p.m. Eastern.",
+     "source": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/701-0725.pdf"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=michigan"
+  },
+  {
+   "code": "MN",
+   "state": "Minnesota",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "2 to 5 business days",
+    "about": "Eligible filings submitted online, which the state treats as expedited.",
+    "quote": "Eligible filings submitted online are expedited, typically processed within 2–5 business days",
+    "source": "https://sos.mn.gov/business-liens/business-filing-and-certification-fee-schedule/"
+   },
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "Filings made in person by appointment are processed while you wait, at the same fee as online.",
+    "Filings by mail are not expedited and the state gives no time for them."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=minnesota"
+  },
+  {
+   "code": "MS",
+   "state": "Mississippi",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "24 hours",
+    "about": "For a filing a person has to review; some paid for online are approved at once.",
+    "quote": "This should occur within 24 hours of submission.",
+    "source": "https://www.sos.ms.gov/business-services/business-faqs"
+   },
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "New LLCs are filed online only."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=mississippi"
+  },
+  {
+   "code": "MO",
+   "state": "Missouri",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "The state says many of its online filings are processed immediately after submission, but gives no time for a new LLC in particular."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=missouri"
+  },
+  {
+   "code": "MT",
+   "state": "Montana",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 20,
+     "speed": "24 hours",
+     "about": "24-hour priority handling, added to the filing fee",
+     "source": "https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf"
+    },
+    {
+     "usd": 100,
+     "speed": "1 hour",
+     "about": "1-hour expedite, added to the filing fee",
+     "source": "https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "Montana takes new LLC filings online only, and its current pages state no standard review time."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=montana"
+  },
+  {
+   "code": "NE",
+   "state": "Nebraska",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "Nebraska moved to a new online filing system on December 7, 2026, and its page for that system states no processing time.",
+    "Older pages of the previous eDelivery system (1 to 2 business days, or about a week at busy times) were left out as out of date."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=nebraska"
+  },
+  {
+   "code": "NV",
+   "state": "Nevada",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "Same day",
+    "about": "Most filings made on the state's portal are processed the same day.",
+    "quote": "will be processed the same day for no additional charge",
+    "source": "https://www.nvsos.gov/sos/businesses/processing-dates"
+   },
+   "mail": null,
+   "working_on": {
+    "filings_received": "2026-12-21",
+    "as_of": "2026-12-23",
+    "which": "sent by mail",
+    "about": "New filings that came in by mail are processed up to this day; the state updated the board on December 23, 2026.",
+    "quote": "New Filings: 12/23/2026: 12/21/2026",
+    "source": "https://www.nvsos.gov/sos/businesses/processing-dates"
+   },
+   "faster_review": [
+    {
+     "usd": 125,
+     "speed": "24 hours",
+     "about": "For a form sent on paper.",
+     "source": "https://bizhub.nv.gov/cms-webhook-bff/uploads/bizhub/LLC_Formation_V4_1_9e5c396592.pdf"
+    },
+    {
+     "usd": 500,
+     "speed": "2 hours",
+     "about": "For a form sent on paper.",
+     "source": "https://bizhub.nv.gov/cms-webhook-bff/uploads/bizhub/LLC_Formation_V4_1_9e5c396592.pdf"
+    },
+    {
+     "usd": 1000,
+     "speed": "1 hour",
+     "about": "For a form sent on paper.",
+     "source": "https://bizhub.nv.gov/cms-webhook-bff/uploads/bizhub/LLC_Formation_V4_1_9e5c396592.pdf"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "The board is for paper filings; Nevada's own portal needs no paid speed-up."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=nevada"
+  },
+  {
+   "code": "NH",
+   "state": "New Hampshire",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "2 to 3 business days",
+    "about": "The average on December 24, 2026.",
+    "quote": "As of 12/24/26, the average processing time is 2-3 business days.",
+    "source": "https://quickstart.sos.nh.gov/online"
+   },
+   "mail": null,
+   "working_on": {
+    "filings_received": "2026-12-21",
+    "as_of": "2026-12-24",
+    "which": "sent online",
+    "about": "Online filings are processed up to this day; the state wrote it on December 24, 2026.",
+    "quote": "Today, we are processing online filings received on 12/21/26.",
+    "source": "https://quickstart.sos.nh.gov/online"
+   },
+   "faster_review": [
+    {
+     "usd": 25,
+     "speed": "faster, in person",
+     "about": "Only at the office counter in Concord, for a filing already waiting; the state prints no time for it.",
+     "source": "https://quickstart.sos.nh.gov/online"
+    }
+   ],
+   "around_january_1": {
+    "about": "The office is closed on Friday, January 1, 2027.",
+    "online_filing_shut": null,
+    "quote": "Offices will also be closed on Friday, January 1, 2027 for the New Year's Day holiday.",
+    "source": "https://quickstart.sos.nh.gov/online"
+   },
+   "notes": [],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=new-hampshire"
+  },
+  {
+   "code": "NJ",
+   "state": "New Jersey",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 25,
+     "speed": "8.5 business hours",
+     "about": "Expedited service, per LLC filing, by the fax filing service or over the counter",
+     "source": "https://www.nj.gov/treasury/revenue/fees.shtml"
+    },
+    {
+     "usd": 50,
+     "speed": "same business day",
+     "about": "Same-day service by the fax filing service",
+     "source": "https://www.nj.gov/treasury/revenue/fees.shtml"
+    },
+    {
+     "usd": 500,
+     "speed": "2 hours",
+     "about": "2-hour service, per document",
+     "source": "https://www.nj.gov/treasury/revenue/fees.shtml"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "New Jersey's fee schedule lists faster service for over-the-counter and fax filings, not for its standard online formation; a 1-hour service costs $1,000."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=new-jersey"
+  },
+  {
+   "code": "NM",
+   "state": "New Mexico",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "New LLCs are filed online only, and the state prints no processing time."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=new-mexico"
+  },
+  {
+   "code": "NY",
+   "state": "New York",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": {
+    "says": "7 business days",
+    "about": "New York's average for Articles of Organization without a paid speed-up.",
+    "quote": "Average Processing Time:: 7 Business Days",
+    "source": "https://www.businessexpress.ny.gov/app/answers/cms/a_id/2443/kw/domestic%20LLC"
+   },
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 25,
+     "speed": "24 hours",
+     "about": "For a form sent on paper; weekends and holidays do not count.",
+     "source": "https://dos.ny.gov/expedited-handling-services-division-corporations"
+    },
+    {
+     "usd": 75,
+     "speed": "same day",
+     "about": "Asked for by noon.",
+     "source": "https://dos.ny.gov/expedited-handling-services-division-corporations"
+    },
+    {
+     "usd": 150,
+     "speed": "2 hours",
+     "about": "Handed in or faxed by 2:30 p.m.",
+     "source": "https://dos.ny.gov/expedited-handling-services-division-corporations"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "New York charges no speed-up fee for filing online and emails the filing receipt as soon as the form is filed, but prints no time for how long it takes to file it."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=new-york"
+  },
+  {
+   "code": "NC",
+   "state": "North Carolina",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "5 to 7 business days",
+    "about": "Turnaround for creating a new business entity; the state says online is always faster.",
+    "quote": "Entity Creation – 5-7 business days",
+    "source": "https://sosnc.gov/divisions/business_registration"
+   },
+   "mail": null,
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 100,
+     "speed": "24 hours",
+     "about": "Filed within 24 hours of receipt, excluding weekends and holidays, added to the filing fee",
+     "source": "https://sosnc.gov/fees"
+    },
+    {
+     "usd": 200,
+     "speed": "same business day",
+     "about": "Filed by the end of the same business day if received by 12:00 noon Eastern, added to the filing fee",
+     "source": "https://sosnc.gov/fees"
+    }
+   ],
+   "around_january_1": {
+    "about": "The office is closed December 24, 25 and 28, 2026 and January 1, 2027.",
+    "online_filing_shut": null,
+    "quote": "The Department will be closed for State holidays on Thursday, Friday, and Monday, December 24, 25, and 28, 2026. The Department will also be closed on New Year's Day, Friday, January 1, 2027.",
+    "source": "https://sosnc.gov/divisions/business_registration"
+   },
+   "notes": [
+    "North Carolina states one time for new entities and does not give a separate figure for paper filings."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=north-carolina"
+  },
+  {
+   "code": "ND",
+   "state": "North Dakota",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "North Dakota's official pages state no processing time for a new LLC."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=north-dakota"
+  },
+  {
+   "code": "OH",
+   "state": "Ohio",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "1 to 2 business days",
+    "about": "Most filings, said the Secretary of State on December 14, 2026.",
+    "quote": "most filings are processed within one - two business days",
+    "source": "https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-14"
+   },
+   "mail": {
+    "says": "3 to 7 business days",
+    "about": "Regular service on the paper form.",
+    "quote": "Processing Time: 3-7 business days.",
+    "source": "https://www.ohiosos.gov/assets/610.pdf"
+   },
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 100,
+     "speed": "2 business days",
+     "about": "By mail, in person or online.",
+     "source": "https://www.ohiosos.gov/assets/business-start-a-llc.pdf"
+    },
+    {
+     "usd": 200,
+     "speed": "1 business day",
+     "about": "In person or online.",
+     "source": "https://www.ohiosos.gov/assets/business-start-a-llc.pdf"
+    },
+    {
+     "usd": 300,
+     "speed": "4 hours",
+     "about": "In person or online, handed in by 1 p.m.",
+     "source": "https://www.ohiosos.gov/assets/business-start-a-llc.pdf"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=ohio"
+  },
+  {
+   "code": "OK",
+   "state": "Oklahoma",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "Oklahoma's official pages state no processing time for an online or mailed LLC filing."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=oklahoma"
+  },
+  {
+   "code": "OR",
+   "state": "Oregon",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "1 to 3 business days",
+    "about": "Estimated time for new and renewal business registry filings made online.",
+    "quote": "Online Filings (New and Renewal): Estimated Time: Business Registry: 1-3 Business Days",
+    "source": "https://sos.oregon.gov/business/Pages/corporation-division-help.aspx"
+   },
+   "mail": null,
+   "working_on": {
+    "filings_received": "2026-12-17",
+    "as_of": "2026-12-24",
+    "which": "sent by mail",
+    "about": "Mailed or faxed business registry filings now being processed, by the day received.",
+    "quote": "Mail/Fax Service: Processing Date: Business Registry: 12/17/2026",
+    "source": "https://sos.oregon.gov/business/Pages/corporation-division-help.aspx"
+   },
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "Oregon's delivery page says online registrations are processed the same or the next business day, while its status box says 1 to 3 business days.",
+    "Allow 7 to 10 days for mail delivery on top of the queue for mailed filings."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=oregon"
+  },
+  {
+   "code": "PA",
+   "state": "Pennsylvania",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "1 business day",
+    "about": "Average time for business filings from May 2025, as the Department of State reported on January 7, 2026.",
+    "quote": "Sustaining average processing times of one business day for business filings since May 2025.",
+    "source": "https://www.pa.gov/agencies/dos/newsroom/dos-cuts-licensing-and-business-processing-time-in-2025"
+   },
+   "mail": null,
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 100,
+     "speed": "same day",
+     "about": "Received before 10:00 a.m., added to the filing fee",
+     "source": "https://www.pa.gov/agencies/dos/programs/business/fees-and-payments"
+    },
+    {
+     "usd": 300,
+     "speed": "3 hours",
+     "about": "Received before 2:00 p.m., added to the filing fee",
+     "source": "https://www.pa.gov/agencies/dos/programs/business/fees-and-payments"
+    },
+    {
+     "usd": 1000,
+     "speed": "1 hour",
+     "about": "Received before 4:00 p.m., added to the filing fee",
+     "source": "https://www.pa.gov/agencies/dos/programs/business/fees-and-payments"
+    }
+   ],
+   "around_january_1": {
+    "about": "The office closes at noon on December 31 and stays closed on January 1.",
+    "online_filing_shut": null,
+    "quote": "The Bureau will be closing at 12PM on Thursday, Dec 24th and Thursday, Dec 31st, and closed on Friday, December 25th and Friday, January 1st",
+    "source": "https://file.dos.pa.gov/"
+   },
+   "notes": [
+    "The one business day is the average the state reported in January 2026, not a live queue. Paid reviews are not taken by mail."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=pennsylvania"
+  },
+  {
+   "code": "RI",
+   "state": "Rhode Island",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "1 to 3 business days",
+    "about": "Time to process a business registration filing with the Department of State.",
+    "quote": "Your filing may take between one to three business days to process.",
+    "source": "https://www.sos.ri.gov/divisions/business-services/ri-business/start-your-rhode-island-business"
+   },
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "Rhode Island's LLC filing guide says all filings are processed within two business days."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=rhode-island"
+  },
+  {
+   "code": "SC",
+   "state": "South Carolina",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "24 to 48 business hours",
+    "about": "Online applications to the Secretary of State, including LLC filings, are returned filed within this many business hours.",
+    "quote": "Once you submit your online application, you should receive your filed documents back within 24 - 48 business hours.",
+    "source": "https://scbos.sc.gov/business-compliance/registrations/registering-secretary-state"
+   },
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "The time comes from South Carolina Business One Stop, the state's business portal, and is counted in business hours.",
+    "The state gives no number of days for filings sent by mail."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=south-carolina"
+  },
+  {
+   "code": "SD",
+   "state": "South Dakota",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "At once",
+    "about": "Online filings, including LLC formations, are processed at once.",
+    "quote": "Online filings are processed immediately.",
+    "source": "https://sdsos.gov/business-services/corporations/contact.aspx"
+   },
+   "mail": {
+    "says": "1 to 3 business days",
+    "about": "New filings sent on paper, on average.",
+    "quote": "On average, new paper filings are processed within 1-3 business days.",
+    "source": "https://sdsos.gov/business-services/corporations/contact.aspx"
+   },
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 50,
+     "speed": "no set time",
+     "about": "Expedited service; the state gives no number of hours or days.",
+     "source": "https://sdsos.gov/general-information/filing-fees.aspx"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "A paper filing that could have been made online costs $15 more."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=south-dakota"
+  },
+  {
+   "code": "TN",
+   "state": "Tennessee",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "The Tennessee pages we could read state no processing time for a new LLC."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=tennessee"
+  },
+  {
+   "code": "TX",
+   "state": "Texas",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 50,
+     "speed": "typically 2-3 business days",
+     "about": "Standard expedited: reviewed before regular submissions, on top of the filing fee.",
+     "source": "https://www.sos.texas.gov/business/fee-schedule/texas-express"
+    },
+    {
+     "usd": 500,
+     "speed": "next business day",
+     "about": "Texas Express next-day review for filings received by noon, on top of the filing fee.",
+     "source": "https://www.sos.texas.gov/business/fee-schedule/texas-express"
+    },
+    {
+     "usd": 750,
+     "speed": "same day",
+     "about": "Texas Express same-day review for filings received by noon, on top of the filing fee.",
+     "source": "https://www.sos.texas.gov/business/fee-schedule/texas-express"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "The Texas pages we read state no processing time for a filing without an expedite fee.",
+    "The expedite times are periods of review and do not guarantee that the filing is accepted."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=texas"
+  },
+  {
+   "code": "UT",
+   "state": "Utah",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "At once",
+    "about": "Most online filings go through at once; a name conflict, an attachment or a tax review sends one to a person, which takes 5 to 7 business days.",
+    "quote": "Please note that most filings are processed immediately, however some require manual review",
+    "source": "https://businessregistration.utah.gov/"
+   },
+   "mail": {
+    "says": "5 to 7 business days",
+    "about": "Paper filings and any filing a person has to review.",
+    "quote": "For submissions that require manual review please allow 5 to 7 business days from receipt for processing.",
+    "source": "https://businessregistration.utah.gov/"
+   },
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [
+    "The state's fee list prices a faster review at $75 a filing, without printing how fast."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=utah"
+  },
+  {
+   "code": "VT",
+   "state": "Vermont",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "1 business day",
+    "about": "Online LLC formation; the state says it normally takes less than this.",
+    "quote": "Online filing normally takes less than 1 business day.",
+    "source": "https://sos.vermont.gov/business-services/business-filings/domestic-formation/llc"
+   },
+   "mail": {
+    "says": "7 to 10 business days",
+    "about": "Processing of any filing received by mail.",
+    "quote": "Please allow 7-10 business days for the processing of any filings received by mail.",
+    "source": "https://sos.vermont.gov/business-services/business-filings/domestic-formation/llc"
+   },
+   "working_on": null,
+   "faster_review": [],
+   "around_january_1": null,
+   "notes": [],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=vermont"
+  },
+  {
+   "code": "VA",
+   "state": "Virginia",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": null,
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 100,
+     "speed": "next business day",
+     "about": "Next-day review of an online filing sent by 2 PM Eastern: the state answers by 4 PM the following business day. It asks $50 or $100, by the kind of filing.",
+     "source": "https://www.scc.virginia.gov/businesses/about-the-clerks-office/expedited-services/"
+    },
+    {
+     "usd": 200,
+     "speed": "same business day",
+     "about": "Same-day review of an online filing sent by 10 AM Eastern: the state answers by 4 PM.",
+     "source": "https://www.scc.virginia.gov/businesses/about-the-clerks-office/expedited-services/"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "Virginia prints no ordinary review time on the pages we could read.",
+    "A paper filing cannot be expedited."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=virginia"
+  },
+  {
+   "code": "WA",
+   "state": "Washington",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "5 business days",
+    "about": "Standard staff review of an online submission, typically.",
+    "quote": "STANDARD processing review for online submissions are typically finalized within five business days.",
+    "source": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/online-filing-system-tools-resources"
+   },
+   "mail": {
+    "says": "7 to 10 business days",
+    "about": "Standard processing from receipt of the order; longer when volumes are high.",
+    "quote": "Standard processing: Typically processed 7 to 10 business days of receiving your order (subject to longer processing times based on volumes).",
+    "source": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services"
+   },
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 100,
+     "speed": "within three business days",
+     "about": "Online expedite, per submitted item.",
+     "source": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/online-filing-system-tools-resources"
+    },
+    {
+     "usd": 150,
+     "speed": "same day, in person",
+     "about": "Same-day service at the Tumwater or Cheney counter, per business entity.",
+     "source": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services"
+    }
+   ],
+   "around_january_1": {
+    "about": "The Corporations and Charities Division is closed on January 1, 2027.",
+    "online_filing_shut": null,
+    "quote": "Friday, January 1, 2027 Closed: New Year's Day",
+    "source": "https://www.sos.wa.gov/corporations-charities/contact-us"
+   },
+   "notes": [
+    "The 7 to 10 business days is the state's general standard time, which it does not label as mail only."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=washington"
+  },
+  {
+   "code": "WV",
+   "state": "West Virginia",
+   "read_on": "2026-12-26",
+   "online": null,
+   "mail": {
+    "says": "5 to 10 business days",
+    "about": "Standard processing at no extra cost, as listed on the paper order request form.",
+    "quote": "Standard (5-10 business days) - No additional cost",
+    "source": "https://sos.wv.gov/media/269/download?inline="
+   },
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 25,
+     "speed": "24 hours",
+     "about": "Added to the filing fee.",
+     "source": "https://sos.wv.gov/business/general-information/expedite-service"
+    },
+    {
+     "usd": 250,
+     "speed": "2 hours",
+     "about": "Added to the filing fee.",
+     "source": "https://sos.wv.gov/business/general-information/expedite-service"
+    },
+    {
+     "usd": 500,
+     "speed": "1 hour",
+     "about": "Added to the filing fee.",
+     "source": "https://sos.wv.gov/business/general-information/expedite-service"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "The state gives no separate time for filings made online."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=west-virginia"
+  },
+  {
+   "code": "WI",
+   "state": "Wisconsin",
+   "read_on": "2026-12-26",
+   "online": {
+    "says": "At once",
+    "about": "Online filings are in most cases accepted on receipt.",
+    "quote": "In most cases, your filing will be accepted upon receipt and you will receive notice immediately.",
+    "source": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/FileOnline.aspx"
+   },
+   "mail": null,
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 100,
+     "speed": "next business day",
+     "about": "Expedited service, added to the filing fee.",
+     "source": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/FAQ.aspx"
+    },
+    {
+     "usd": 250,
+     "speed": "4 hours",
+     "about": "In person at the Madison counter.",
+     "source": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Fees.aspx"
+    },
+    {
+     "usd": 500,
+     "speed": "1 hour",
+     "about": "In person at the Madison counter.",
+     "source": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Fees.aspx"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [
+    "The state states no processing time for filings sent by mail."
+   ],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=wisconsin"
+  },
+  {
+   "code": "WY",
+   "state": "Wyoming",
+   "read_on": "2026-11-30",
+   "online": {
+    "says": "At once",
+    "about": "An LLC filed online is active immediately.",
+    "quote": "When filed online, the business entity is active immediately.",
+    "source": "https://sos.wyo.gov/faqs.aspx?root=BUS"
+   },
+   "mail": {
+    "says": "15 business days",
+    "about": "The longest the state says a mailed filing takes; they are reviewed in the order received.",
+    "quote": "Documents received through the mail are reviewed in the order they are received with a maximum processing time of fifteen (15) business days.",
+    "source": "https://sos.wyo.gov/faqs.aspx?root=BUS"
+   },
+   "working_on": null,
+   "faster_review": [
+    {
+     "usd": 700,
+     "speed": "next business day",
+     "about": "Expedited filing service, added to the filing fee.",
+     "source": "https://sos.wyo.gov/Business/docs/BusinessFees.pdf"
+    },
+    {
+     "usd": 1400,
+     "speed": "same business day",
+     "about": "Expedited filing service, added to the filing fee.",
+     "source": "https://sos.wyo.gov/Business/docs/BusinessFees.pdf"
+    }
+   ],
+   "around_january_1": null,
+   "notes": [],
+   "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=wyoming"
+  }
+ ]
+}

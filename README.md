@@ -1,6 +1,25 @@
 # US state LLC and C-corp fees, all 50 states and DC
 
 
+## How long each state takes to approve an LLC right now (read December 26, 2026)
+
+- **At once or the same day, filed online:** Colorado, Connecticut, Kansas, South Dakota, Utah, Wisconsin, Wyoming and Nevada.
+- **21 of the 29 states that print a time** say five business days or less.
+- **Slowest:** Maryland, the month after next, unless you pay for faster review.
+
+All 51, with the filings each office is working on today, the price of going faster and the state's own words: [data/llc-filing-times.csv](data/llc-filing-times.csv) · [data/llc-filing-times.json](data/llc-filing-times.json) · [pick your state](https://llcformation.cc/how-long-does-it-take-to-form-an-llc?utm_source=github&utm_medium=dataset&utm_campaign=llc-filing-times). The same table on [Hugging Face](https://huggingface.co/datasets/llcformation/llc-filing-times-by-state).
+
+### Offices that shut or slow down around January 1, 2027
+
+- **Florida:** [Online LLC filings are not processed until 8 a.m. on December 28, and all online filing is shut from 5 p.m. on December 30, 2026 until 8 a.m. on January 4, 2027](https://dos.fl.gov/sunbiz/).
+- **Pennsylvania:** [The office closes at noon on December 31 and stays closed on January 1](https://file.dos.pa.gov/).
+- **New Hampshire:** [The office is closed on Friday, January 1, 2027](https://quickstart.sos.nh.gov/online).
+- **Washington:** [The Corporations and Charities Division is closed on January 1, 2027](https://www.sos.wa.gov/corporations-charities/contact-us).
+- **North Carolina:** [The office is closed December 24, 25 and 28, 2026 and January 1, 2027](https://sosnc.gov/divisions/business_registration).
+- **Alaska:** [Paper filings may be delayed from October to February because of renewals](https://www.commerce.alaska.gov/web/Portals/5/pub/corp0484.pdf).
+- **California:** [Processing takes longer at the end of the fiscal and calendar years](https://www.sos.ca.gov/business-programs/business-entities/processing-dates).
+- **The IRS:** its EIN website [gives out no numbers](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number) from 2 p.m. Eastern time on Tuesday, December 29, 2026 to 6 a.m. on Monday, January 4, 2027. Form SS-4 by fax still works.
+
 ## Remote MCP Server v1.2.1 & Verified 2027 Open Benchmarks (19 Dec 2026)
 
 - **Zero-Auth Remote MCP Server (v1.2.1, 22 tools):** `https://llcformation.cc/api/mcp` · Server Card: https://llcformation.cc/.well-known/mcp/server-card.json · Smithery config: [smithery.yaml](smithery.yaml) · Registry manifest: [server.json](server.json)
@@ -34,6 +53,7 @@ Download the 4-page 2027 benchmark report combining all 50 states + DC statutory
 ## Files
 
 - `state-fees.csv`: one row per state with the LLC and C-corp filing fee, the yearly state fees, the state's year one, whether every fee is confirmed, the day it was read and the state's page on LLCformation.cc.
+- `data/llc-filing-times.csv` and `.json`: how long each state takes to approve a new LLC, in its own words, with the page and the day it was read.
 - `state-5yr-ranking.csv`: all 49 fully confirmed US jurisdictions ranked by 5-year LLC state fees and 5-year total with a registered agent, with links to each state's fee breakdown and 2027 service ranking.
 - `state-fees.json`: the same, with each fee's own words (`quote`), the official page it was read on (`source_url`), what it is for, and when it is owed only in some cases (`owed_only_if`). Where the state adds a charge to an online filing, `added` holds that charge with its own quote, and `usd` includes it.
 

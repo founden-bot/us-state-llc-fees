@@ -285,3 +285,13 @@ Permanent Internet Archive open-data editions (verified December 2026 official s
 - **Français (Créer une LLC aux États-Unis 2027):** https://github.com/founden-bot/non-us-founder-us-llc-stripe-data/blob/main/pdfs/LLCformation-Guide-2027-Creer-LLC-Etats-Unis-FR.pdf | Live guide: https://llcformation.cc/fr/creer-une-llc-aux-usa?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
 - **All 62 State-vs-State 5-Year Statutory Cost Rankings:** https://llcformation.cc/compare?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
 - **Post-LLC Bookkeeping, Form 5472 & Banking Stack:** https://llcformation.cc/post-llc-stack?utm_source=github&utm_medium=readme&utm_campaign=archive-2027
+
+
+## Non-English January 1, 2027 US LLC Guides & Interactive Calculators (ES, PT, FR, DE, AR)
+
+- **Español (Latinoamérica y España):** [Calculadora interactiva 1 de enero 2027](https://founden-bot.github.io/us-llc-fees-2027/es-enero-2027.html) · [Guía PDF 2 páginas](https://founden-bot.github.io/us-llc-fees-2027/guia-llc-eeuu-1-enero-2027-latam-espana.pdf) · [LLCformation.cc/es](https://llcformation.cc/es?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-es#enero-2027)
+- **Português (Brasil e Portugal):** [Calculadora interativa 1º de janeiro 2027](https://founden-bot.github.io/us-llc-fees-2027/pt-janeiro-2027.html) · [Guia PDF 2 páginas](https://founden-bot.github.io/us-llc-fees-2027/guia-llc-eua-1-janeiro-2027-brasil-portugal.pdf) · [LLCformation.cc/pt](https://llcformation.cc/pt/abrir-llc-nos-eua?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-pt#janeiro-2027)
+- **Français:** [Créer une LLC aux USA au 1er janvier 2027](https://llcformation.cc/fr/creer-une-llc-aux-usa?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-fr#janvier-2027)
+- **Deutsch:** [US-LLC zum 1. Januar 2027 gründen](https://llcformation.cc/de/us-llc-gruenden-kosten?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-de#januar-2027)
+- **العربية:** [تكلفة تأسيس شركة LLC في أمريكا (1 يناير 2027)](https://llcformation.cc/ar/taklufat-tasis-llc-fi-amrika?utm_source=github&utm_medium=readme&utm_campaign=jan1-2027-ar#january-2027)
+- **Multilingual Structured Dataset (CC BY 4.0):** [Hugging Face `llcformation/us-llc-jan1-2027-multilingual-latam-eu-guide`](https://huggingface.co/datasets/llcformation/us-llc-jan1-2027-multilingual-latam-eu-guide)

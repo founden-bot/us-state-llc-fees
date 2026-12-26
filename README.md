@@ -3,8 +3,9 @@
 
 ## How long each state takes to approve an LLC right now (read December 26, 2026)
 
-- **At once or the same day, filed online:** Colorado, Connecticut, Kansas, South Dakota, Utah, Wisconsin, Wyoming and Nevada.
-- **21 of the 29 states that print a time** say five business days or less.
+- **At once or the same day, filed online:** Colorado, Connecticut, Kansas, South Dakota, Utah, Wisconsin and Nevada.
+- **Offline now:** Wyoming. The state took its filing site down on December 20, 2026 after a cyberattack and has given no date for its return: [what to do, and the states that still file](https://llcformation.cc/wyoming-secretary-of-state-down?utm_source=github&utm_medium=dataset&utm_campaign=llc-filing-times).
+- **20 of the 28 states that print a time** say five business days or less.
 - **Slowest:** Maryland, the month after next, unless you pay for faster review.
 
 All 51, with the filings each office is working on today, the price of going faster and the state's own words: [data/llc-filing-times.csv](data/llc-filing-times.csv) · [data/llc-filing-times.json](data/llc-filing-times.json) · [pick your state](https://llcformation.cc/how-long-does-it-take-to-form-an-llc?utm_source=github&utm_medium=dataset&utm_campaign=llc-filing-times). The same table on [Hugging Face](https://huggingface.co/datasets/llcformation/llc-filing-times-by-state).
@@ -12,6 +13,7 @@ All 51, with the filings each office is working on today, the price of going fas
 ### Offices that shut or slow down around January 1, 2027
 
 - **Florida:** [Online LLC filings are not processed until 8 a.m. on December 28, and all online filing is shut from 5 p.m. on December 30, 2026 until 8 a.m. on January 4, 2027](https://dos.fl.gov/sunbiz/).
+- **Colorado:** [Online business filing is off for yearly maintenance from 11:30 p.m. on December 31, 2026 until noon on January 1, 2027. The state says to file earlier and pick a start date if you need one](https://coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261222YearEnd.html).
 - **Pennsylvania:** [The office closes at noon on December 31 and stays closed on January 1](https://file.dos.pa.gov/).
 - **New Hampshire:** [The office is closed on Friday, January 1, 2027](https://quickstart.sos.nh.gov/online).
 - **Washington:** [The Corporations and Charities Division is closed on January 1, 2027](https://www.sos.wa.gov/corporations-charities/contact-us).

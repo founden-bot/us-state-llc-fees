@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "cc.llcformation/us-llc-fees",
-  "title": "LLCformation.cc US LLC & C-Corp Fee Calculator",
-  "description": "Verified 2027 US LLC & C-corp state fees, live 51-state approval times & Jan 1 office closures, 2027 True Cost & S-Corp break-even calculator, 51-state CPA UPL rules, IRS Form 5472 & 1099-NEC, and 22-service comparisons.",
-  "version": "1.4.0",
-  "websiteUrl": "https://llcformation.cc",
+  "description": "US LLC fees and filing times by state, read on state pages; leaving LegalZoom or Bizee; tax forms.",
+  "title": "LLCformation.cc: US LLC costs, filing times, tax forms, leaving a service",
   "repository": {
     "url": "https://github.com/founden-bot/us-state-llc-fees",
     "source": "github"
   },
+  "version": "1.5.0",
+  "websiteUrl": "https://llcformation.cc",
   "remotes": [
     {
       "type": "streamable-http",

@@ -158,7 +158,12 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
-   "around_january_1": null,
+   "around_january_1": {
+    "about": "Online business filing is off for yearly maintenance from 11:30 p.m. on December 31, 2026 until noon on January 1, 2027. The state says to file earlier and pick a start date if you need one.",
+    "online_filing_shut": null,
+    "quote": "Due to yearly maintenance, online filing applications for all businesses will be unavailable from 11:30 PM on Thursday, December 31 until 12:00 PM on Friday, January 1.",
+    "source": "https://coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261222YearEnd.html"
+   },
    "notes": [
     "LLC Articles of Organization are filed online only, so there is no mail time or paid expedite for them."
    ],
@@ -1407,10 +1412,10 @@
    "state": "Wyoming",
    "read_on": "2026-11-30",
    "online": {
-    "says": "At once",
-    "about": "An LLC filed online is active immediately.",
-    "quote": "When filed online, the business entity is active immediately.",
-    "source": "https://sos.wyo.gov/faqs.aspx?root=BUS"
+    "says": "Offline now",
+    "about": "Wyoming cannot take new LLC filings online right now: the state took its servers offline on December 20 after a cyberattack, and has given no date for their return.",
+    "quote": "We are aware of a disruption affecting this service and are actively working to restore it as quickly as possible.",
+    "source": "https://sos.wyo.gov/"
    },
    "mail": {
     "says": "15 business days",

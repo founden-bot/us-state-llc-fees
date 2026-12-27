@@ -1,5 +1,5 @@
 {
- "read": "2026-12-26",
+ "read": "2026-12-27",
  "license": "CC BY 4.0",
  "source": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc",
  "states": [
@@ -109,14 +109,14 @@
   {
    "code": "CA",
    "state": "California",
-   "read_on": "2026-12-26",
+   "read_on": "2026-12-27",
    "online": null,
    "mail": null,
    "working_on": {
     "filings_received": "2026-12-22",
     "as_of": "2026-12-24",
     "which": "sent online",
-    "about": "The state says it is now reviewing online LLC formations on this date (mail: December 11, 2026; in person: December 17, 2026).",
+    "about": "California is now reviewing LLC formations sent online on this day, mailed ones from December 11 and ones handed in from December 17.",
     "quote": "Formations/Registrations: 12/22/2026: 12/17/2026: 12/11/2026",
     "source": "https://www.sos.ca.gov/business-programs/business-entities/processing-dates"
    },
@@ -262,7 +262,7 @@
   {
    "code": "FL",
    "state": "Florida",
-   "read_on": "2026-12-26",
+   "read_on": "2026-12-27",
    "online": null,
    "mail": null,
    "working_on": {
@@ -343,7 +343,7 @@
   {
    "code": "ID",
    "state": "Idaho",
-   "read_on": "2026-12-26",
+   "read_on": "2026-12-27",
    "online": {
     "says": "3 to 5 days",
     "about": "Business filings in general, counted from the day of filing.",
@@ -358,7 +358,7 @@
    },
    "working_on": {
     "filings_received": "2026-12-22",
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-27",
     "which": "all filings",
     "about": "The state says it has processed business filings received through this day.",
     "quote": "BUSINESS PROCESSED THROUGH DATE 12/22/2026",
@@ -562,7 +562,7 @@
   {
    "code": "MD",
    "state": "Maryland",
-   "read_on": "2026-12-26",
+   "read_on": "2026-12-27",
    "online": {
     "says": "The month after next",
     "about": "Without the $50 expedite fee an online filing is first reviewed in the second calendar month after it is sent: one sent in December waits until February.",
@@ -577,7 +577,7 @@
    },
    "working_on": {
     "filings_received": "2026-12-10",
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-27",
     "which": "sent online with the fee",
     "about": "New LLCs sent online with the $50 expedite fee: the oldest ones under review came in on this day.",
     "quote": "Articles of Organization for Maryland Limited Liability Company 12/10/2026",
@@ -620,7 +620,7 @@
   {
    "code": "MI",
    "state": "Michigan",
-   "read_on": "2026-12-26",
+   "read_on": "2026-12-27",
    "online": {
     "says": "10 business days",
     "about": "The longest the state says a review takes without the paid service.",
@@ -630,7 +630,7 @@
    "mail": null,
    "working_on": {
     "filings_received": "2026-12-19",
-    "as_of": "2026-12-26",
+    "as_of": "2026-12-27",
     "which": "all filings",
     "about": "New business filings are processed up to this day, as the state showed on December 26, 2026.",
     "quote": "Business Filings are processed through 12/19/2026.",
@@ -758,7 +758,7 @@
   {
    "code": "NV",
    "state": "Nevada",
-   "read_on": "2026-12-26",
+   "read_on": "2026-12-27",
    "online": {
     "says": "Same day",
     "about": "Most filings made on the state's portal are processed the same day.",
@@ -803,7 +803,7 @@
   {
    "code": "NH",
    "state": "New Hampshire",
-   "read_on": "2026-12-26",
+   "read_on": "2026-12-27",
    "online": {
     "says": "2 to 3 business days",
     "about": "The average on December 24, 2026.",
@@ -1030,7 +1030,7 @@
   {
    "code": "OR",
    "state": "Oregon",
-   "read_on": "2026-12-26",
+   "read_on": "2026-12-27",
    "online": {
     "says": "1 to 3 business days",
     "about": "Estimated time for new and renewal business registry filings made online.",

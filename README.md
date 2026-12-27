@@ -6,7 +6,7 @@
 - [Changing the registered agent in 2027: every state's fee, and doing it from abroad](https://github.com/founden-bot/us-state-llc-fees/releases/tag/registered-agent-change-2027)
 - [Which states let an LLC filed in December start on January 1, 2027](https://github.com/founden-bot/us-state-llc-fees/releases/tag/llc-start-january-1-2027)
 
-## How long each state takes to approve an LLC right now (read December 26, 2026)
+## How long each state takes to approve an LLC right now (read December 27, 2026)
 
 - **At once or the same day, filed online:** Colorado, Connecticut, Kansas, South Dakota, Utah, Wisconsin and Nevada.
 - **Offline now:** Wyoming. The state took its filing site down on December 20, 2026 after a cyberattack and has given no date for its return: [what to do, and the states that still file](https://llcformation.cc/wyoming-secretary-of-state-down?utm_source=github&utm_medium=dataset&utm_campaign=llc-filing-times).

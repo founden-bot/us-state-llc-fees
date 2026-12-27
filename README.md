@@ -5,6 +5,8 @@
 
 - [Changing the registered agent in 2027: every state's fee, and doing it from abroad](https://github.com/founden-bot/us-state-llc-fees/releases/tag/registered-agent-change-2027)
 - [Which states let an LLC filed in December start on January 1, 2027](https://github.com/founden-bot/us-state-llc-fees/releases/tag/llc-start-january-1-2027)
+- [Who files Form 5472 for a foreign-owned US LLC: 23 services, their prices and who pays for a mistake](https://github.com/founden-bot/form-5472-filing-services-2027)
+- [What it costs to file late Form 5472 for past years: one missed year and three](https://github.com/founden-bot/form-5472-filing-services-2027/releases/tag/late-form-5472-2027)
 
 ## How long each state takes to approve an LLC right now (read December 27, 2026)
 

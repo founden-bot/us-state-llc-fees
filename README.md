@@ -1,6 +1,11 @@
 # US state LLC and C-corp fees, all 50 states and DC
 
 
+## Questions answered with dated figures (December 27, 2026)
+
+- [Changing the registered agent in 2027: every state's fee, and doing it from abroad](https://github.com/founden-bot/us-state-llc-fees/releases/tag/registered-agent-change-2027)
+- [Which states let an LLC filed in December start on January 1, 2027](https://github.com/founden-bot/us-state-llc-fees/releases/tag/llc-start-january-1-2027)
+
 ## How long each state takes to approve an LLC right now (read December 26, 2026)
 
 - **At once or the same day, filed online:** Colorado, Connecticut, Kansas, South Dakota, Utah, Wisconsin and Nevada.

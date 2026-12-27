@@ -291,12 +291,12 @@
       "all50States": true,
       "statesOnly": null,
       "firstYearIncludedWithFormation": false,
-      "firstYearUsd": 220,
-      "annualRenewalUsd": 220,
-      "fiveYearUsd": 1100,
+      "firstYearUsd": 230,
+      "annualRenewalUsd": 230,
+      "fiveYearUsd": 1150.0,
       "prepaid": null,
       "acceptsNonUs": true,
-      "readOn": "2026-12-20",
+      "readOn": "2026-12-27",
       "sourceUrl": "https://www.wolterskluwer.com/en/solutions/bizfilings/registered-agent-services"
     },
     {

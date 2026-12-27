@@ -1,7 +1,7 @@
 slug,service,ra_renewal_usd,non_ssn_ein,wy_yr1_usd,wy_yearly_usd,wy_5yr_usd,de_llc_5yr_usd,de_corp_5yr_usd,nm_5yr_usd,fl_5yr_usd,tx_5yr_usd,verified_on,source_url
 betterlegal,BetterLegal,120,false,579,180,1299,3009,2133,949,1717.75,1199,2026-12-09,https://llcformation.cc/services/betterlegal
 bizee,Bizee (formerly Incfile),149,false,160,209,996,2706,,646,1414.75,896,2026-12-09,https://llcformation.cc/services/bizee
-bizfilings,BizFilings,220,false,479,280,1599,3309,2723,1249,2017.75,1499,2026-12-09,https://llcformation.cc/services/bizfilings
+bizfilings,BizFilings,230,false,489,290,1649,3359,2773,1299,2067.75,1549,2026-12-09,https://llcformation.cc/services/bizfilings
 clemta,Clemta,0,false,509,409,2145,3855,2979,1795,2563.75,2045,2026-12-09,https://llcformation.cc/services/clemta
 clerky,Clerky,,true,,,,,,,,,2026-12-09,https://llcformation.cc/services/clerky
 corpnet,CorpNet,149,false,379,209,1215,2925,2049,865,1633.75,1115,2026-12-09,https://llcformation.cc/services/corpnet

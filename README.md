@@ -14,6 +14,8 @@ All 51, with the filings each office is working on today, the price of going fas
 
 What to do about each: [Wyoming's site is down](https://github.com/founden-bot/us-state-llc-fees/releases/tag/wyoming-down-december-2026) · [Sunbiz shuts December 30 to January 4](https://github.com/founden-bot/us-state-llc-fees/releases/tag/sunbiz-down-new-year-2027) · [the table](data/office-closures-new-year-2027.csv)
 
+Starting on January 1: [which states let a December filing do it](https://github.com/founden-bot/us-state-llc-fees/releases/tag/llc-start-january-1-2027) · [California's first year is $400 from 2027](https://github.com/founden-bot/us-llc-fees-2027/releases/tag/california-400-llc-tax-2027)
+
 - **Florida:** [Online LLC filings are not processed until 8 a.m. on December 28, and all online filing is shut from 5 p.m. on December 30, 2026 until 8 a.m. on January 4, 2027](https://dos.fl.gov/sunbiz/).
 - **Colorado:** [Online business filing is off for yearly maintenance from 11:30 p.m. on December 31, 2026 until noon on January 1, 2027. The state says to file earlier and pick a start date if you need one](https://coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261222YearEnd.html).
 - **Pennsylvania:** [The office closes at noon on December 31 and stays closed on January 1](https://file.dos.pa.gov/).

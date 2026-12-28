@@ -11,6 +11,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The Secretary of State's LLC page and current formation form state no processing time; the form says a filing takes effect on the date the office receives it."
@@ -30,6 +31,7 @@
    },
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": {
     "about": "Paper filings may be delayed from October to February because of renewals.",
     "online_filing_shut": null,
@@ -78,6 +80,7 @@
      "source": "https://azcc.gov/corporations/accelerated-services"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "A 2-hour review costs $400 more. The clock on a paid review starts once the statutory agent has accepted the appointment."
@@ -102,6 +105,7 @@
    },
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [],
    "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=arkansas"
@@ -134,6 +138,7 @@
      "source": "https://www.sos.ca.gov/business-programs/business-entities/service-options"
     }
    ],
+   "delay": null,
    "around_january_1": {
     "about": "Processing takes longer at the end of the fiscal and calendar years.",
     "online_filing_shut": null,
@@ -158,6 +163,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": {
     "about": "Online business filing is off for yearly maintenance from 11:30 p.m. on December 31, 2026 until noon on January 1, 2027. The state says to file earlier and pick a start date if you need one.",
     "online_filing_shut": null,
@@ -189,6 +195,7 @@
      "source": "https://business.ct.gov/-/media/businessonestop/allexpeditedservicepdf.pdf"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "Paper forms sent by post take much longer, says the state, and cannot be sped up."
@@ -222,6 +229,7 @@
      "source": "https://corpfiles.delaware.gov/Fee_Schedule/AugustFee2026.pdf"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The Division's current FAQ says regular processing time varies with volume and gives no figure.",
@@ -255,6 +263,7 @@
      "source": "https://dlcp.dc.gov/page/corporations-division-business-registration-faqs"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [],
    "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=district-of-columbia"
@@ -274,6 +283,7 @@
     "source": "https://dos.fl.gov/sunbiz/document-processing-dates/"
    },
    "faster_review": [],
+   "delay": null,
    "around_january_1": {
     "about": "Online LLC filings are not processed until 8 a.m. on December 28, and all online filing is shut from 5 p.m. on December 30, 2026 until 8 a.m. on January 4, 2027.",
     "online_filing_shut": {
@@ -319,6 +329,7 @@
      "source": "https://sos.ga.gov/how-to-guide/how-guide-register-domestic-entity"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "A one-hour review of a paper form costs $1,200 more."
@@ -333,10 +344,15 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": {
+    "about": "The office changed systems on July 6, 2026. Lawmakers were told on November 10 that it was four months and 40,000 filings behind, Hawaii News Now reported. The state sells no faster review meanwhile.",
+    "quote": "the Department of Commerce and Consumer Affairs is four months and 40,000 filings behind",
+    "source": "https://www.hawaiinewsnow.com/2026/11/11/hawaii-business-registration-backlog-hits-40000-amid-system-failure/"
+   },
    "around_january_1": null,
    "notes": [
-    "The Business Registration Division moved to a new filing system on July 6, 2026, says to expect delays, and states no processing time.",
-    "Expedited review is currently not available, although the LLC fee page still lists a $25 expedited fee."
+    "Hawaii prints no processing time.",
+    "To ask about a filing that waits, the state gives the number 1-844-808-3222, option 2."
    ],
    "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=hawaii"
   },
@@ -378,6 +394,7 @@
      "source": "https://archive.sos.idaho.gov/CORP/forms/LLC/LLC%20Cert%20Org.pdf"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [],
    "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=idaho"
@@ -402,6 +419,7 @@
      "source": "https://www.ilsos.gov/content/dam/publications/pdf_publications/c334.pdf"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [],
    "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=illinois"
@@ -414,6 +432,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "Indiana's Secretary of State prints no current time. Its last report that names one, for 2021, says online filings take minutes to hours and paper ones 1 to 2 business days."
@@ -447,6 +466,7 @@
      "source": "https://sos.iowa.gov/businesses/preclearance-and-expedited-services"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The state also sells a one hour service for $200.",
@@ -467,6 +487,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The state gives no approval time for paper filings; it says to allow 3 to 5 days from the date of filing to receive the certified copy."
@@ -491,6 +512,7 @@
    },
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [],
    "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=kentucky"
@@ -516,6 +538,7 @@
      "source": "https://www.sos.la.gov/business-services/file-business-documents"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The state prints no time for a filing without the extra fee."
@@ -548,6 +571,7 @@
      "source": "https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/mllc6.pdf"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The office warns that expedited filings may be delayed because of high volume."
@@ -592,6 +616,7 @@
      "source": "https://egov.maryland.gov/BusinessExpress/home/ProcessingTimes"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "Once approved, the LLC counts from the day it was first sent in, as long as nothing had to be corrected."
@@ -606,6 +631,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The state prints no processing time for a new LLC. Every online or fax filing already carries its $20 expedite charge."
@@ -651,6 +677,7 @@
      "source": "https://www.michigan.gov/lara/-/media/Project/Websites/lara/cscl/NonImages_new/Corps/forms/llc/701-0725.pdf"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [],
    "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=michigan"
@@ -668,6 +695,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "Filings made in person by appointment are processed while you wait, at the same fee as online.",
@@ -688,6 +716,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "New LLCs are filed online only."
@@ -702,6 +731,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The state says many of its online filings are processed immediately after submission, but gives no time for a new LLC in particular."
@@ -729,6 +759,7 @@
      "source": "https://sosmt.gov/wp-content/uploads/business_filing_fees.pdf"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "Montana takes new LLC filings online only, and its current pages state no standard review time."
@@ -743,6 +774,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "Nebraska moved to a new online filing system on December 7, 2026, and its page for that system states no processing time.",
@@ -789,6 +821,7 @@
      "source": "https://bizhub.nv.gov/cms-webhook-bff/uploads/bizhub/LLC_Formation_V4_1_9e5c396592.pdf"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The board is for paper filings; Nevada's own portal needs no paid speed-up."
@@ -822,6 +855,7 @@
      "source": "https://quickstart.sos.nh.gov/online"
     }
    ],
+   "delay": null,
    "around_january_1": {
     "about": "The office is closed on Friday, January 1, 2027.",
     "online_filing_shut": null,
@@ -858,6 +892,7 @@
      "source": "https://www.nj.gov/treasury/revenue/fees.shtml"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "New Jersey's fee schedule lists faster service for over-the-counter and fax filings, not for its standard online formation; a 1-hour service costs $1,000."
@@ -872,6 +907,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "New LLCs are filed online only, and the state prints no processing time."
@@ -910,6 +946,7 @@
      "source": "https://dos.ny.gov/expedited-handling-services-division-corporations"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "New York charges no speed-up fee for filing online and emails the filing receipt as soon as the form is filed, but prints no time for how long it takes to file it."
@@ -942,6 +979,7 @@
      "source": "https://sosnc.gov/fees"
     }
    ],
+   "delay": null,
    "around_january_1": {
     "about": "The office is closed December 24, 25 and 28, 2026 and January 1, 2027.",
     "online_filing_shut": null,
@@ -961,6 +999,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "North Dakota's official pages state no processing time for a new LLC."
@@ -1004,6 +1043,7 @@
      "source": "https://www.ohiosos.gov/assets/business-start-a-llc.pdf"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [],
    "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=ohio"
@@ -1016,6 +1056,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "Oklahoma's official pages state no processing time for an online or mailed LLC filing."
@@ -1042,6 +1083,7 @@
     "source": "https://sos.oregon.gov/business/Pages/corporation-division-help.aspx"
    },
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "Oregon's delivery page says online registrations are processed the same or the next business day, while its status box says 1 to 3 business days.",
@@ -1081,6 +1123,7 @@
      "source": "https://www.pa.gov/agencies/dos/programs/business/fees-and-payments"
     }
    ],
+   "delay": null,
    "around_january_1": {
     "about": "The office closes at noon on December 31 and stays closed on January 1.",
     "online_filing_shut": null,
@@ -1105,6 +1148,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "Rhode Island's LLC filing guide says all filings are processed within two business days."
@@ -1124,6 +1168,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The time comes from South Carolina Business One Stop, the state's business portal, and is counted in business hours.",
@@ -1156,6 +1201,7 @@
      "source": "https://sdsos.gov/general-information/filing-fees.aspx"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "A paper filing that could have been made online costs $15 more."
@@ -1170,6 +1216,7 @@
    "mail": null,
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The Tennessee pages we could read state no processing time for a new LLC."
@@ -1203,6 +1250,7 @@
      "source": "https://www.sos.texas.gov/business/fee-schedule/texas-express"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The Texas pages we read state no processing time for a filing without an expedite fee.",
@@ -1228,6 +1276,7 @@
    },
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The state's fee list prices a faster review at $75 a filing, without printing how fast."
@@ -1252,6 +1301,7 @@
    },
    "working_on": null,
    "faster_review": [],
+   "delay": null,
    "around_january_1": null,
    "notes": [],
    "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=vermont"
@@ -1277,6 +1327,7 @@
      "source": "https://www.scc.virginia.gov/businesses/about-the-clerks-office/expedited-services/"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "Virginia prints no ordinary review time on the pages we could read.",
@@ -1315,6 +1366,7 @@
      "source": "https://www.sos.wa.gov/corporations-charities/frequently-asked-questions-faqs/fee-schedules-priority-services"
     }
    ],
+   "delay": null,
    "around_january_1": {
     "about": "The Corporations and Charities Division is closed on January 1, 2027.",
     "online_filing_shut": null,
@@ -1358,6 +1410,7 @@
      "source": "https://sos.wv.gov/business/general-information/expedite-service"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The state gives no separate time for filings made online."
@@ -1396,6 +1449,7 @@
      "source": "https://dfi.wi.gov/Pages/BusinessServices/BusinessEntities/Fees.aspx"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [
     "The state states no processing time for filings sent by mail."
@@ -1433,6 +1487,7 @@
      "source": "https://sos.wyo.gov/Business/docs/BusinessFees.pdf"
     }
    ],
+   "delay": null,
    "around_january_1": null,
    "notes": [],
    "page": "https://llcformation.cc/how-long-does-it-take-to-form-an-llc?state=wyoming"

@@ -526,15 +526,10 @@
    "code": "ME",
    "state": "Maine",
    "read_on": "2026-12-26",
-   "online": {
-    "says": "2 to 7 business days",
-    "about": "The office's current processing time for corporate filings, with no separate LLC figure.",
-    "quote": "Corporate filing processing time is currently 2 - 7 business days.",
-    "source": "https://www.maine.gov/sos/corporations-commissions"
-   },
+   "online": null,
    "mail": {
     "says": "2 to 7 business days",
-    "about": "The office's current processing time for corporate filings, with no separate figure for paper.",
+    "about": "The office's current processing time for corporate filings, with no separate LLC figure. Maine takes a new LLC on paper only.",
     "quote": "Corporate filing processing time is currently 2 - 7 business days.",
     "source": "https://www.maine.gov/sos/corporations-commissions"
    },

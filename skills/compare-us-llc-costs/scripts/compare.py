@@ -41,23 +41,49 @@ def keep(row, keys):
     return {k: row[k] for k in keys.split() if k in row}
 
 
-def accounts(country, state=None):
-    data = lookup("check_llc_banking_mailbox_stack", country=country, **({"state": state} if state else {}))
+def owner_check(country, state=None, citizenship=None):
+    args = {"country": country}
+    if state:
+        args["state"] = state
+    if citizenship and citizenship != country:
+        args["citizenship"] = citizenship
+    data = lookup("check_llc_banking_mailbox_stack", **args)
+    if "citizenship" in args and (data.get("citizenship_assumed_same_as_residence") is not False or
+                                  (data.get("residence_code"), data.get("citizenship_code")) != (country, citizenship)):
+        raise ValueError("Both countries could not be verified. Do not assume matching citizenship.")
     if data["is_us_resident"] or not any(data.get(k) for k in (
             "accounts_that_take_owners_there", "accounts_that_turn_owners_there_away",
             "accounts_to_ask_first", "accounts_without_us_dollar_details_there")):
         raise ValueError("Specify a recognized country outside the US for this lookup")
-    if state:
-        return data["recommended_formation_services"]
-    answer = keep(data, "country read_on business_accounts_for_country where_the_card_goes accounts_that_turn_owners_there_away")
+    return data
+
+
+def comparison_link(data, country, state):
+    # Current responses already preserve residence, citizenship, state and section.
+    url = data.get("checker_url") or data["accounts_guide_url"]
+    if urlsplit(url).fragment.split("?")[0] != "your-country":
+        query = {"country": country}
+        if state:
+            query["state"] = state
+        url = SITE + "/non-us-founders/business-bank-account?" + urlencode(query) + "#your-country"
+    return link(url, "account")
+
+
+def accounts(country, state=None, citizenship=None):
+    data = owner_check(country, state, citizenship)
+    answer = keep(data, "country citizenship citizenship_assumed_same_as_residence country_lists_read_on country_check read_on business_accounts_for_country where_the_card_goes accounts_that_turn_owners_there_away")
     for key in ("accounts_that_take_owners_there", "accounts_to_ask_first", "accounts_without_us_dollar_details_there"):
         answer[key] = [keep(a, "name read_on goes_by monthly_fee_usd us_address us_connection ssn_or_itin card_posted_to")
                        for a in data[key]]
-    answer["check_country"] = link(data["accounts_guide_url"] + "?country=" + country + "#your-country", "account")
+    answer["check_country"] = comparison_link(data, country, state)
+    if data.get("which_address_to_give_url"):
+        answer["check_address"] = link(data["which_address_to_give_url"], "account")
     return answer
 
 
-def formation(state, country, has_ssn):
+def formation(state, country, has_ssn, citizenship=None):
+    if citizenship and citizenship != country and "US" in (country, citizenship):
+        raise ValueError("The two-country comparison covers non-US owners living outside the US")
     fees = lookup("get_state_llc_cost", state=state, entity="llc")
     timing = lookup("get_state_filing_time", state=state)
     result = keep(fees, "state read_on every_fee_confirmed year_one_state_fees_usd yearly_state_fee_usd")
@@ -70,8 +96,11 @@ def formation(state, country, has_ssn):
     if country != "US":
         if has_ssn:
             raise ValueError("International quotes here cover owners without an SSN only")
-        rows = accounts(country, state)
-        result["basis"] = "Country-filtered plans with EIN help. Check each plan for separate tax filing costs."
+        data = owner_check(country, state, citizenship)
+        result.update(keep(data, "country citizenship citizenship_assumed_same_as_residence country_check formation_match"))
+        result["check_country"] = comparison_link(data, country, state)
+        rows = data["recommended_formation_services"]
+        result["basis"] = "Plans with EIN help. Check each plan for separate tax filing costs."
     else:
         if not has_ssn:
             raise ValueError("US quotes here require an SSN. Check individual plans if you have none.")
@@ -79,7 +108,7 @@ def formation(state, country, has_ssn):
         result["basis"] = "Standard US plans. Check EIN help and agent terms before ordering."
     quotes = []
     for row in rows:
-        quote = keep(row, "name plan due_at_formation_usd year_one_usd yearly_renewal_usd ein_preparation_in_total january_1_start_offered")
+        quote = keep(row, "name plan due_at_formation_usd year_one_usd yearly_renewal_usd ein_preparation_in_total country_rule_basis country_rule_read_on january_1_start_offered")
         initial, renewal = row["year_one_usd"], row["yearly_renewal_usd"]
         quote["five_year_total_usd"] = None if initial is None or renewal is None else round(initial + 4 * renewal, 2)
         quote["quote"] = link(row["detail_url"], "formation")
@@ -179,6 +208,10 @@ def main():
             p.add_argument("--state", required=True, type=code)
         if name != "filing":
             p.add_argument("--country", required=True, type=code)
+        if name in ("accounts", "formation"):
+            p.add_argument("--citizenship", type=code, help="If different from residence, enter the two-letter country code")
+        if name == "accounts":
+            p.add_argument("--state", type=code, help="Optional formation state to preserve in the comparison")
         if name == "formation":
             flags = p.add_mutually_exclusive_group(required=True)
             flags.add_argument("--has-ssn", action="store_true")
@@ -187,13 +220,13 @@ def main():
             p.add_argument("--current-agent", type=float, help="Your current yearly renewal in USD")
     a = parser.parse_args()
     if a.topic == "formation":
-        data = formation(a.state, a.country, a.has_ssn)
+        data = formation(a.state, a.country, a.has_ssn, a.citizenship)
     elif a.topic == "agents":
         if a.current_agent is not None and not 0 <= a.current_agent < float("inf"):
             parser.error("Use a nonnegative renewal price")
         data = agents(a.state, a.country, a.current_agent)
     elif a.topic == "accounts":
-        data = accounts(a.country)
+        data = accounts(a.country, a.state, a.citizenship)
     else:
         data = filing()
     print(json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False))

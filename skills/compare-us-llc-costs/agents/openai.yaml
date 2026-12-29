@@ -1,0 +1,4 @@
+interface:
+  display_name: "US LLC costs"
+  short_description: "Compare LLC quotes, renewals and Form 5472 filing"
+  default_prompt: "Use $compare-us-llc-costs to compare forming a New Mexico LLC from Nigeria without an SSN, including recurring costs and business account options."

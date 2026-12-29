@@ -1,13 +1,13 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "cc.llcformation/us-llc-fees",
-  "description": "US LLC fees and filing times by state, read on state pages; leaving LegalZoom or Bizee; tax forms.",
-  "title": "LLCformation.cc: US LLC costs, filing times, tax forms, leaving a service",
+  "description": "Compare US LLC formation costs, filing times, registered agents, business accounts and Form 5472.",
+  "title": "US LLC formation, registered agents, banking and Form 5472",
   "repository": {
     "url": "https://github.com/founden-bot/us-state-llc-fees",
     "source": "github"
   },
-  "version": "1.5.0",
+  "version": "1.6.0",
   "websiteUrl": "https://llcformation.cc",
   "remotes": [
     {

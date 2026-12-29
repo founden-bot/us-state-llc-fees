@@ -1,5 +1,25 @@
 # US state LLC and C-corp fees, all 50 states and DC
 
+## Compare a specific LLC
+
+[Compare formation quotes](https://llcformation.cc/?utm_source=github&utm_medium=dataset&utm_campaign=formation#cost) for a state, including what renews. For an existing LLC, [compare registered agents](https://llcformation.cc/registered-agents?utm_source=github&utm_medium=dataset&utm_campaign=agent) and check the [one-time change fee](data/registered-agent-change-fee-by-state-2027.csv).
+
+Owners abroad can [check business accounts by country](https://llcformation.cc/non-us-founders/business-bank-account?utm_source=github&utm_medium=dataset&utm_campaign=account#your-country) and [compare Form 5472 preparation and delivery to the IRS](https://llcformation.cc/form-5472-filing-service?utm_source=github&utm_medium=dataset&utm_campaign=form-5472).
+
+### Use an assistant or Python
+
+The [US LLC comparison skill](skills/compare-us-llc-costs/SKILL.md) reads live quotes and links each result to the corresponding plan. Download the repository and run these examples from its root with Python 3. No API key or extra packages are needed.
+
+```sh
+python3 skills/compare-us-llc-costs/scripts/compare.py formation --state NM --country NG --without-ssn
+python3 skills/compare-us-llc-costs/scripts/compare.py agents --state DE --country GB --current-agent 249
+python3 skills/compare-us-llc-costs/scripts/compare.py accounts --country PK
+python3 skills/compare-us-llc-costs/scripts/compare.py filing
+```
+
+The example renewal price stays on your device. Supply only a country and state code where requested. Never enter an SSN or tax documents. [Connect an MCP client](#remote-mcp-server-for-ai-assistants) to query the same public service.
+
+Some of the links are from our partners. We might earn a commission if you click one.
 
 ## Questions answered with dated figures (December 27, 2026)
 
@@ -33,10 +53,10 @@ Starting on January 1: [which states let a December filing do it](https://github
 - **California:** [Processing takes longer at the end of the fiscal and calendar years](https://www.sos.ca.gov/business-programs/business-entities/processing-dates).
 - **The IRS:** its EIN website [gives out no numbers](https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number) from 2 p.m. Eastern time on Tuesday, December 29, 2026 to 6 a.m. on Monday, January 4, 2027. Form SS-4 by fax still works.
 
-## Remote MCP Server v1.2.1 & Verified 2027 Open Benchmarks (19 Dec 2026)
+## Live tools and dated benchmarks
 
-- **Zero-Auth Remote MCP Server (v1.2.1, 22 tools):** `https://llcformation.cc/api/mcp` · Server Card: https://llcformation.cc/.well-known/mcp/server-card.json · Smithery config: [smithery.yaml](smithery.yaml) · Registry manifest: [server.json](server.json)
-- **Live 2027 Interactive Calculators & Boards:** [50-State & 22-Service Board](https://llcformation.cc/) · [December vs. January 1, 2027 Delayed Dates](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027) · [Form 5472 Filers ($149 to $469: 5472Direct, US LLC Filings, Form5472.online, Taxhub)](https://llcformation.cc/non-us-founders/form-5472) · [US LLC from Abroad (60+ Countries, incl. South Korea Stripe Guide)](https://llcformation.cc/non-us-founders/from) · [US Business Bank Account KYC Checklist](https://llcformation.cc/llc-business-bank-account)
+- **Remote MCP server, no account needed:** `https://llcformation.cc/api/mcp` · Server Card: https://llcformation.cc/.well-known/mcp/server-card.json · Smithery config: [smithery.yaml](smithery.yaml) · Registry manifest: [server.json](server.json)
+- **Live 2027 Interactive Calculators & Boards:** [Formation quotes for all states and DC](https://llcformation.cc/) · [December vs. January 1, 2027 Delayed Dates](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027) · [Form 5472 Filers ($149 to $469: 5472Direct, US LLC Filings, Form5472.online, Taxhub)](https://llcformation.cc/non-us-founders/form-5472) · [US LLC from Abroad (60+ Countries, incl. South Korea Stripe Guide)](https://llcformation.cc/non-us-founders/from) · [US Business Bank Account KYC Checklist](https://llcformation.cc/llc-business-bank-account)
 - **Companion GitHub Pages & Guides:** https://founden-bot.github.io/us-llc-fees-2027/ and https://github.com/founden-bot/us-llc-formation-costs-2027/releases/tag/v2027.5
 
 ## January 1, 2027 Peak & Form 5472 Verified Update (17 Dec 2026)
@@ -44,8 +64,8 @@ Starting on January 1: [which states let a December filing do it](https://github
 - **December 2026 or January 2027?** A Delaware LLC active for even one day in December owes the full $400 for 2026. A January 2027 start avoids that charge. California does not allow delayed effectiveness on original LLC articles. Its $800 annual tax is $400 for an LLC's first tax year when that year begins in 2027, 2028 or 2029, and it has a short-year exception if the tax year lasts 15 days or less and the LLC does no business in California during that period. [Full 2027 Guide](https://llcformation.cc/forming-an-llc-in-december-vs-january-2027?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027)
 - **Free Form 5472 tool (no account, answers stay in your browser):** fill in the IRS's own PDF from a few questions in [English](https://llcformation.cc/form-5472-generator?utm_source=github&utm_medium=readme&utm_campaign=form-5472-tool), [Spanish](https://llcformation.cc/es/formulario-5472?utm_source=github&utm_medium=readme&utm_campaign=form-5472-tool) or [Portuguese](https://llcformation.cc/pt/formulario-5472?utm_source=github&utm_medium=readme&utm_campaign=form-5472-tool). For tax year 2026 it fills in Form 5472 now; the Form 1120 page is added once the IRS publishes it in January 2027.
 - **Free LLC forms and documents (no account, answers stay in your browser):** the IRS's own PDFs filled in from a few questions: [Form W-9](https://llcformation.cc/w-9-form?utm_source=github&utm_medium=readme&utm_campaign=free-llc-forms), [Form W-8BEN](https://llcformation.cc/w-8ben-form?utm_source=github&utm_medium=readme&utm_campaign=free-llc-forms), [Form 1099-NEC for 2026](https://llcformation.cc/form-1099-nec?utm_source=github&utm_medium=readme&utm_campaign=free-llc-forms) and [Form 2553, the S corporation election](https://llcformation.cc/form-2553?utm_source=github&utm_medium=readme&utm_campaign=free-llc-forms). Also an [LLC operating agreement](https://llcformation.cc/llc-operating-agreement-template?utm_source=github&utm_medium=readme&utm_campaign=free-llc-forms) and [every other paper an LLC keeps](https://llcformation.cc/llc-documents?utm_source=github&utm_medium=readme&utm_campaign=free-llc-forms), as PDF and Word files.
-- **2027 Form 5472 Specialists (Foreign-Owned Single-Member US LLCs, 2026 calendar year due April 15, 2027):** **5472Direct** from $149 (10% off code `LLCFORMATION10`), **US LLC Filings** from $299, **Form5472.online** from $399 (CPA signed). [Compare Form 5472 Filers](https://llcformation.cc/non-us-founders/form-5472?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
-- **Cheapest 5-Year Wyoming LLC Formation Services (2027):** DIY $845, Zenind $904.20, IncParadise $934, MyCompanyWorks $974, Bizee $996. [Live 50-State Calculator](https://llcformation.cc/cheapest-llc-formation-service?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027).
+- [Form 5472 filing](https://llcformation.cc/non-us-founders/form-5472?utm_source=github&utm_medium=dataset&utm_campaign=form-5472#deadline) for a foreign-owned single-member LLC. Check whether a filing is due, the deadline and how to send it.
+- [Compare five years of Wyoming LLC costs](https://llcformation.cc/cheapest-llc-formation-service?utm_source=github&utm_medium=dataset&utm_campaign=formation) at current prices. Check filing availability before paying.
 
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24844655.svg)](https://doi.org/10.5281/zenodo.24844655)
@@ -161,7 +181,7 @@ Query verified 2027 US LLC & C-corp state fees and formation service totals dire
 - **MCP Server Card:** `https://llcformation.cc/.well-known/mcp/server-card.json`
 - **A2A Agent Card:** `https://llcformation.cc/.well-known/agent-card.json`
 - **Auth:** None (public, zero-auth Streamable HTTP)
-- **Tools (5 read-only):** `get_state_llc_cost`, `compare_formation_services`, `get_cheapest_llc_states`, `compare_two_states`, `get_formation_deals`
+- **Read-only comparisons** include `compare_formation_services`, `compare_llc_registered_agents`, `check_llc_banking_mailbox_stack`, `compare_form_5472_filers` and `get_state_filing_time`. Use `tools/list` for current inputs and the full tool list.
 
 ```json
 {

@@ -1,7 +1,7 @@
 slug,name,all_50_states,states_only,first_year_included_with_formation,first_year_usd,annual_renewal_usd,five_year_usd,prepaid_usd,prepaid_years,prepaid_per_year_usd,accepts_non_us,read_on,llcformation_url
 prime-registered-agent,"Prime Registered Agent",false,"CA",false,45,45,225,,,,true,2026-12-21,https://llcformation.cc/services/prime-registered-agent?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
 incparadise,"IncParadise",true,,false,89,89,445,169,3,56,true,2026-12-20,https://llcformation.cc/services/incparadise?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
-mycompanyworks,"MyCompanyWorks",true,,false,99,99,495,,,,true,2026-12-20,https://llcformation.cc/services/mycompanyworks?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
+mycompanyworks,MyCompanyWorks,true,,false,119,119,595.0,,,,true,2026-12-29,https://llcformation.cc/services/mycompanyworks?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
 zenind,"Zenind",true,,false,99,99,495,,,,true,2026-12-20,https://llcformation.cc/services/zenind?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
 delaware-business-incorporators,"Delaware Business Incorporators",false,"DE",true,0,100,400,,,,true,2026-12-20,https://llcformation.cc/services/delaware-business-incorporators?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027
 stripe-atlas,"Stripe Atlas",false,"DE",true,0,100,400,,,,true,2026-12-20,https://llcformation.cc/services/stripe-atlas?utm_source=github&utm_medium=csv&utm_campaign=ra-jan1-2027

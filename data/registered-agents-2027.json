@@ -41,12 +41,12 @@
       "all50States": true,
       "statesOnly": null,
       "firstYearIncludedWithFormation": false,
-      "firstYearUsd": 99,
-      "annualRenewalUsd": 99,
-      "fiveYearUsd": 495,
+      "firstYearUsd": 119,
+      "annualRenewalUsd": 119,
+      "fiveYearUsd": 595.0,
       "prepaid": null,
       "acceptsNonUs": true,
-      "readOn": "2026-12-20",
+      "readOn": "2026-12-29",
       "sourceUrl": "https://www.mycompanyworks.com/international.htm"
     },
     {

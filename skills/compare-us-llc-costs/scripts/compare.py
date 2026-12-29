@@ -130,14 +130,31 @@ def agents(state, country, current):
     return result
 
 
+def delivery_prices():
+    # Older tool versions have the preparation price only. The public dataset reports sending separately.
+    req = Request(SITE + "/api/v1/non-us-founders", headers={"User-Agent": "LLCformation-cost-comparison/1.0"})
+    try:
+        with urlopen(req, timeout=12) as response:
+            rows = json.load(response)["form_5472_filers"]
+        return {(r["slug"], r["starting_usd"], r["covers"]): r.get("irs_filed_usd") for r in rows}
+    except (OSError, KeyError, TypeError, ValueError):
+        return {}
+
+
 def filing():
     data = lookup("compare_form_5472_filers", has_existing_llc=True)
     result = {"scope": "Foreign-owned single-member US LLC. Confirm tax classification and reportable transactions first.",
               "deadline": link(data["deadline_planner_url"], "form-5472"),
               "free_forms": link(SITE + "/form-5472-generator", "form-5472"),
               "compare": link(SITE + "/form-5472-filing-service", "form-5472"), "options": []}
-    for row in data["standalone_form_5472_filers"]:
-        option = keep(row, "name read_on starting_usd covers additional_options prepared_by sent_to_irs_usd verified_code code_note code_until starting_usd_with_code sent_to_irs_usd_with_code")
+    rows = data["standalone_form_5472_filers"]
+    prices = delivery_prices() if any("sent_to_irs_usd" not in r for r in rows) else {}
+    for row in rows:
+        option = keep(row, "name read_on starting_usd covers additional_options prepared_by sent_to_irs_usd "
+                      "active_company_sent_to_irs_usd verified_code code_note code_until code_first_filing_only "
+                      "starting_usd_with_code sent_to_irs_usd_with_code active_company_sent_to_irs_usd_with_code")
+        if "sent_to_irs_usd" not in row:
+            option["sent_to_irs_usd"] = prices.get((row["slug"], row["starting_usd"], row["covers"]))
         details = row.get("detail_url")
         if not details and row["slug"] in ("5472direct", "befiling", "5472foryou", "melya",
                                           "form5472-online", "us-llc-filings", "taxhub"):

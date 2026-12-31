@@ -21,6 +21,14 @@ The example renewal price stays on your device. Supply only a country and state 
 
 Some of the links are from our partners. We might earn a commission if you click one.
 
+## January 1-15, 2027 live filing status (updated December 31, 2026)
+
+- [Is Wyoming Secretary of State (WyoBiz) down?](https://llcformation.cc/wyoming-secretary-of-state-down?utm_source=github&utm_medium=dataset&utm_campaign=jan1-2027-wave): WyoBiz remains offline since December 20, 2026 (restoration targeted around January 4, 2027). Compare instant-approval states filing online today (Mississippi, Utah, New Mexico) and verified providers handling mail or queued Wyoming filings.
+- [Is the IRS online EIN website open?](https://llcformation.cc/irs-ein-website-down?utm_source=github&utm_medium=dataset&utm_campaign=jan1-2027-wave): Live status during the December 29 to January 4 IRS maintenance window, plus free Form SS-4 fax preparation without an SSN.
+- [2027 Registered Agent Switcher and Renewal Fee Audit](https://llcformation.cc/switch-registered-agent-2027?utm_source=github&utm_medium=dataset&utm_campaign=jan1-2027-wave): Interactive 3-year renewal savings calculator (leaving $149-$596/yr agents), 51-jurisdiction annual report and agent-change fees, and Year-1 vs Year-2+ formation renewal traps.
+- [Pennsylvania LLC Annual Report 2027 ($7 fee, Sept 30 deadline)](https://llcformation.cc/pennsylvania-llc-annual-report?utm_source=github&utm_medium=dataset&utm_campaign=jan1-2027-wave): Primary-source rules for Pennsylvania's new annual report and 2027 administrative dissolution enforcement.
+- [Non-US business accounts by country (2027)](https://llcformation.cc/non-us-founders/business-bank-account?utm_source=github&utm_medium=dataset&utm_campaign=jan1-2027-wave) and [US virtual business addresses with Form 1583](https://llcformation.cc/non-us-founders/us-business-address?utm_source=github&utm_medium=dataset&utm_campaign=jan1-2027-wave).
+
 ## Questions answered with dated figures (December 27, 2026)
 
 - [Changing the registered agent in 2027: every state's fee, and doing it from abroad](https://github.com/founden-bot/us-state-llc-fees/releases/tag/registered-agent-change-2027)

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>LLCformation.cc 2027 US LLC State Fee Calculator</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div class="brand">
+      <img src="icons/icon.svg" alt="" width="20" height="20" />
+      <span class="brand-name">LLCformation.cc</span>
+    </div>
+    <span class="badge">2027 Fees</span>
+  </header>
+
+  <main class="main">
+    <div class="controls">
+      <label class="field">
+        <span>State</span>
+        <select id="stateSelect"></select>
+      </label>
+      <div class="seg" role="group" aria-label="Entity type">
+        <button id="btnLlc" type="button" class="seg-btn active">LLC</button>
+        <button id="btnCorp" type="button" class="seg-btn">C-Corp</button>
+      </div>
+    </div>
+
+    <div id="alertBox" class="alert hidden"></div>
+
+    <section class="totals" aria-live="polite">
+      <div class="kpi">
+        <span class="kpi-label">Year 1 State Total</span>
+        <strong id="kpiY1" class="kpi-val">-</strong>
+      </div>
+      <div class="kpi">
+        <span class="kpi-label">Each Year After</span>
+        <strong id="kpiYr" class="kpi-val">-</strong>
+      </div>
+      <div class="kpi">
+        <span class="kpi-label">5-Year State Total</span>
+        <strong id="kpi5y" class="kpi-val">-</strong>
+      </div>
+    </section>
+
+    <dl class="breakdown" id="breakdown"></dl>
+
+    <div class="actions">
+      <a id="linkState" class="btn-primary" target="_blank" rel="noopener noreferrer">Compare Services in State</a>
+      <div class="link-row">
+        <a id="linkAgents" target="_blank" rel="noopener noreferrer">Registered Agents</a>
+        <a id="linkMailbox" target="_blank" rel="noopener noreferrer">US Mailbox &amp; Bank KYC</a>
+        <a id="link5472" target="_blank" rel="noopener noreferrer">Free Form 5472</a>
+      </div>
+    </div>
+
+    <section class="cheapest">
+      <div class="cheapest-hdr">Cheapest Complete States (5-Year LLC)</div>
+      <div id="cheapestList" class="cheapest-list"></div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <span>Official state fee schedules. Not legal or tax advice.</span>
+    <a href="https://llcformation.cc/methodology?utm_source=firefox_addon&utm_medium=extension&utm_campaign=jan2027_llc_calc" target="_blank" rel="noopener noreferrer">Sources</a>
+  </footer>
+
+  <script src="states-data.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

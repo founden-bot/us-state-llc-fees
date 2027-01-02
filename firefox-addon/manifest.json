@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "LLCformation.cc: 2027 US LLC State Fee Calculator",
+  "name": "LLCformation.cc: 2027 US LLC Fee Calculator",
   "short_name": "LLC Fees 2027",
-  "version": "1.0.0",
-  "description": "Instant 2027 US LLC & C-corp first-year and 5-year state fee calculator for all 50 states and DC, built from official state schedules.",
+  "version": "1.0.1",
+  "description": "Compare verified 2027 US LLC & C-corp filing fees, annual reports, and 5-year totals across all 50 US states and DC.",
   "homepage_url": "https://llcformation.cc/?utm_source=firefox_addon&utm_medium=extension&utm_campaign=jan2027_llc_calc",
   "icons": {
     "48": "icons/icon-48.png",
